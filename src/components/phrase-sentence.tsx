@@ -1,4 +1,5 @@
 "use client";
+import type { ReactNode } from 'react';
 import { useEffect, useRef, useState } from "react";
 import type { DialogueAnnotatedPart } from "@/lib/phrase-dialogue-learning";
 import { FeedbackDialogueAudio } from "./phrase-dialogue-media";
@@ -15,7 +16,7 @@ function mobileSentenceRole(part: DialogueAnnotatedPart) {
     default: return part.label;
   }
 }
-function AnnotatedSentence({ parts }: { parts: DialogueAnnotatedPart[] }) {
+function AnnotatedSentence({ parts, renderText }: { parts: DialogueAnnotatedPart[]; renderText?: (text: string) => ReactNode }) {
   const sentence = useRef<HTMLDListElement | null>(null);
   const [fontSize, setFontSize] = useState(16);
   useEffect(() => {
@@ -46,12 +47,12 @@ function AnnotatedSentence({ parts }: { parts: DialogueAnnotatedPart[] }) {
     return () => { observer.disconnect(); window.removeEventListener('resize', measure); document.fonts.removeEventListener('loadingdone', measure); };
   }, [parts]);
   return <div className="phrase-annotated-row"><dl ref={sentence} className="phrase-annotated-sentence" style={{fontSize: `${fontSize}px`}} aria-label="โครงสร้างประโยค">{parts.map((part, at) => <div className={`phrase-annotated-part phrase-sentence-role ${part.role}`} key={at}>
-    <dt lang="de">{part.text}</dt>
+    <dt lang="de">{renderText ? renderText(part.text) : part.text}</dt>
     <dd><span className="phrase-annotation-arrow" aria-hidden="true">↓</span><span className="phrase-annotation-label">{part.label}</span><span className="phrase-mobile-role-label" aria-hidden="true">{mobileSentenceRole(part)}</span>{part.position && <small className="phrase-annotation-position">{part.position}</small>}</dd>
   </div>)}</dl></div>;
 }
-export function AnnotatedReply({ sentences }: { sentences: DialogueAnnotatedPart[][] }) {
-  return <div className="phrase-annotated-reply">{sentences.map((parts, index) => <AnnotatedSentence parts={parts} key={index} />)}</div>;
+export function AnnotatedReply({ sentences, renderText }: { sentences: DialogueAnnotatedPart[][]; renderText?: (text: string) => ReactNode }) {
+  return <div className="phrase-annotated-reply">{sentences.map((parts, index) => <AnnotatedSentence parts={parts} renderText={renderText} key={index} />)}</div>;
 }
 export function AnnotatedTurn({ speaker, sentences, meaning, audio }: { speaker: 'A' | 'B'; sentences: DialogueAnnotatedPart[][]; meaning: string; audio?: Parameters<typeof FeedbackDialogueAudio>[0] }) {
   return <div className={`phrase-discovery-turn${speaker === 'B' ? ' reply' : ''}`}><span lang="de">{speaker}</span><div>

@@ -87,6 +87,10 @@ export function LearningBreadcrumbs() {
         "L14:grammar:wo-dativ": "Wo? + Dativ",
         "L15:grammar:possessivartikel": "Possessivartikel: ihr / sein",
         "L15:grammar:preview-ownership": "Possessivartikel: ihr / sein",
+        "L15:phrases:show-rooms": "แนะนำห้อง",
+        "L15:phrases:give-opinions": "แสดงความคิดเห็น",
+        "L15:phrases:describe-ownership": "บอกเจ้าของ",
+        "L15:phrases:find-a-room": "หาห้องพัก",
       } as Record<string, string>)[`${lesson.id}:${parts[2]}:${parts[3]}`];
       const familyLabel = lesson.id === "L03" && parts[2] === "vocabulary" && parts[3] === "familie-plural" ? "Familienplural" : undefined;
       const discoveryLabel = parts[2] === "grammar" ? grammarDiscoveryLesson(lesson.id)?.topics.find((topic) => topic.slug === parts[3])?.title : undefined;

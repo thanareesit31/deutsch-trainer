@@ -3,15 +3,33 @@ import { useEffect, useRef, useState } from "react";
 import { Volume2 } from "lucide-react";
 import { useVocabularyAudio } from "./vocabulary-audio";
 
-export function DialogueAudio({ source, onComplete, label = 'ฟังบทสนทนา' }: { source: string; onComplete?: () => void; label?: string }) {
+export function DialogueAudio({ source, following, onComplete, label = 'ฟังบทสนทนา' }: { source: string; following?: readonly string[]; onComplete?: () => void; label?: string }) {
   const ref = useRef<HTMLAudioElement | null>(null);
+  const pauseBetween = useRef<number | undefined>(undefined);
   const [playing, setPlaying] = useState(false), [error, setError] = useState('');
-  useEffect(() => () => { if (ref.current) { ref.current.onended = null; ref.current.onerror = null; ref.current.pause(); } }, []);
+  useEffect(() => () => {
+    window.clearTimeout(pauseBetween.current);
+    if (ref.current) { ref.current.onended = null; ref.current.onerror = null; ref.current.pause(); ref.current = null; }
+  }, []);
   function play() {
     setError(''); setPlaying(true);
     const audio = new Audio(source); ref.current = audio;
-    const failed = () => { setPlaying(false); setError('เล่นเสียงไม่สำเร็จ กดฟังอีกครั้ง'); };
-    audio.onended = () => { setPlaying(false); onComplete?.(); }; audio.onerror = failed;
+    const remaining = [...(following ?? [])];
+    const failed = () => {
+      if (ref.current !== audio) return;
+      window.clearTimeout(pauseBetween.current);
+      setPlaying(false); setError('เล่นเสียงไม่สำเร็จ กดฟังอีกครั้ง');
+    };
+    audio.onended = () => {
+      const next = remaining.shift();
+      if (!next) { setPlaying(false); onComplete?.(); return; }
+      pauseBetween.current = window.setTimeout(() => {
+        if (ref.current !== audio) return;
+        audio.src = next;
+        void audio.play().catch(failed);
+      }, 300);
+    };
+    audio.onerror = failed;
     void audio.play().catch(failed);
   }
   return <div className="l02-dialogue-audio"><button type="button" className="button secondary" disabled={playing} onClick={play}><Volume2 size={20} aria-hidden="true" />{playing ? 'กำลังเล่นเสียง' : label}</button>{error && <p role="alert">{error}</p>}</div>;

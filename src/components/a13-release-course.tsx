@@ -2,6 +2,8 @@
 import { ExerciseReportButton } from "./exercise-report";
 
 import Link from 'next/link';
+import Image from 'next/image';
+import { L15DialogueAudio, L15PhraseDialogue } from './l15-phrase-dialogue';
 import { useEffect, useState } from 'react';
 import { a13ReleaseCourses } from '@/data/a13-release';
 import { gradeReleaseTask, parseReleaseState, releaseOrderIndices, releaseStateKey, selectReleaseTask, type ReleaseCard, type ReleaseCourse, type ReleaseModel, type ReleaseState } from '@/lib/a13-release';
@@ -33,6 +35,14 @@ export function Models({ models, noun }: { models: ReleaseModel[]; noun?: Releas
 export function Context({ rows }: { rows: string[][] }) {
   return rows.length ? <dl className="release-context">{rows.map((row, index) => <div key={index}><dt>{row[0]}</dt><dd>{row.slice(1).join(' · ')}</dd></div>)}</dl> : null;
 }
+function L15PhraseContext({ rows }: { rows: string[][] }) {
+  const room = rows.find(row => row[0] === 'ภาพห้อง' && row[1] === 'ห้องทำงาน');
+  return <>
+    {room && <Image className="l15-phrase-scene" src="/images/lektion-15-vocabulary/arbeitszimmer.png" alt="ห้องทำงาน" width={360} height={240}/>}
+    <Context rows={room ? rows.filter(row => row !== room) : rows}/>
+  </>;
+}
+
 export function Card({ card }: { card: ReleaseCard }) {
   return <article className="release-card">
     <h2>{card.noun ? <NounText text={card.title} item={nounItem(card.noun)} /> : card.title}</h2>
@@ -74,18 +84,35 @@ function releaseSubskillLabel(subskill: string) {
   return labels[subskill] ?? 'เลือกใช้โครงสร้าง';
 }
 
-export function A13ReleaseCourse({ course, mode, onTrialComplete }: { course: ReleaseCourse; mode: 'learn' | 'practice'; onTrialComplete?: () => void }) {
+type PhraseTopic = { title: string; cardIds: string[] };
+
+export function A13ReleaseCourse({ course, mode, onTrialComplete, startCardId, phraseTopic, onAdvancePhraseTopic }: { course: ReleaseCourse; mode: 'learn' | 'practice'; onTrialComplete?: () => void; startCardId?: string; phraseTopic?: PhraseTopic; onAdvancePhraseTopic?: (cardId: string) => void }) {
   const storage = useLessonState();
-  const [state, setState] = useState<ReleaseState>(() => parseReleaseState(storage.read(releaseStateKey(course)), course));
+  const [state, setState] = useState<ReleaseState>(() => {
+    const saved = parseReleaseState(storage.read(releaseStateKey(course)), course);
+    if (phraseTopic) {
+      const savedCard = course.cards[saved.cursor];
+      const savedTopicCard = savedCard ?? course.cards.at(-1);
+      if (savedTopicCard && phraseTopic.cardIds.includes(savedTopicCard.id)) return saved;
+    }
+    const index = course.cards.findIndex(card => card.id === startCardId);
+    return !saved.active && index >= 0 && course.cards.slice(0, index).every(card => saved.learned.includes(card.id))
+      ? { ...saved, cursor: index } : saved;
+  });
   const [feedbackId, setFeedbackId] = useState<string | null>(() => state.active ? state.attempts.filter(a => a.taskId === state.active?.taskId && Date.parse(a.submittedAt) >= Date.parse(state.active.startedAt)).at(-1)?.id ?? null : null);
+  const [returnedWords, setReturnedWords] = useState<number[]>([]);
   const [phase, setPhase] = useState<'model' | 'activity'>(() => state.active ? 'activity' : 'model');
   const persist = (next: ReleaseState) => { storage.write(releaseStateKey(course), JSON.stringify(next)); setState(next); };
   const task = course.tasks.find(q => q.id === state.active?.taskId);
   const checked = state.attempts.find(a => a.id === feedbackId);
-  const card = course.cards[state.cursor];
+  const phraseComplete = !!phraseTopic && state.cursor === course.cards.length && state.learned.length === course.cards.length;
+  const currentCard = phraseComplete ? course.cards.at(-1) : course.cards[state.cursor];
+  const card = !phraseTopic || (currentCard && phraseTopic.cardIds.includes(currentCard.id)) ? currentCard : undefined;
+  const phraseCardNumber = phraseTopic && card ? phraseTopic.cardIds.indexOf(card.id) + 1 : phraseTopic?.cardIds.length ?? 0;
   function begin(next: ReleaseState, cardId?: string) {
     const choice = selectReleaseTask(course, next, Date.now(), cardId);
     if (!choice) return;
+    setReturnedWords([]);
     setFeedbackId(null); setPhase('activity');
     const now = new Date().toISOString();
     persist({ ...next, round: mode === 'practice' ? next.round ?? { id: crypto.randomUUID(), startedAt: now, limit: 10 } : next.round, active: { taskId: choice.task.id, draft: '', helpUsed: false, startedAt: now, selectionReason: choice.reason, origin: mode, learningCardId: mode === 'learn' ? cardId ?? null : null } });
@@ -116,25 +143,95 @@ export function A13ReleaseCourse({ course, mode, onTrialComplete }: { course: Re
       }
       begin({ ...state, active: null }); return;
     }
-    persist({ ...state, cursor: state.active.learningCardId === card?.id ? Math.min(course.cards.length, state.cursor + 1) : state.cursor, active: null }); setFeedbackId(null); setPhase('model'); onTrialComplete?.();
+    const cursor = state.active.learningCardId === card?.id ? Math.min(course.cards.length, state.cursor + 1) : state.cursor;
+    persist({ ...state, cursor, active: null });
+    setFeedbackId(null);
+    setPhase('model');
+    const nextCard = course.cards[cursor];
+    if (nextCard) onAdvancePhraseTopic?.(nextCard.id);
+    onTrialComplete?.();
   }
   const selected = task && state.active ? releaseOrderIndices(state.active.draft, task) : [];
+  const isLastPhraseCheck = !!phraseTopic && state.active?.origin === 'learn'
+    && state.active.learningCardId === card?.id && state.cursor === course.cards.length - 1
+    && state.learned.length === course.cards.length;
   const canCheck = task && state.active && (task.kind === 'order' ? selected.length === task.tokens.length : !!state.active.draft.trim());
-  return <section className="release-course phrase-teaching-models">
-    <header className="page-heading"><Link href={`/lesson/${course.lessonId}`}>บท {Number(course.lessonId.slice(1))}</Link><h1>{course.title}</h1><p>{course.purpose}</p></header>
-    {course.skill === 'vocabulary' && <div className="release-article-legend"><ArticleLegend /></div>}
-    <nav className="release-navigation"><Link href={`/learn/${course.lessonId}/${course.skill}`}>เรียนรู้</Link><Link href={`/practice/${course.lessonId}/${course.skill}`}>ฝึกสิ่งที่เรียนแล้ว</Link></nav>
-    {(mode === 'learn' && phase === 'model' || !!state.active?.helpUsed && !checked) && course.glossary.length > 0 && <details className="release-glossary"><summary>คำศัพท์ช่วยเข้าใจตัวอย่าง</summary>{course.glossary.map(entry => <div key={entry.text}><p lang="de">{entry.noun ? <NounText text={entry.text} item={nounItem(entry.noun)} /> : entry.text} · {entry.meaning}</p><DialogueAudio source={entry.audio} label="ฟังคำศัพท์" /></div>)}</details>}
-    {phase === 'activity' && task && state.active ? <article className="release-card phrase-teaching-task">
-      {state.active.origin !== mode && <p role="status">ทำโจทย์ที่ค้างให้เสร็จ แล้วกลับไป{mode === 'learn' ? 'เรียน' : 'ฝึก'}</p>}<p className="release-note">{state.active.selectionReason}</p>{mode === 'practice' && state.round && <p>รอบละไม่เกิน 10 ข้อ · ตอบแล้ว {state.attempts.filter(a => Date.parse(a.submittedAt) >= Date.parse(state.round?.startedAt ?? '')).length}</p>}<h2>{task.prompt}</h2><Context rows={task.context} />
-      {task.cue && <p lang="de" className="release-cue">{!task.articleTarget && !task.spelling && task.noun ? <NounText text={task.cue} item={nounItem(task.noun)} /> : task.cue}</p>}
+  const dialogueTarget = phraseTopic && task && task.kind !== 'write' && task.cue
+    ? /-([AB])-(?:try-)?v[0-9]+$/.exec(task.id)?.[1]
+    : undefined;
+  const responseControls = task && state.active && <>
       {task.startWith && <p>เริ่มด้วย <strong lang="de">{task.startWith}</strong></p>}
+      {task.kind === 'choice' && dialogueTarget && <div className="release-order-answer l15-phrase-blank" aria-live="polite">
+        <span lang={state.active.draft ? 'de' : undefined}>{state.active.draft || 'เลือกคำตอบด้านล่าง'}</span>
+      </div>}
       {task.kind === 'choice' && <div className="release-options">{task.options.map(option => <button className={`button secondary${state.active?.draft === option ? ' selected' : ''}`} aria-pressed={state.active?.draft === option} disabled={!!checked} onClick={() => draft(option)} key={option}>{option}</button>)}</div>}
       {task.kind === 'write' && <div className="release-answer-area">{task.spelling && task.noun && <NounPrefix noun={{ article: task.noun.article, color: task.noun.plural ? 'plural' : task.noun.article, label: `${task.noun.article} ${task.noun.word}` }} />}<input aria-label="คำตอบภาษาเยอรมัน" autoComplete="off" autoCapitalize="off" spellCheck={false} disabled={!!checked} value={state.active.draft} onChange={event => draft(event.target.value)} />{!checked && <div className="release-characters">{['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'].map(letter => <button className="button secondary" key={letter} onClick={() => draft((state.active?.draft ?? '') + letter)}>{letter}</button>)}</div>}</div>}
-      {task.kind === 'order' && <><div className="release-order-answer" lang="de" aria-live="polite">{selected.length ? selected.map((index, at) => <button className="button secondary" key={index} disabled={!!checked} aria-label={`คืนคำ ${task.tokens[index]}`} onClick={() => draft(JSON.stringify(selected.filter((_, position) => position !== at)))}>{task.tokens[index]}</button>) : 'เลือกคำตามลำดับ'}</div><div className="release-options">{task.tokens.map((token, index) => <button className="button secondary" key={index} disabled={!!checked || selected.includes(index)} onClick={() => draft(JSON.stringify([...selected, index]))}>{token}</button>)}</div>{!checked && <button className="button secondary" onClick={() => draft(JSON.stringify(selected.slice(0, -1)))}>ย้อนคำล่าสุด</button>}</>}
-      {!checked ? <div className="release-actions"><button className="button primary" disabled={!canCheck} onClick={check}>ตรวจคำตอบ</button><button className="button secondary" disabled={state.active.helpUsed} onClick={() => persist({ ...state, active: state.active ? { ...state.active, helpUsed: true } : null })}>ดูตัวอย่างช่วย</button></div> : <div className="release-feedback" role="status"><h3>{checked.correct ? 'ถูกต้อง' : 'ลองเทียบกับตัวอย่างนี้'}</h3><p>คำตอบของคุณ: <span lang="de">{checked.response}</span></p><p>คำตอบ: <span lang="de">{task.spelling && task.noun ? <NounText text={`${task.noun.article} ${task.noun.word}`} item={nounItem(task.noun)} /> : task.acceptedAnswers[0]}</span></p>{task.articleTarget && task.noun && <p><NounText text={`${task.noun.article} ${task.noun.word}`} item={nounItem(task.noun)} /></p>}<Models models={task.feedback.models} noun={task.noun} /><p data-feedback-category={releaseResponseFeedback(course, task, checked.response).category}>{releaseResponseFeedback(course, task, checked.response).message}</p><button className="button primary" onClick={next}>{mode === 'learn' ? 'เรียนประเด็นต่อไป' : 'โจทย์แนะนำถัดไป'}</button>{mode === 'learn' && <Link className="button secondary" href={`/practice/${course.lessonId}/${course.skill}/basic?guided=${encodeURIComponent(state.active.learningCardId ?? '')}`} onClick={() => persist({ ...state, active: null, cursor: state.active?.learningCardId === card?.id ? Math.min(course.cards.length, state.cursor + 1) : state.cursor })}>ฝึกสิ่งที่เพิ่งเรียน</Link>}</div>}
+      {task.kind === 'order' && <>
+        <div className={`release-order-answer${dialogueTarget ? ' l15-phrase-blank' : ''}`} lang={selected.length ? 'de' : undefined} aria-live="polite">
+          {selected.length ? selected.map(index =>
+            <button className="button secondary" key={index} disabled={!!checked} aria-label={`คืนคำ ${task.tokens[index]}`} onClick={() => {
+              if (phraseTopic) setReturnedWords(words => [...words.filter(word => word !== index), index]);
+              draft(JSON.stringify(selected.filter(word => word !== index)));
+            }}>{task.tokens[index]}</button>
+          ) : 'เลือกคำตามลำดับ'}
+        </div>
+        <div className="release-options">
+          {[
+            ...task.tokens.flatMap((_, index) => returnedWords.includes(index) ? [] : [index]),
+            ...returnedWords,
+          ].filter(index => !phraseTopic || !selected.includes(index)).map(index => (
+            <button className="button secondary" key={index} disabled={!!checked || selected.includes(index)} lang="de" onClick={() => draft(JSON.stringify([...selected, index]))}>{task.tokens[index]}</button>
+          ))}
+        </div>
+        {!phraseTopic && !checked && <button className="button secondary" onClick={() => draft(JSON.stringify(selected.slice(0, -1)))}>ย้อนคำล่าสุด</button>}
+      </>}
+  </>;
+  return <section className={`release-course phrase-teaching-models${phraseTopic ? ' guided-learning phrase-dialogue-learning l15-phrase-topic' : ''}`}>
+    {phraseTopic ? <h1 className="sr-only">{phraseTopic.title}</h1> : <header className="page-heading"><Link href={`/lesson/${course.lessonId}`}>บท {Number(course.lessonId.slice(1))}</Link><h1>{course.title}</h1><p>{course.purpose}</p></header>}
+    {course.skill === 'vocabulary' && <div className="release-article-legend"><ArticleLegend /></div>}
+    {phraseTopic ? <div className="vocabulary-image-progress" aria-label={`บทสนทนา ${phraseCardNumber} จาก ${phraseTopic.cardIds.length}`}>
+      <span>{phraseCardNumber} / {phraseTopic.cardIds.length}</span>
+      <div className="vocabulary-image-progress-track" aria-hidden="true"><span style={{ width: `${phraseCardNumber / phraseTopic.cardIds.length * 100}%` }} /></div>
+    </div> : <nav className="release-navigation"><Link href={`/learn/${course.lessonId}/${course.skill}`}>เรียนรู้</Link><Link href={`/practice/${course.lessonId}/${course.skill}`}>ฝึกสิ่งที่เรียนแล้ว</Link></nav>}
+    {!phraseTopic && (mode === 'learn' && phase === 'model' || !!state.active?.helpUsed && !checked) && course.glossary.length > 0 && <details className="release-glossary"><summary>คำศัพท์ช่วยเข้าใจตัวอย่าง</summary>{course.glossary.map(entry => <div key={entry.text}><p lang="de">{entry.noun ? <NounText text={entry.text} item={nounItem(entry.noun)} /> : entry.text} · {entry.meaning}</p><DialogueAudio source={entry.audio} label="ฟังคำศัพท์" /></div>)}</details>}
+    {phase === 'activity' && task && state.active ? <article className="release-card phrase-teaching-task">
+      {state.active.origin !== mode && <p role="status">ทำโจทย์ที่ค้างให้เสร็จ แล้วกลับไป{mode === 'learn' ? 'เรียน' : 'ฝึก'}</p>}{!phraseTopic && <p className="release-note">{state.active.selectionReason}</p>}{mode === 'practice' && state.round && <p>รอบละไม่เกิน 10 ข้อ · ตอบแล้ว {state.attempts.filter(a => Date.parse(a.submittedAt) >= Date.parse(state.round?.startedAt ?? '')).length}</p>}<h2>{phraseTopic ? task.kind === 'order' ? 'เรียงคำให้เป็นประโยค' : task.kind === 'choice' ? 'เลือกคำตอบให้ตรงกับสถานการณ์' : 'เขียนประโยคภาษาเยอรมัน' : task.prompt}</h2>
+      {dialogueTarget ? <div className="l15-phrase-model-layout l15-phrase-exercise-layout">
+        <aside aria-label="สถานการณ์"><L15PhraseContext rows={task.context}/></aside>
+        <div className="l15-phrase-exercise-turns">
+          {(['A', 'B'] as const).map(speaker => <div className="l15-phrase-exercise-turn" key={speaker}>
+            <span className="release-speaker" aria-label={speaker === 'A' ? 'A คำถาม' : 'B คำตอบ'}>{speaker}</span>
+            {speaker === dialogueTarget
+              ? <div className="l15-phrase-response" role="group" aria-label={`เติมประโยค ${speaker}`}>{responseControls}</div>
+              : <p className="release-cue" lang="de">{task.cue}</p>}
+          </div>)}
+        </div>
+      </div> : phraseTopic ? <L15PhraseContext rows={task.context}/> : <Context rows={task.context}/>}
+      {!dialogueTarget && task.cue && <p lang="de" className="release-cue">{!task.articleTarget && !task.spelling && task.noun ? <NounText text={task.cue} item={nounItem(task.noun)} /> : task.cue}</p>}
+      {!dialogueTarget && responseControls}
+      {!checked ? <div className="release-actions"><button className="button primary" disabled={!canCheck} onClick={check}>ตรวจคำตอบ</button><button className="button secondary" disabled={state.active.helpUsed} onClick={() => persist({ ...state, active: state.active ? { ...state.active, helpUsed: true } : null })}>ดูตัวอย่างช่วย</button></div> : <div className="release-feedback" role="status"><h3>{checked.correct ? 'ถูกต้อง' : 'ลองเทียบกับตัวอย่างนี้'}</h3><p>คำตอบของคุณ: <span lang="de">{checked.response}</span></p><p>คำตอบ: <span lang="de">{task.spelling && task.noun ? <NounText text={`${task.noun.article} ${task.noun.word}`} item={nounItem(task.noun)} /> : task.acceptedAnswers[0]}</span></p>{task.articleTarget && task.noun && <p><NounText text={`${task.noun.article} ${task.noun.word}`} item={nounItem(task.noun)} /></p>}{phraseTopic ? <L15PhraseDialogue key={task.id} models={task.feedback.models} glossary={course.glossary}/> : <Models models={task.feedback.models} noun={task.noun} />}<p data-feedback-category={releaseResponseFeedback(course, task, checked.response).category}>{releaseResponseFeedback(course, task, checked.response).message}</p>{isLastPhraseCheck ? <div className="guided-navigation">
+        <Link className="button secondary" href="/learn/L15/phrases" onNavigate={next}>กลับไปเลือกหัวข้อ</Link>
+        <Link className="button primary" href="/practice/L15/phrases" onNavigate={next}>ฝึกสิ่งที่เพิ่งเรียน</Link>
+      </div> : <button className="button primary" onClick={next}>{phraseTopic ? 'ถัดไป' : mode === 'learn' ? 'เรียนประเด็นต่อไป' : 'โจทย์แนะนำถัดไป'}</button>}{mode === 'learn' && !phraseTopic && <Link className="button secondary" href={`/practice/${course.lessonId}/${course.skill}/basic?guided=${encodeURIComponent(state.active.learningCardId ?? '')}`} onClick={() => persist({ ...state, active: null, cursor: state.active?.learningCardId === card?.id ? Math.min(course.cards.length, state.cursor + 1) : state.cursor })}>ฝึกสิ่งที่เพิ่งเรียน</Link>}</div>}
       <ExerciseReportButton context={{lessonId:course.lessonId,skill:course.skill,questionId:task.id,questionVersion:task.version,bankKey:releaseStateKey(course),...(state.round?{sessionId:state.round.id}:{}),prompt:[task.prompt,task.cue,task.startWith?"เริ่มด้วย "+task.startWith:"",...task.context.map(row=>row.join(" · ")),task.kind==='choice'?task.options.join(" | "):""].filter(Boolean).join("\n"),learnerAnswer:checked?.response??(task.kind==='order'?selected.map(index=>task.tokens[index]).join(' '):state.active.draft),checked:!!checked,...(checked?{correct:checked.correct,expectedAnswers:task.acceptedAnswers,feedback:releaseResponseFeedback(course,task,checked.response).message}:{})}} />
-      {state.active.helpUsed && !checked && <div className="release-help"><p>คำตอบนี้จะบันทึกว่าใช้ตัวช่วย</p>{course.cards.filter(c => task.requiredCardIds.includes(c.id)).map(c => <Card card={c} key={c.id} />)}</div>}
-    </article> : mode === 'learn' && card ? <><p>ประเด็น {state.cursor + 1} / {course.cards.length}</p><progress value={state.cursor} max={course.cards.length} /><Card card={card} /><button className="button primary" onClick={learnAndTry}>ลองใช้สิ่งที่เพิ่งเรียน</button></> : <article className="release-card"><h2>{mode === 'learn' ? 'เรียนครบส่วนนี้แล้ว' : 'ฝึกจากสิ่งที่เรียนแล้ว'}</h2><p>เรียนแล้ว {state.learned.length} / {course.cards.length} ประเด็น</p><p>ผลจะแยกตามสิ่งที่โจทย์วัด การดูตัวอย่างหรือทำถูกครั้งเดียวยังไม่ถือว่าชำนาญ</p>{state.learned.length ? <button className="button primary" onClick={() => begin({ ...state, active: null })}>เริ่มรอบแนะนำ</button> : <Link className="button primary" href={`/learn/${course.lessonId}/${course.skill}`}>เริ่มเรียนก่อนฝึก</Link>}<div className="release-topic-list">{course.cards.filter(c => state.learned.includes(c.id)).map(c => <button className="button secondary" key={c.id} onClick={() => begin({ ...state, active: null }, c.id)}>ฝึก {c.title}</button>)}</div></article>}
+      {state.active.helpUsed && !checked && <div className="release-help"><p>คำตอบนี้จะบันทึกว่าใช้ตัวช่วย</p>{course.cards.filter(c => task.requiredCardIds.includes(c.id)).map(c => phraseTopic
+        ? <article className="release-card" key={c.id}><h3>{c.purpose}</h3><Context rows={c.context}/><L15PhraseDialogue models={c.models} glossary={course.glossary}/></article>
+        : <Card card={c} key={c.id} />)}</div>}
+    </article> : phraseTopic ? card ? <article className="guided-card release-card phrase-teaching-models">
+      <h2>{card.purpose}</h2>
+      <div className="l15-phrase-model-layout">
+        <aside aria-label="สถานการณ์">
+          <L15DialogueAudio models={card.models}/>
+          <L15PhraseContext rows={card.context}/>
+        </aside>
+        <L15PhraseDialogue key={card.id} models={card.models} glossary={course.glossary} audioInContext/>
+      </div>
+      <div className="guided-navigation">
+        <Link className="button secondary" href="/learn/L15/phrases">กลับไปเลือกหัวข้อ</Link>
+        {phraseComplete
+          ? <Link className="button primary" href="/practice/L15/phrases">ฝึกสิ่งที่เพิ่งเรียน</Link>
+          : <button className="button primary" onClick={learnAndTry}>ลองตอบ</button>}
+      </div>
+    </article> : null : mode === 'learn' && card ? <><p>ประเด็น {state.cursor + 1} / {course.cards.length}</p><progress value={state.cursor} max={course.cards.length} /><Card card={card} /><div><button className="button primary" onClick={learnAndTry}>ลองใช้สิ่งที่เพิ่งเรียน</button></div></> : <article className="release-card"><h2>{mode === 'learn' ? 'เรียนครบส่วนนี้แล้ว' : 'ฝึกจากสิ่งที่เรียนแล้ว'}</h2><p>เรียนแล้ว {state.learned.length} / {course.cards.length} ประเด็น</p><p>ผลจะแยกตามสิ่งที่โจทย์วัด การดูตัวอย่างหรือทำถูกครั้งเดียวยังไม่ถือว่าชำนาญ</p>{state.learned.length ? <button className="button primary" onClick={() => begin({ ...state, active: null })}>เริ่มรอบแนะนำ</button> : <Link className="button primary" href={`/learn/${course.lessonId}/${course.skill}`}>เริ่มเรียนก่อนฝึก</Link>}<div className="release-topic-list">{course.cards.filter(c => state.learned.includes(c.id)).map(c => <button className="button secondary" key={c.id} onClick={() => begin({ ...state, active: null }, c.id)}>ฝึก {c.title}</button>)}</div></article>}
   </section>;
 }
