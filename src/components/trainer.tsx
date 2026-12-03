@@ -1,9 +1,10 @@
 "use client";
-import {ReleaseGrammarLearning} from './release-grammar-learning';
 import { useContent } from "./content-provider";
 import { A13ReleaseCourse, findReleaseCourse } from './a13-release-course';
-import { L15PhraseLearning } from './l15-phrase-learning';
 import { A13ReleasePractice } from './a13-release-practice';
+import { L15PhraseLearning } from './l15-phrase-learning';
+import { L15GrammarLearning } from './l15-grammar-learning';
+import { ReleaseGrammarLearning } from './release-grammar-learning';
 import { ReleaseVocabularyLearning } from './release-vocabulary-learning';
 import { parseReleaseState, releaseStateKey } from '@/lib/a13-release';
 import { l02VocabularyProgress } from "@/lib/l02-vocabulary-progress";
@@ -269,9 +270,9 @@ function App() {
     page = (allowUnlearnedPractice || isL13GrammarPracticeAvailable(user)) && user
       ? <GrammarPilot userId={user.id} topic={path.endsWith("/daily") ? "daily" : path.endsWith("/dativ-pilot") ? "dative" : path.endsWith("/es-gibt") ? "esGibt" : path.endsWith("/verbs") ? "verbs" : "basic"} learnedItemIds={history.exposures.map(entry => entry.item_id)} />
       : <div className="page-heading"><h1>ชุดนี้เปิดเฉพาะบัญชีทดลอง</h1><Link href="/practice">กลับไปแบบฝึกหัด</Link></div>;
-  else if ((parts[0]==='learn'&&parts[1]==='L15'&&parts[2]==='grammar')||path==='/learn/L15/grammar/preview-ownership') {
+  else if (path === '/learn/L15/grammar/preview-ownership') {
     const course=findReleaseCourse('L15','grammar');
-    page=course&&user?<ReleaseGrammarLearning course={course} topicSlug={parts[3]==='preview-ownership'?'possessivartikel':parts[3]}/>:null;
+    page=course&&user?<L15GrammarLearning course={course}/>:null;
   }
   else if ((parts[0] === 'learn' || parts[0] === 'practice') && /^L1[5-8]$/.test(parts[1] ?? '') && findReleaseCourse(parts[1], parts[2] ?? '')) {
     const course = findReleaseCourse(parts[1], parts[2]);
@@ -279,6 +280,8 @@ function App() {
       ? <A13ReleasePractice key={`${user.id}:${course.lessonId}:${course.skill}`} course={course} userId={user.id} guidedCardId={searchParams.get('guided') ?? undefined} resumeId={searchParams.get('resume') ?? undefined} afterLearning={course.skill === 'vocabulary' && searchParams.get('from') === 'learn'} />
       : course.skill === 'vocabulary'
       ? <ReleaseVocabularyLearning key={`${user.id}:${course.lessonId}:vocabulary`} course={course} path={path} resumePrevious={searchParams.get('resume') === 'previous'} />
+      : course.skill === 'grammar'
+      ? <ReleaseGrammarLearning key={`${user.id}:${course.lessonId}:grammar:${parts[3] ?? 'entry'}`} course={course} topicSlug={parts[3]} />
       : course.lessonId === 'L15' && course.skill === 'phrases'
       ? <L15PhraseLearning key={`${user.id}:L15:phrases:${parts[3] ?? 'entry'}`} course={course} slug={parts[3]} />
       : <A13ReleaseCourse key={`${user.id}:${course.lessonId}:${course.skill}:learn`} course={course} mode="learn" /> : null;

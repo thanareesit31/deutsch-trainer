@@ -38,3 +38,14 @@ The existing provider merges remote release states before saving and applies acc
 Local SQL/RLS tests pass for the question registry, taught-page boundaries, immutable first answers, legacy answers/pending drafts, old-client UI preservation and account isolation. Existing release unit tests pass, and the unchanged twelve-course database suite passes. The normal-route browser test passes with two ordinary authenticated accounts, including reload/sign-in resume, partial token and text drafts, annotated colors and starting a server-validated Practice round.
 
 The isolated production build passes. It uses only the L15 changes, leaving unrelated local lesson drafts out. A separate production-runtime walkthrough against hosted Supabase verifies the five cards and ten checks, persistence, legacy records, read/write RLS and Practice entry. Two disposable audit accounts are used; no existing learner is edited. Hosted migration registers ten questions and preserves the existing L15 checkpoint contents. Actual deployment and post-deployment checks are recorded separately in the release audit.
+
+
+## Local entry navigation revision, 26 November 2026
+
+Display five individual entry cards. Each route opens the selected card at its saved page and feedback, while existing preceding-card completion gates remain enforced. Keep the ten question IDs, grading, assistance, exposure and Practice selection unchanged. Entry selection updates only the active card and marks its rendered first teaching page seen, using the existing checkpoint validator. No new assessment or mastery inference. Released to ordinary authenticated accounts on 3 December 2026.
+
+The two-account walkthrough enters each continuation through its own index link, waits for saved selection, reloads, finishes all ten checks and verifies legacy first answers/drafts, colors, account isolation and Practice entry. The 3 December release keeps those account and assessment bindings.
+
+### Nominativ presentation, 27 November 2026
+
+The four saved teaching pages now present one noun group each. Each page pairs one noun with its matching sentence. The summary compares three examples with Anna as the owner. The plural teaching page explains the ending of the noun separately. Page indexes, existing first responses, task bindings, grading and Practice selection remain intact. The new sentence is a teaching model, without scored evidence. Released on 3 December 2026.

@@ -719,3 +719,7 @@ Existing pending vocabulary Learn trials never override the normal category entr
 ## L15 grammar account learning, 25 November 2026
 
 The ordinary L15 grammar topic uses the approved five-card teacher with sentence role colors/arrows, finite checks and account-backed drafts/first answers. Do not show the former one-card teacher or redirect learners to a tester-only preview. Retain historical questions, answers and learned eligibility; do not infer mastery from exposure or retroactively mark the new cards complete.
+
+## L15 grammar entry cards, 3 December 2026
+
+The L15 grammar index displays all five teaching cards with individual entry routes, completion state and sequential availability. Reopening a completed card restores its saved pages and feedback without removing first answers. Entering a card does not mark its checks complete. This entry is available to ordinary authenticated learner accounts.
