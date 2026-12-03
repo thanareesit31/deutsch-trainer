@@ -9,6 +9,8 @@ import {commitL15GuidedState,emptyL15GuidedState} from '@/lib/l15-grammar-state'
 import {l15GuidedCards} from '@/lib/l15-grammar-catalog';
 import {l15GrammarLearningCards} from '@/data/l15-grammar-learning';
 import {L15GrammarLearning} from './l15-grammar-learning';
+import {l16GrammarCards} from '@/lib/l16-grammar-cards';
+import {L16GrammarLearning} from './l16-grammar-learning';
 
 export function ReleaseGrammarLearning({ course, topicSlug }: { course: ReleaseCourse; topicSlug?: string }) {
   const storage = useLessonState();
@@ -44,6 +46,25 @@ export function ReleaseGrammarLearning({ course, topicSlug }: { course: ReleaseC
               if(latest.guidedL15 || index>0)storage.write(releaseStateKey(course),JSON.stringify(next));
             }}>{content}</Link>
           : <div key={card.id} className="alphabet-entry-card" aria-disabled="true">{content}</div>;
+      })}
+    </main>;
+  }
+  if (course.lessonId === 'L16') {
+    const cards = l16GrammarCards(course);
+    const completed = state.guidedL16?.completed.length ?? 0;
+    const requested = cards.findIndex(entry => entry.slug === topicSlug);
+    if (requested >= 0 && requested <= completed) return <L16GrammarLearning key={requested} course={course} index={requested}/>;
+    return <main className="vocabulary-learning" aria-label="การ์ดไวยากรณ์บท 16">
+      {cards.map((entry, index) => {
+        const available = index <= completed;
+        const content = <>
+          <span className="alphabet-entry-symbols" aria-hidden="true">{entry.symbol}</span>
+          <span className="alphabet-entry-copy"><span className="eyebrow">GRAMMATIK · {index + 1} / 5</span><span className="alphabet-entry-title"><strong>{entry.title}</strong></span><small>{entry.purpose}</small><small>{index < completed ? 'เรียนแล้ว · ทบทวนได้' : available ? 'เรียนต่อ' : 'เรียนการ์ดก่อนหน้าให้ครบก่อน'}</small></span>
+          <span className="alphabet-entry-arrow" aria-hidden="true">→</span>
+        </>;
+        return available
+          ? <Link key={entry.slug} className="alphabet-entry-card" href={`/learn/L16/grammar/${entry.slug}`}>{content}</Link>
+          : <div key={entry.slug} className="alphabet-entry-card" aria-disabled="true">{content}</div>;
       })}
     </main>;
   }

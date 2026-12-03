@@ -723,3 +723,7 @@ The ordinary L15 grammar topic uses the approved five-card teacher with sentence
 ## L15 grammar entry cards, 3 December 2026
 
 The L15 grammar index displays all five teaching cards with individual entry routes, completion state and sequential availability. Reopening a completed card restores its saved pages and feedback without removing first answers. Entering a card does not mark its checks complete. This entry is available to ordinary authenticated learner accounts.
+
+## L16 grammar teaching cards, 3 December 2026
+
+The L16 grammar index has five cards: in with a duration, vor with a duration, vor before an event, nach after an event, and a combined summary. They open in order; finishing a card unlocks the next. The summary completes the existing temporal-prepositions learning target and then offers Practice. Preserve the existing umbrella card ID, task IDs, answers, account attempts, pending drafts and Practice eligibility for earlier learners. Opening a card alone creates no scored evidence. The four explanation cards and summary are presentation and exposure evidence, not independent proficiency checks.

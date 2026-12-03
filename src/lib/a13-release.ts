@@ -1,4 +1,5 @@
 import {parseL15GuidedState,mergeL15GuidedState,type L15GuidedState} from './l15-grammar-state';
+import {parseL16GrammarState,mergeL16GrammarState,type L16GrammarState} from './l16-grammar-state';
 import type { DialogueAnnotatedPart } from './phrase-dialogue-learning';
 
 export type ReleaseSkill = 'vocabulary' | 'grammar' | 'phrases';
@@ -21,7 +22,7 @@ export type ReleaseTask = {
 export type ReleaseCourse = { lessonId: string; skill: ReleaseSkill; title: string; purpose: string; cards: ReleaseCard[]; tasks: ReleaseTask[]; glossary: { text: string; meaning: string; noun: ReleaseNoun | null; audio: string }[] };
 export type ReleaseAttempt = { id: string; taskId: string; response: string; correct: boolean; helpUsed: boolean; helpKnown?: boolean; submittedAt: string; selectionReason: string; sessionId?: string };
 export type ReleaseActive = { taskId: string; draft: string; helpUsed: boolean; startedAt: string; selectionReason: string; origin: 'learn' | 'practice' | null; learningCardId: string | null };
-export type ReleaseState = { version: 1; learned: string[]; cursor: number; active: ReleaseActive | null; attempts: ReleaseAttempt[]; round: { id: string; startedAt: string; limit: number } | null; guidedL15?: L15GuidedState };
+export type ReleaseState = { version: 1; learned: string[]; cursor: number; active: ReleaseActive | null; attempts: ReleaseAttempt[]; round: { id: string; startedAt: string; limit: number } | null; guidedL15?: L15GuidedState; guidedL16?: L16GrammarState };
 export const releaseStateKey = (course: Pick<ReleaseCourse, 'lessonId' | 'skill'>) => `deutsch-trainer-release-course-v1-${course.lessonId}-${course.skill}`;
 export const emptyReleaseState = (): ReleaseState => ({ version: 1, learned: [], cursor: 0, active: null, attempts: [], round: null });
 const record = (value: unknown): value is Record<string, unknown> => typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -59,7 +60,8 @@ export function parseReleaseState(raw: string | null, course: ReleaseCourse): Re
     round = { id: r.id, startedAt: r.startedAt, limit: r.limit };
   }
   const guidedL15=value.guidedL15===undefined?undefined:parseL15GuidedState(value.guidedL15,attempts);
-  return { version: 1, learned, cursor: value.cursor, active, attempts, round,...(guidedL15?{guidedL15}:{}) };
+  const guidedL16=value.guidedL16===undefined?undefined:parseL16GrammarState(value.guidedL16);
+  return { version: 1, learned, cursor: value.cursor, active, attempts, round,...(guidedL15?{guidedL15}:{}),...(guidedL16?{guidedL16}:{}) };
 }
 
 export { selectReleaseTask, selectReleaseRound, isReleaseTaskUnlocked } from './a13-practice-selection';
@@ -83,5 +85,6 @@ export function mergeReleaseStates(remote: ReleaseState, pending: ReleaseState):
   const active = sameTrial && pending.active ? { ...pending.active, helpUsed: pending.active.helpUsed || remote.active?.helpUsed === true } : pending.active;
   const incoming = pending.attempts.filter(a => !ids.has(a.id)).map(attempt => remote.active?.helpUsed && attempt.taskId === remote.active.taskId && Date.parse(attempt.submittedAt) >= Date.parse(remote.active.startedAt) ? { ...attempt, helpUsed: true } : attempt);
   const guidedL15=mergeL15GuidedState(remote.guidedL15,pending.guidedL15);
-  return { ...pending,...(guidedL15?{guidedL15}:{}), active, learned: [...new Set([...remote.learned, ...pending.learned])], cursor: Math.max(remote.cursor, pending.cursor), attempts: [...remote.attempts, ...incoming] };
+  const guidedL16=mergeL16GrammarState(remote.guidedL16,pending.guidedL16);
+  return { ...pending,...(guidedL15?{guidedL15}:{}),...(guidedL16?{guidedL16}:{}), active, learned: [...new Set([...remote.learned, ...pending.learned])], cursor: Math.max(remote.cursor, pending.cursor), attempts: [...remote.attempts, ...incoming] };
 }

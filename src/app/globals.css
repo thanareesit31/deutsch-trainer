@@ -6921,6 +6921,32 @@ select {
 }
 
 .l15-phrase-entry > .button { margin-bottom: 12px; }
+.l16-grammar-learning { max-width: 1080px; }
+.l16-grammar-learning .ownership-heading { margin-bottom: 18px; }
+.l16-grammar-learning .ownership-heading p { margin: 4px 0 0; color: var(--muted); }
+.l16-grammar-layout { display: grid; grid-template-columns: minmax(230px, .85fr) minmax(0, 1.6fr); gap: 20px; align-items: start; }
+.l16-grammar-layout h2, .l16-grammar-dative h2 { margin: 0 0 10px; font-size: 17px; }
+.l16-grammar-context { padding: 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--soft); }
+.l16-grammar-context .release-context { margin: 0 0 16px; }
+.l16-grammar-context > p { margin: 0; line-height: 1.7; }
+.l16-grammar-example { min-width: 0; padding: 18px; border: 1px solid var(--line); border-radius: 16px; }
+.l16-grammar-example .release-model { padding: 0; margin: 0; }
+.l16-grammar-summary > p { margin: 0 0 18px; }
+.l16-summary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.l16-summary-item { padding: 13px 16px; border: 1px solid var(--line); border-radius: 14px; }
+.l16-summary-item h2 { margin: 0 0 5px; font-size: 15px; }
+.l16-summary-item strong { color: var(--green-dark); }
+.l16-summary-item p { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: space-between; margin: 8px 0 0; }
+.l16-summary-item p span[lang="de"] { font-weight: 650; }
+.l16-grammar-dative { margin-top: 20px; padding: 16px 18px; border-radius: 16px; background: var(--soft); }
+.l16-grammar-dative p { margin: 0; line-height: 1.7; }
+@media (max-width: 680px) {
+  .l16-grammar-layout { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .l16-grammar-context, .l16-grammar-example { padding: 12px; }
+  .l16-summary-grid { grid-template-columns: minmax(0, 1fr); }
+  .l16-summary-item { padding: 9px 12px; }
+  .l16-summary-item p { margin-top: 5px; }
+}
 .l15-phrase-entry .vocabulary-image-entry-card { margin-top: 0; }
 .l15-phrase-entry [aria-disabled="true"] { opacity: .72; }
 .l15-phrase-entry [aria-disabled="true"]:hover { transform: none; border-color: #e5e8db; }

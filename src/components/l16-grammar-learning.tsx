@@ -1,0 +1,66 @@
+"use client";
+
+import Link from 'next/link';
+import { useRouter } from 'next/navigation';
+import { ArrowRight } from 'lucide-react';
+import type { ReleaseCourse } from '@/lib/a13-release';
+import { parseReleaseState, releaseStateKey } from '@/lib/a13-release';
+import { l16GrammarCards } from '@/lib/l16-grammar-cards';
+import { emptyL16GrammarState } from '@/lib/l16-grammar-state';
+import { Context, Models } from './a13-release-course';
+import { useLessonState } from './lesson-state-provider';
+
+const summaryRows = [
+  ['จากตอนนี้ไปข้างหน้า', 'in + ระยะเวลา', 'in einer Stunde', 'อีกหนึ่งชั่วโมง'],
+  ['ย้อนจากตอนนี้', 'vor + ระยะเวลา', 'vor einem Tag', 'หนึ่งวันที่แล้ว'],
+  ['ก่อนเหตุการณ์', 'vor + เหตุการณ์', 'vor dem Termin', 'ก่อนนัด'],
+  ['หลังเหตุการณ์', 'nach + เหตุการณ์', 'nach dem Unterricht', 'หลังเลิกเรียน'],
+];
+
+export function L16GrammarLearning({ course, index }: { course: ReleaseCourse; index: number }) {
+  const router = useRouter();
+  const storage = useLessonState();
+  const cards = l16GrammarCards(course);
+  const card = cards[index];
+  if (!card) return null;
+
+  function next() {
+    const latest = parseReleaseState(storage.read(releaseStateKey(course)), course);
+    const current = latest.guidedL16 ?? emptyL16GrammarState();
+    if (index > current.completed.length) return;
+    const count = Math.max(current.completed.length, index + 1);
+    const completed = Array.from({ length: count }, (_, position) => position);
+    const learned = count === cards.length ? [...new Set([...latest.learned, course.cards[0].id])] : latest.learned;
+    storage.write(releaseStateKey(course), JSON.stringify({
+      ...latest,
+      guidedL16: { version: 1, completed },
+      learned,
+      cursor: count === cards.length ? Math.max(latest.cursor, 1) : latest.cursor,
+    }));
+    router.push(index === cards.length - 1 ? '/practice/L16/grammar' : `/learn/L16/grammar/${cards[index + 1].slug}`);
+  }
+
+  return <main className="guided-learning l16-grammar-learning" aria-label={`ไวยากรณ์บท 16 การ์ด ${index + 1} จาก 5`}>
+    <div className="vocabulary-image-progress"><span>{index + 1} / {cards.length}</span><div className="vocabulary-image-progress-track" aria-hidden="true"><span style={{ width: `${(index + 1) / cards.length * 100}%` }}/></div></div>
+    <section className="guided-card ownership-teaching-card">
+      <header className="ownership-heading"><h1>{card.title}</h1><p>{card.purpose}</p></header>
+      {index < 4 ? <div className="l16-grammar-layout">
+        <aside className="l16-grammar-context"><h2>ดูจุดอ้างอิงเวลา</h2><Context rows={card.context}/><p>{card.explanation}</p></aside>
+        <div className="l16-grammar-example"><h2>ดูประโยคตัวอย่าง</h2><Models models={card.models}/></div>
+      </div> : <div className="l16-grammar-summary">
+        <p>{card.explanation}</p>
+        <div className="l16-summary-grid">
+          {summaryRows.map(row => <article className="l16-summary-item" key={row[1]}>
+            <h2>{row[0]}</h2><strong>{row[1]}</strong>
+            <p><span lang="de">{row[2]}</span><span>{row[3]}</span></p>
+          </article>)}
+        </div>
+        <div className="l16-grammar-dative"><h2>สังเกตรูปคำหลังบุพบท</h2><p>ในตัวอย่างเหล่านี้ in, vor และ nach ใช้กับ Dativ: <span lang="de">einer Stunde</span>, <span lang="de">einem Tag</span>, <span lang="de">dem Termin</span> และ <span lang="de">dem Unterricht</span></p></div>
+      </div>}
+    </section>
+    <footer className="ownership-footer">
+      <Link className="button secondary" href={index === 0 ? '/learn/L16/grammar' : `/learn/L16/grammar/${cards[index - 1].slug}`}>{index === 0 ? 'กลับไปเลือกการ์ด' : 'ย้อนกลับ'}</Link>
+      <button className="button primary" onClick={next}>{index === cards.length - 1 ? 'เรียนครบแล้ว · ฝึกสิ่งที่เรียน' : 'หน้าถัดไป'}<ArrowRight size={18}/></button>
+    </footer>
+  </main>;
+}
