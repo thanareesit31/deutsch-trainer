@@ -10,4 +10,8 @@ test-results/
 .agents/*
 !.agents/skills/
 .agents/skills/*
+!.agents/skills/deutsch-trainer/
 !.agents/skills/build-phrase-practice/
+
+# Authenticated course originals and extracted worksheet text stay local.
+/source-materials/goethe-klassenbuch/

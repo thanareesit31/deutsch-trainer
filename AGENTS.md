@@ -17,12 +17,20 @@ Do not create, edit, move, or delete files outside the current repository.
 Do not modify system configuration, shell configuration, files in the home
 directory, or files belonging to other projects.
 
+## Deutsch mit Sun conversation decisions
+
+When working on Deutsch mit Sun, use the project skill at `.agents/skills/deutsch-trainer/SKILL.md` to recover prior lesson, design, and rollout decisions. Read the relevant reference and check the current state before continuing work from a prior chat.
+
 ## Product requirements and behavior
 
 - Before changing product behavior, read `docs/PRODUCT_BASELINE.md`.
 - If existing behavior conflicts with `docs/PRODUCT_BASELINE.md`, the baseline has higher priority.
 - After changing a requirement or user-facing behavior, update `docs/CHANGELOG_RE.md` with the date, what changed, why, and impact.
 - Do not change a core requirement without documenting its impact.
+
+## Production deployment
+
+Deploy through Git on `master` only. Commit the reviewed changes on `master` and push `master` to `origin` when a production release is authorized. Vercel deploys the pushed commit through its Git integration. Do not deploy manually through Vercel CLI, uploads, hooks, or the dashboard. Verify the Vercel deployment and its Git SHA when reporting a release.
 
 ## Adaptive learning is a core requirement
 

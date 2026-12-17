@@ -55,7 +55,7 @@ L02–L12 มีคำศัพท์หลักเดิมครบ ทัก
 
 ## Deploy บน Vercel
 
-นำเข้า Git repository/branch นี้เป็น Next.js project และใช้ root directory ของโปรเจกต์ จากนั้น Deploy การตั้งค่าใน `vercel.json` ใช้:
+Vercel ใช้ Git integration โดยตั้ง Production Branch เป็น `master` และ Root Directory เป็นรากโปรเจกต์ การตั้งค่าอยู่ใน `vercel.json`
 
 ```json
 {
@@ -66,7 +66,7 @@ L02–L12 มีคำศัพท์หลักเดิมครบ ทัก
 }
 ```
 
-หรือรัน `bunx vercel --prod` หลัง login ต้องตั้งค่า Supabase environment variables ตามหัวข้อบัญชีและ Progress ก่อน deploy
+เมื่อพร้อมเผยแพร่ ให้ commit งานที่ตรวจแล้วบน `master` แล้วรัน `git push origin master` Vercel จะ deploy จาก commit ที่ push ขึ้นไป ใช้เส้นทาง Git นี้สำหรับ production ทุกครั้ง ตรวจว่า SHA ของ deployment ตรงกับ commit ที่ตั้งใจเผยแพร่ และตั้งค่า Supabase environment variables ใน Vercel ตามหัวข้อบัญชีและ Progress
 
 ตรวจ `GET /api/health` หลัง deploy: ต้องได้ `status: "ok"`, `runtime: "bun"` และ `vocabulary: 181`
 
