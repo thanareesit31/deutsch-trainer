@@ -162,7 +162,7 @@ export const getLevel = (id: string) => {
   const lessonNumber = Number(id.slice(1));
   if (lessonNumber <= 6) return "A1.1";
   if (lessonNumber <= 12) return "A1.2";
-  return "A1.3";
+  return lessonNumber >= 19 && lessonNumber <= 24 ? "A1.4" : "A1.3";
 };
 export const modeLabels: Record<Mode, string> = {
   flash: "Flashcards",

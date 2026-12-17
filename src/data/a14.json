@@ -1,0 +1,1522 @@
+{
+  "lessons": [
+    {
+      "id": "L19",
+      "number": 19,
+      "level": "A1.4",
+      "title": "Jetzt sei doch nicht gleich sauer!",
+      "thai": "งานบ้านและการขอให้ช่วย",
+      "topics": "Haushalt, Geräte und Bedienung, Reaktionen",
+      "targets": [
+        {
+          "id": "L19-V001",
+          "group": "Haushalt",
+          "kind": "noun",
+          "title": "der Müll",
+          "plural": "—",
+          "meaning": "ขยะ",
+          "image": "/images/lektion-19-vocabulary/L19-V001-anime.png",
+          "audio": "/audio/a14-vocabulary/6e22c9dafc8c675addf8.mp3"
+        },
+        {
+          "id": "L19-V002",
+          "group": "Haushalt",
+          "kind": "noun",
+          "title": "der Abfall",
+          "plural": "die Abfälle",
+          "meaning": "ขยะหรือของที่ทิ้ง",
+          "image": "/images/lektion-19-vocabulary/L19-V002-anime.png",
+          "audio": "/audio/a14-vocabulary/b119a2d89e84219f021c.mp3"
+        },
+        {
+          "id": "L19-V003",
+          "group": "Haushalt",
+          "kind": "noun",
+          "title": "der Haushalt",
+          "plural": "die Haushalte",
+          "meaning": "งานบ้านและการดูแลบ้าน",
+          "image": "/images/lektion-19-vocabulary/L19-V003-anime.png",
+          "audio": "/audio/a14-vocabulary/efbe6a8243b660c2e4be.mp3"
+        },
+        {
+          "id": "L19-V004",
+          "group": "Haushalt",
+          "kind": "noun",
+          "title": "die Spülmaschine",
+          "plural": "die Spülmaschinen",
+          "meaning": "เครื่องล้างจาน",
+          "image": "/images/lektion-19-vocabulary/L19-V004-anime.png",
+          "audio": "/audio/a14-vocabulary/06235fcb9823ede0d845.mp3"
+        },
+        {
+          "id": "L19-V005",
+          "group": "Haushalt",
+          "kind": "noun",
+          "title": "das Geschirr",
+          "plural": "—",
+          "meaning": "จานชามและเครื่องใช้บนโต๊ะอาหาร",
+          "image": "/images/lektion-19-vocabulary/L19-V005-anime.png",
+          "audio": "/audio/a14-vocabulary/92c2dccc72dfe6b6b9e2.mp3"
+        },
+        {
+          "id": "L19-V006",
+          "group": "Haushalt",
+          "kind": "noun",
+          "title": "der Boden",
+          "plural": "die Böden",
+          "meaning": "พื้น",
+          "image": "/images/lektion-19-vocabulary/L19-V006-anime.png",
+          "audio": "/audio/a14-vocabulary/7a7e3f00eba3fa714bea.mp3"
+        },
+        {
+          "id": "L19-V007",
+          "group": "Haushalt",
+          "kind": "noun",
+          "title": "die Tüte",
+          "plural": "die Tüten",
+          "meaning": "ถุง",
+          "image": "/images/lektion-19-vocabulary/L19-V007-anime.png",
+          "audio": "/audio/a14-vocabulary/8617b1ff5f413abaf47c.mp3"
+        },
+        {
+          "id": "L19-V008",
+          "group": "Haushalt",
+          "kind": "verb",
+          "title": "rausbringen",
+          "plural": "—",
+          "meaning": "นำออกไปทิ้ง",
+          "image": "/images/lektion-19-vocabulary/L19-V008-anime.png",
+          "audio": "/audio/a14-vocabulary/552f99c3277896e9a2bf.mp3"
+        },
+        {
+          "id": "L19-V009",
+          "group": "Haushalt",
+          "kind": "verb",
+          "title": "ausräumen",
+          "plural": "—",
+          "meaning": "นำของออกจากภาชนะหรือเครื่อง",
+          "image": "/images/lektion-19-vocabulary/L19-V009-anime.png",
+          "audio": "/audio/a14-vocabulary/c069484f8eba8c78a379.mp3"
+        },
+        {
+          "id": "L19-V010",
+          "group": "Haushalt",
+          "kind": "verb",
+          "title": "putzen",
+          "plural": "—",
+          "meaning": "ทำความสะอาด",
+          "image": "/images/lektion-19-vocabulary/L19-V010-anime.png",
+          "audio": "/audio/a14-vocabulary/3b5f95dd3c4ed7443d46.mp3"
+        },
+        {
+          "id": "L19-V011",
+          "group": "Haushalt",
+          "kind": "verb",
+          "title": "wischen",
+          "plural": "—",
+          "meaning": "เช็ดหรือถู",
+          "image": "/images/lektion-19-vocabulary/L19-V011-anime.png",
+          "audio": "/audio/a14-vocabulary/b2649eedd26b396deab3.mp3"
+        },
+        {
+          "id": "L19-V012",
+          "group": "Haushalt",
+          "kind": "adjective",
+          "title": "sauber",
+          "plural": "—",
+          "meaning": "สะอาด",
+          "image": "/images/lektion-19-vocabulary/L19-V012-anime.png",
+          "audio": "/audio/a14-vocabulary/2a4e73d234fff47bd2ce.mp3"
+        },
+        {
+          "id": "L19-V013",
+          "group": "Haushalt",
+          "kind": "adjective",
+          "title": "schmutzig",
+          "plural": "—",
+          "meaning": "สกปรก",
+          "image": "/images/lektion-19-vocabulary/L19-V013-anime.png",
+          "audio": "/audio/a14-vocabulary/ba156ca515793a87ea7e.mp3"
+        },
+        {
+          "id": "L19-V014",
+          "group": "Geräte und Bedienung",
+          "kind": "noun",
+          "title": "die Maschine",
+          "plural": "die Maschinen",
+          "meaning": "เครื่องจักรหรือเครื่องใช้",
+          "image": "/images/lektion-19-vocabulary/L19-V014-anime.png",
+          "audio": "/audio/a14-vocabulary/ca8a7e4f062b29a3a5d2.mp3"
+        },
+        {
+          "id": "L19-V015",
+          "group": "Geräte und Bedienung",
+          "kind": "noun",
+          "title": "der Beamer",
+          "plural": "die Beamer",
+          "meaning": "เครื่องฉายภาพ",
+          "image": "/images/lektion-19-vocabulary/L19-V015-anime.png",
+          "audio": "/audio/a14-vocabulary/7cd5e6bef015a138dc06.mp3"
+        },
+        {
+          "id": "L19-V016",
+          "group": "Geräte und Bedienung",
+          "kind": "verb",
+          "title": "aufmachen",
+          "plural": "—",
+          "meaning": "เปิด",
+          "image": "/images/lektion-19-vocabulary/L19-V016-anime.png",
+          "audio": "/audio/a14-vocabulary/9809018fa097a9e837ad.mp3"
+        },
+        {
+          "id": "L19-V017",
+          "group": "Geräte und Bedienung",
+          "kind": "verb",
+          "title": "zumachen",
+          "plural": "—",
+          "meaning": "ปิด",
+          "image": "/images/lektion-19-vocabulary/L19-V017-anime.png",
+          "audio": "/audio/a14-vocabulary/9b0c70f79dbae993a9a6.mp3"
+        },
+        {
+          "id": "L19-V018",
+          "group": "Geräte und Bedienung",
+          "kind": "verb",
+          "title": "anmachen",
+          "plural": "—",
+          "meaning": "เปิดเครื่อง",
+          "image": "/images/lektion-19-vocabulary/L19-V018-anime.png",
+          "audio": "/audio/a14-vocabulary/f5ede13e88e7aac8479a.mp3"
+        },
+        {
+          "id": "L19-V019",
+          "group": "Geräte und Bedienung",
+          "kind": "verb",
+          "title": "ausmachen",
+          "plural": "—",
+          "meaning": "ปิดเครื่อง",
+          "image": "/images/lektion-19-vocabulary/L19-V019-anime.png",
+          "audio": "/audio/a14-vocabulary/88ff7180528be580fb28.mp3"
+        },
+        {
+          "id": "L19-V020",
+          "group": "Reaktionen",
+          "kind": "noun",
+          "title": "die Pause",
+          "plural": "die Pausen",
+          "meaning": "ช่วงพัก",
+          "image": "/images/lektion-19-vocabulary/L19-V020-anime.png",
+          "audio": "/audio/a14-vocabulary/82ca9c13a2211a909883.mp3"
+        },
+        {
+          "id": "L19-V021",
+          "group": "Reaktionen",
+          "kind": "noun",
+          "title": "der Grund",
+          "plural": "die Gründe",
+          "meaning": "เหตุผล",
+          "image": "/images/lektion-19-vocabulary/L19-V021-anime.png",
+          "audio": "/audio/a14-vocabulary/fddb1c0a1911320cd6c0.mp3"
+        },
+        {
+          "id": "L19-V022",
+          "group": "Reaktionen",
+          "kind": "adjective",
+          "title": "sauer",
+          "plural": "—",
+          "meaning": "โกรธหรือไม่พอใจ",
+          "image": "/images/lektion-19-vocabulary/L19-V022-anime.png",
+          "audio": "/audio/a14-vocabulary/cb2bd8d1079e38b5046e.mp3"
+        },
+        {
+          "id": "L19-V023",
+          "group": "Reaktionen",
+          "kind": "adjective",
+          "title": "böse",
+          "plural": "—",
+          "meaning": "โกรธ",
+          "image": "/images/lektion-19-vocabulary/L19-V023-anime.png",
+          "audio": "/audio/a14-vocabulary/f91973e403004b33ed3e.mp3"
+        },
+        {
+          "id": "L19-V024",
+          "group": "Reaktionen",
+          "kind": "chunk",
+          "title": "in Ordnung",
+          "plural": "—",
+          "meaning": "เรียบร้อยหรือไม่เป็นไร",
+          "image": "/images/lektion-19-vocabulary/L19-V024-anime.png",
+          "audio": "/audio/a14-vocabulary/7b669866b9624d0f620b.mp3"
+        }
+      ]
+    },
+    {
+      "id": "L20",
+      "number": 20,
+      "level": "A1.4",
+      "title": "Das Team sieht sehr sympathisch aus!",
+      "thai": "ทีมงาน รูปลักษณ์ และบุคลิก",
+      "topics": "Im Team, Aussehen, Charakter",
+      "targets": [
+        {
+          "id": "L20-V001",
+          "group": "Im Team",
+          "kind": "noun",
+          "title": "das Team",
+          "plural": "die Teams",
+          "meaning": "ทีม",
+          "image": "/images/lektion-20-vocabulary/L20-V001-anime.png",
+          "audio": "/audio/a14-vocabulary/db9e39f417883eacb6fa.mp3"
+        },
+        {
+          "id": "L20-V002",
+          "group": "Im Team",
+          "kind": "noun",
+          "title": "das Projekt",
+          "plural": "die Projekte",
+          "meaning": "โครงการ",
+          "image": "/images/lektion-20-vocabulary/L20-V002-anime.png",
+          "audio": "/audio/a14-vocabulary/71f50d7144736b5cd10c.mp3"
+        },
+        {
+          "id": "L20-V003",
+          "group": "Im Team",
+          "kind": "noun",
+          "title": "die Website",
+          "plural": "die Websites",
+          "meaning": "เว็บไซต์",
+          "image": "/images/lektion-20-vocabulary/L20-V003-anime.png",
+          "audio": "/audio/a14-vocabulary/73b3947c893fb044eb3d.mp3"
+        },
+        {
+          "id": "L20-V004",
+          "group": "Im Team",
+          "kind": "noun",
+          "title": "der Service",
+          "plural": "die Services",
+          "meaning": "บริการ",
+          "image": "/images/lektion-20-vocabulary/L20-V004-anime.png",
+          "audio": "/audio/a14-vocabulary/ef28021b1fa19cb8f97a.mp3"
+        },
+        {
+          "id": "L20-V005",
+          "group": "Im Team",
+          "kind": "noun",
+          "title": "der Fehler",
+          "plural": "die Fehler",
+          "meaning": "ข้อผิดพลาด",
+          "image": "/images/lektion-20-vocabulary/L20-V005-anime.png",
+          "audio": "/audio/a14-vocabulary/23e2abfdf3c66d2b3e3b.mp3"
+        },
+        {
+          "id": "L20-V006",
+          "group": "Im Team",
+          "kind": "noun",
+          "title": "der Berater",
+          "plural": "die Berater",
+          "meaning": "ที่ปรึกษาชาย",
+          "image": "/images/lektion-20-vocabulary/L20-V006-anime.png",
+          "audio": "/audio/a14-vocabulary/0ba6fa57e72e6c7ad777.mp3"
+        },
+        {
+          "id": "L20-V007",
+          "group": "Im Team",
+          "kind": "noun",
+          "title": "die Beraterin",
+          "plural": "die Beraterinnen",
+          "meaning": "ที่ปรึกษาหญิง",
+          "image": "/images/lektion-20-vocabulary/L20-V007-anime.png",
+          "audio": "/audio/a14-vocabulary/c381789f96b5ebf6de37.mp3"
+        },
+        {
+          "id": "L20-V008",
+          "group": "Im Team",
+          "kind": "noun",
+          "title": "der Experte",
+          "plural": "die Experten",
+          "meaning": "ผู้เชี่ยวชาญชาย",
+          "image": "/images/lektion-20-vocabulary/L20-V008-anime.png",
+          "audio": "/audio/a14-vocabulary/c4db9287fca521dd66ae.mp3"
+        },
+        {
+          "id": "L20-V009",
+          "group": "Im Team",
+          "kind": "noun",
+          "title": "die Expertin",
+          "plural": "die Expertinnen",
+          "meaning": "ผู้เชี่ยวชาญหญิง",
+          "image": "/images/lektion-20-vocabulary/L20-V009-anime.png",
+          "audio": "/audio/a14-vocabulary/78e846f2a10c52554e46.mp3"
+        },
+        {
+          "id": "L20-V010",
+          "group": "Im Team",
+          "kind": "noun",
+          "title": "der Manager",
+          "plural": "die Manager",
+          "meaning": "ผู้จัดการชาย",
+          "image": "/images/lektion-20-vocabulary/L20-V010-anime.png",
+          "audio": "/audio/a14-vocabulary/43550a2edab5585ee89d.mp3"
+        },
+        {
+          "id": "L20-V011",
+          "group": "Im Team",
+          "kind": "noun",
+          "title": "die Managerin",
+          "plural": "die Managerinnen",
+          "meaning": "ผู้จัดการหญิง",
+          "image": "/images/lektion-20-vocabulary/L20-V011-anime.png",
+          "audio": "/audio/a14-vocabulary/6885c1ce62bdb513d477.mp3"
+        },
+        {
+          "id": "L20-V012",
+          "group": "Im Team",
+          "kind": "verb",
+          "title": "beraten",
+          "plural": "—",
+          "meaning": "ให้คำปรึกษา",
+          "image": "/images/lektion-20-vocabulary/L20-V012-anime.png",
+          "audio": "/audio/a14-vocabulary/d341b78eb3cd2b2b8b4d.mp3"
+        },
+        {
+          "id": "L20-V013",
+          "group": "Im Team",
+          "kind": "verb",
+          "title": "organisieren",
+          "plural": "—",
+          "meaning": "จัดการหรือวางแผนงาน",
+          "image": "/images/lektion-20-vocabulary/L20-V013-anime.png",
+          "audio": "/audio/a14-vocabulary/45e27909476c3256aea2.mp3"
+        },
+        {
+          "id": "L20-V014",
+          "group": "Im Team",
+          "kind": "verb",
+          "title": "mitarbeiten",
+          "plural": "—",
+          "meaning": "ร่วมทำงาน",
+          "image": "/images/lektion-20-vocabulary/L20-V014-anime.png",
+          "audio": "/audio/a14-vocabulary/87a167ddb78aec386113.mp3"
+        },
+        {
+          "id": "L20-V015",
+          "group": "Aussehen",
+          "kind": "noun",
+          "title": "der Bart",
+          "plural": "die Bärte",
+          "meaning": "เครา",
+          "image": "/images/lektion-20-vocabulary/L20-V015-anime.png",
+          "audio": "/audio/a14-vocabulary/27201234e1831e923caa.mp3"
+        },
+        {
+          "id": "L20-V016",
+          "group": "Aussehen",
+          "kind": "noun",
+          "title": "die Locke",
+          "plural": "die Locken",
+          "meaning": "ผมหยิกหนึ่งลอน",
+          "image": "/images/lektion-20-vocabulary/L20-V016-anime.png",
+          "audio": "/audio/a14-vocabulary/f720953e7d04feb86bcf.mp3"
+        },
+        {
+          "id": "L20-V017",
+          "group": "Aussehen",
+          "kind": "chunk",
+          "title": "lange Haare",
+          "plural": "—",
+          "meaning": "ผมยาว",
+          "image": "/images/lektion-20-vocabulary/L20-V017-anime.png",
+          "audio": "/audio/a14-vocabulary/59d6d0812d09090c0da5.mp3"
+        },
+        {
+          "id": "L20-V018",
+          "group": "Aussehen",
+          "kind": "chunk",
+          "title": "glatte Haare",
+          "plural": "—",
+          "meaning": "ผมตรง",
+          "image": "/images/lektion-20-vocabulary/L20-V018-anime.png",
+          "audio": "/audio/a14-vocabulary/c8b6bf25714d970ce037.mp3"
+        },
+        {
+          "id": "L20-V019",
+          "group": "Aussehen",
+          "kind": "adjective",
+          "title": "schlank",
+          "plural": "—",
+          "meaning": "รูปร่างเพรียว",
+          "image": "/images/lektion-20-vocabulary/L20-V019-anime.png",
+          "audio": "/audio/a14-vocabulary/36ac1f0425fd9b091a55.mp3"
+        },
+        {
+          "id": "L20-V020",
+          "group": "Charakter",
+          "kind": "adjective",
+          "title": "sympathisch",
+          "plural": "—",
+          "meaning": "ดูน่าคบหรือเป็นมิตร",
+          "image": "/images/lektion-20-vocabulary/L20-V020-anime.png",
+          "audio": "/audio/a14-vocabulary/ee41e777266f3cca1b1e.mp3"
+        },
+        {
+          "id": "L20-V021",
+          "group": "Charakter",
+          "kind": "adjective",
+          "title": "freundlich",
+          "plural": "—",
+          "meaning": "เป็นมิตร",
+          "image": "/images/lektion-20-vocabulary/L20-V021-anime.png",
+          "audio": "/audio/a14-vocabulary/5ea325b4c7fb2679c74a.mp3"
+        },
+        {
+          "id": "L20-V022",
+          "group": "Charakter",
+          "kind": "adjective",
+          "title": "fröhlich",
+          "plural": "—",
+          "meaning": "ร่าเริง",
+          "image": "/images/lektion-20-vocabulary/L20-V022-anime.png",
+          "audio": "/audio/a14-vocabulary/03313562011b42e1b5c4.mp3"
+        },
+        {
+          "id": "L20-V023",
+          "group": "Charakter",
+          "kind": "adjective",
+          "title": "kreativ",
+          "plural": "—",
+          "meaning": "มีความคิดสร้างสรรค์",
+          "image": "/images/lektion-20-vocabulary/L20-V023-anime.png",
+          "audio": "/audio/a14-vocabulary/163e7f0a89bc9a0518ac.mp3"
+        },
+        {
+          "id": "L20-V024",
+          "group": "Charakter",
+          "kind": "adjective",
+          "title": "ruhig",
+          "plural": "—",
+          "meaning": "สงบหรือเงียบ",
+          "image": "/images/lektion-20-vocabulary/L20-V024-anime.png",
+          "audio": "/audio/a14-vocabulary/4d42d21e184d5c44845c.mp3"
+        }
+      ]
+    },
+    {
+      "id": "L21",
+      "number": 21,
+      "level": "A1.4",
+      "title": "Darf man das?",
+      "thai": "กฎและการใช้พื้นที่ร่วมกัน",
+      "topics": "Regeln und Sicherheit, Gemeinsame Bereiche, Im Verkehr",
+      "targets": [
+        {
+          "id": "L21-V001",
+          "group": "Regeln und Sicherheit",
+          "kind": "adjective",
+          "title": "verboten",
+          "plural": "—",
+          "meaning": "ต้องห้าม",
+          "image": "/images/lektion-21-vocabulary/L21-V001-anime.png",
+          "audio": "/audio/a14-vocabulary/baa356aa473910b80a78.mp3"
+        },
+        {
+          "id": "L21-V002",
+          "group": "Regeln und Sicherheit",
+          "kind": "adjective",
+          "title": "erlaubt",
+          "plural": "—",
+          "meaning": "ได้รับอนุญาต",
+          "image": "/images/lektion-21-vocabulary/L21-V002-anime.png",
+          "audio": "/audio/a14-vocabulary/495cbd2ce14da23e6989.mp3"
+        },
+        {
+          "id": "L21-V003",
+          "group": "Regeln und Sicherheit",
+          "kind": "adjective",
+          "title": "gefährlich",
+          "plural": "—",
+          "meaning": "เป็นอันตราย",
+          "image": "/images/lektion-21-vocabulary/L21-V003-anime.png",
+          "audio": "/audio/a14-vocabulary/2a3d54f2410ee2699ed2.mp3"
+        },
+        {
+          "id": "L21-V004",
+          "group": "Regeln und Sicherheit",
+          "kind": "noun",
+          "title": "der Helm",
+          "plural": "die Helme",
+          "meaning": "หมวกนิรภัย",
+          "image": "/images/lektion-21-vocabulary/L21-V004-anime.png",
+          "audio": "/audio/a14-vocabulary/b3193862044b86f9f6df.mp3"
+        },
+        {
+          "id": "L21-V005",
+          "group": "Regeln und Sicherheit",
+          "kind": "noun",
+          "title": "die Hausordnung",
+          "plural": "die Hausordnungen",
+          "meaning": "กฎของอาคารหรือที่พัก",
+          "image": "/images/lektion-21-vocabulary/L21-V005-anime.png",
+          "audio": "/audio/a14-vocabulary/6163f69e2050bd99af08.mp3"
+        },
+        {
+          "id": "L21-V006",
+          "group": "Regeln und Sicherheit",
+          "kind": "noun",
+          "title": "das Verbot",
+          "plural": "die Verbote",
+          "meaning": "ข้อห้าม",
+          "image": "/images/lektion-21-vocabulary/L21-V006-anime.png",
+          "audio": "/audio/a14-vocabulary/f3b838f6215392dff285.mp3"
+        },
+        {
+          "id": "L21-V007",
+          "group": "Regeln und Sicherheit",
+          "kind": "verb",
+          "title": "dürfen",
+          "plural": "—",
+          "meaning": "ได้รับอนุญาตให้ทำ",
+          "image": "/images/lektion-21-vocabulary/L21-V007-anime.png",
+          "audio": "/audio/a14-vocabulary/3ae49ab2cae7de0f1b0a.mp3"
+        },
+        {
+          "id": "L21-V008",
+          "group": "Regeln und Sicherheit",
+          "kind": "verb",
+          "title": "müssen",
+          "plural": "—",
+          "meaning": "จำเป็นต้องทำ",
+          "image": "/images/lektion-21-vocabulary/L21-V008-anime.png",
+          "audio": "/audio/a14-vocabulary/a633c8944bc8c66d5c8c.mp3"
+        },
+        {
+          "id": "L21-V009",
+          "group": "Regeln und Sicherheit",
+          "kind": "verb",
+          "title": "parken",
+          "plural": "—",
+          "meaning": "จอดรถ",
+          "image": "/images/lektion-21-vocabulary/L21-V009-anime.png",
+          "audio": "/audio/a14-vocabulary/4ffd693e5a5b451f35a1.mp3"
+        },
+        {
+          "id": "L21-V010",
+          "group": "Regeln und Sicherheit",
+          "kind": "verb",
+          "title": "wegwerfen",
+          "plural": "—",
+          "meaning": "ทิ้ง",
+          "image": "/images/lektion-21-vocabulary/L21-V010-anime.png",
+          "audio": "/audio/a14-vocabulary/6074675ed655779df35a.mp3"
+        },
+        {
+          "id": "L21-V011",
+          "group": "Gemeinsame Bereiche",
+          "kind": "noun",
+          "title": "der Grill",
+          "plural": "die Grills",
+          "meaning": "เตาย่าง",
+          "image": "/images/lektion-21-vocabulary/L21-V011-anime.png",
+          "audio": "/audio/a14-vocabulary/3e57e521bcc75b14c625.mp3"
+        },
+        {
+          "id": "L21-V012",
+          "group": "Gemeinsame Bereiche",
+          "kind": "noun",
+          "title": "die Terrasse",
+          "plural": "die Terrassen",
+          "meaning": "ลานนั่งเล่นนอกบ้าน",
+          "image": "/images/lektion-21-vocabulary/L21-V012-anime.png",
+          "audio": "/audio/a14-vocabulary/1edcdea8172d8f238c2c.mp3"
+        },
+        {
+          "id": "L21-V013",
+          "group": "Gemeinsame Bereiche",
+          "kind": "noun",
+          "title": "die Wiese",
+          "plural": "die Wiesen",
+          "meaning": "สนามหญ้าหรือทุ่งหญ้า",
+          "image": "/images/lektion-21-vocabulary/L21-V013-anime.png",
+          "audio": "/audio/a14-vocabulary/0ec2bcf59a84a7f907e0.mp3"
+        },
+        {
+          "id": "L21-V014",
+          "group": "Gemeinsame Bereiche",
+          "kind": "noun",
+          "title": "die Leine",
+          "plural": "die Leinen",
+          "meaning": "สายจูง",
+          "image": "/images/lektion-21-vocabulary/L21-V014-anime.png",
+          "audio": "/audio/a14-vocabulary/e45d16a709780142b8a3.mp3"
+        },
+        {
+          "id": "L21-V015",
+          "group": "Gemeinsame Bereiche",
+          "kind": "noun",
+          "title": "der Rauch",
+          "plural": "—",
+          "meaning": "ควัน",
+          "image": "/images/lektion-21-vocabulary/L21-V015-anime.png",
+          "audio": "/audio/a14-vocabulary/150a91b872ba16248b8f.mp3"
+        },
+        {
+          "id": "L21-V016",
+          "group": "Gemeinsame Bereiche",
+          "kind": "noun",
+          "title": "die Umwelt",
+          "plural": "—",
+          "meaning": "สิ่งแวดล้อม",
+          "image": "/images/lektion-21-vocabulary/L21-V016-anime.png",
+          "audio": "/audio/a14-vocabulary/91b833a16469088b71bb.mp3"
+        },
+        {
+          "id": "L21-V017",
+          "group": "Gemeinsame Bereiche",
+          "kind": "verb",
+          "title": "grillen",
+          "plural": "—",
+          "meaning": "ปิ้งย่าง",
+          "image": "/images/lektion-21-vocabulary/L21-V017-anime.png",
+          "audio": "/audio/a14-vocabulary/174a9f3d82e938619c26.mp3"
+        },
+        {
+          "id": "L21-V018",
+          "group": "Gemeinsame Bereiche",
+          "kind": "verb",
+          "title": "stören",
+          "plural": "—",
+          "meaning": "รบกวน",
+          "image": "/images/lektion-21-vocabulary/L21-V018-anime.png",
+          "audio": "/audio/a14-vocabulary/75eb4f04c985491770fe.mp3"
+        },
+        {
+          "id": "L21-V019",
+          "group": "Gemeinsame Bereiche",
+          "kind": "verb",
+          "title": "baden",
+          "plural": "—",
+          "meaning": "อาบน้ำหรือว่ายน้ำตามบริบท",
+          "image": "/images/lektion-21-vocabulary/L21-V019-anime.png",
+          "audio": "/audio/a14-vocabulary/6f08b905b8e06dd10200.mp3"
+        },
+        {
+          "id": "L21-V020",
+          "group": "Gemeinsame Bereiche",
+          "kind": "verb",
+          "title": "zelten",
+          "plural": "—",
+          "meaning": "ตั้งแคมป์",
+          "image": "/images/lektion-21-vocabulary/L21-V020-anime.png",
+          "audio": "/audio/a14-vocabulary/5c826e6bf0f98737ca73.mp3"
+        },
+        {
+          "id": "L21-V021",
+          "group": "Im Verkehr",
+          "kind": "noun",
+          "title": "der Fahrer",
+          "plural": "die Fahrer",
+          "meaning": "คนขับชาย",
+          "image": "/images/lektion-21-vocabulary/L21-V021-anime.png",
+          "audio": "/audio/a14-vocabulary/f4b09c7980ce9fe5ab9c.mp3"
+        },
+        {
+          "id": "L21-V022",
+          "group": "Im Verkehr",
+          "kind": "noun",
+          "title": "die Fahrerin",
+          "plural": "die Fahrerinnen",
+          "meaning": "คนขับหญิง",
+          "image": "/images/lektion-21-vocabulary/L21-V022-anime.png",
+          "audio": "/audio/a14-vocabulary/6779655089f75785c75e.mp3"
+        },
+        {
+          "id": "L21-V023",
+          "group": "Im Verkehr",
+          "kind": "noun",
+          "title": "der Fußgänger",
+          "plural": "die Fußgänger",
+          "meaning": "คนเดินเท้าชาย",
+          "image": "/images/lektion-21-vocabulary/L21-V023-anime.png",
+          "audio": "/audio/a14-vocabulary/db921f9904a76b4f2c97.mp3"
+        },
+        {
+          "id": "L21-V024",
+          "group": "Im Verkehr",
+          "kind": "adverb",
+          "title": "langsam",
+          "plural": "—",
+          "meaning": "ช้า",
+          "image": "/images/lektion-21-vocabulary/L21-V024-anime.png",
+          "audio": "/audio/a14-vocabulary/f108df53694eed88c666.mp3"
+        }
+      ]
+    },
+    {
+      "id": "L22",
+      "number": 22,
+      "level": "A1.4",
+      "title": "Mehr, mehr, mehr?",
+      "thai": "เสื้อผ้าและการเลือกใช้",
+      "topics": "Kleidung, Kleidung im Alltag",
+      "targets": [
+        {
+          "id": "L22-V001",
+          "group": "Kleidung",
+          "kind": "noun",
+          "title": "die Kleidung",
+          "plural": "—",
+          "meaning": "เสื้อผ้าโดยรวม",
+          "image": "/images/lektion-22-vocabulary/L22-V001-anime.png",
+          "audio": "/audio/a14-vocabulary/2203bbcd233a7143374b.mp3"
+        },
+        {
+          "id": "L22-V002",
+          "group": "Kleidung",
+          "kind": "noun",
+          "title": "das Kleidungsstück",
+          "plural": "die Kleidungsstücke",
+          "meaning": "เสื้อผ้าหนึ่งชิ้น",
+          "image": "/images/lektion-22-vocabulary/L22-V002-anime.png",
+          "audio": "/audio/a14-vocabulary/f53bfe27786eca91f506.mp3"
+        },
+        {
+          "id": "L22-V003",
+          "group": "Kleidung",
+          "kind": "noun",
+          "title": "die Jeans",
+          "plural": "die Jeans",
+          "meaning": "กางเกงยีนส์",
+          "image": "/images/lektion-22-vocabulary/L22-V003-anime.png",
+          "audio": "/audio/a14-vocabulary/c859008d6aac56a97d65.mp3"
+        },
+        {
+          "id": "L22-V004",
+          "group": "Kleidung",
+          "kind": "noun",
+          "title": "der Pullover",
+          "plural": "die Pullover",
+          "meaning": "เสื้อกันหนาวแบบสวม",
+          "image": "/images/lektion-22-vocabulary/L22-V004-anime.png",
+          "audio": "/audio/a14-vocabulary/ed951ea4930c2493fbc4.mp3"
+        },
+        {
+          "id": "L22-V005",
+          "group": "Kleidung",
+          "kind": "noun",
+          "title": "das Hemd",
+          "plural": "die Hemden",
+          "meaning": "เสื้อเชิ้ต",
+          "image": "/images/lektion-22-vocabulary/L22-V005-anime.png",
+          "audio": "/audio/a14-vocabulary/35b1975be680acc84bf2.mp3"
+        },
+        {
+          "id": "L22-V006",
+          "group": "Kleidung",
+          "kind": "noun",
+          "title": "die Hose",
+          "plural": "die Hosen",
+          "meaning": "กางเกง",
+          "image": "/images/lektion-22-vocabulary/L22-V006-anime.png",
+          "audio": "/audio/a14-vocabulary/64e5d252c2b8ce437aae.mp3"
+        },
+        {
+          "id": "L22-V007",
+          "group": "Kleidung",
+          "kind": "noun",
+          "title": "der Mantel",
+          "plural": "die Mäntel",
+          "meaning": "เสื้อโค้ต",
+          "image": "/images/lektion-22-vocabulary/L22-V007-anime.png",
+          "audio": "/audio/a14-vocabulary/d43cfdfb849e78d1e5ed.mp3"
+        },
+        {
+          "id": "L22-V008",
+          "group": "Kleidung",
+          "kind": "noun",
+          "title": "die Bluse",
+          "plural": "die Blusen",
+          "meaning": "เสื้อสตรีแบบเชิ้ต",
+          "image": "/images/lektion-22-vocabulary/L22-V008-anime.png",
+          "audio": "/audio/a14-vocabulary/b54ff6ec1e2644ec2faf.mp3"
+        },
+        {
+          "id": "L22-V009",
+          "group": "Kleidung",
+          "kind": "noun",
+          "title": "der Hut",
+          "plural": "die Hüte",
+          "meaning": "หมวกมีปีก",
+          "image": "/images/lektion-22-vocabulary/L22-V009-anime.png",
+          "audio": "/audio/a14-vocabulary/2604f9be1a3214336069.mp3"
+        },
+        {
+          "id": "L22-V010",
+          "group": "Kleidung",
+          "kind": "noun",
+          "title": "die Mütze",
+          "plural": "die Mützen",
+          "meaning": "หมวกไหมพรมหรือหมวกไม่มีปีก",
+          "image": "/images/lektion-22-vocabulary/L22-V010-anime.png",
+          "audio": "/audio/a14-vocabulary/689f863fe2b01eb66e35.mp3"
+        },
+        {
+          "id": "L22-V011",
+          "group": "Kleidung",
+          "kind": "noun",
+          "title": "das Kleid",
+          "plural": "die Kleider",
+          "meaning": "ชุดกระโปรง",
+          "image": "/images/lektion-22-vocabulary/L22-V011-anime.png",
+          "audio": "/audio/a14-vocabulary/baf0c7523c044de66106.mp3"
+        },
+        {
+          "id": "L22-V012",
+          "group": "Kleidung",
+          "kind": "noun",
+          "title": "der Rock",
+          "plural": "die Röcke",
+          "meaning": "กระโปรง",
+          "image": "/images/lektion-22-vocabulary/L22-V012-anime.png",
+          "audio": "/audio/a14-vocabulary/620a381d360e1d7f7a72.mp3"
+        },
+        {
+          "id": "L22-V013",
+          "group": "Kleidung",
+          "kind": "noun",
+          "title": "der Anzug",
+          "plural": "die Anzüge",
+          "meaning": "ชุดสูท",
+          "image": "/images/lektion-22-vocabulary/L22-V013-anime.png",
+          "audio": "/audio/a14-vocabulary/d1c5bf5e99cfdf35ec71.mp3"
+        },
+        {
+          "id": "L22-V014",
+          "group": "Kleidung",
+          "kind": "noun",
+          "title": "die Socke",
+          "plural": "die Socken",
+          "meaning": "ถุงเท้าหนึ่งข้าง",
+          "image": "/images/lektion-22-vocabulary/L22-V014-anime.png",
+          "audio": "/audio/a14-vocabulary/8b687d31aab912a7b4ad.mp3"
+        },
+        {
+          "id": "L22-V015",
+          "group": "Kleidung",
+          "kind": "noun",
+          "title": "der Schuh",
+          "plural": "die Schuhe",
+          "meaning": "รองเท้าหนึ่งข้าง",
+          "image": "/images/lektion-22-vocabulary/L22-V015-anime.png",
+          "audio": "/audio/a14-vocabulary/6f967c6319cbdacf96ca.mp3"
+        },
+        {
+          "id": "L22-V016",
+          "group": "Kleidung",
+          "kind": "noun",
+          "title": "der Stiefel",
+          "plural": "die Stiefel",
+          "meaning": "รองเท้าบูตหนึ่งข้าง",
+          "image": "/images/lektion-22-vocabulary/L22-V016-anime.png",
+          "audio": "/audio/a14-vocabulary/5fe708c5fee3f614ec8e.mp3"
+        },
+        {
+          "id": "L22-V017",
+          "group": "Kleidung",
+          "kind": "noun",
+          "title": "der Strumpf",
+          "plural": "die Strümpfe",
+          "meaning": "ถุงน่องหนึ่งข้าง",
+          "image": "/images/lektion-22-vocabulary/L22-V017-anime.png",
+          "audio": "/audio/a14-vocabulary/26078f12ca218b83830f.mp3"
+        },
+        {
+          "id": "L22-V018",
+          "group": "Kleidung im Alltag",
+          "kind": "verb",
+          "title": "anziehen",
+          "plural": "—",
+          "meaning": "สวมเสื้อผ้า",
+          "image": "/images/lektion-22-vocabulary/L22-V018-anime.png",
+          "audio": "/audio/a14-vocabulary/3630aedf538b9c9b09e1.mp3"
+        },
+        {
+          "id": "L22-V019",
+          "group": "Kleidung im Alltag",
+          "kind": "verb",
+          "title": "anhaben",
+          "plural": "—",
+          "meaning": "กำลังสวมใส่",
+          "image": "/images/lektion-22-vocabulary/L22-V019-anime.png",
+          "audio": "/audio/a14-vocabulary/3605bf25c39696837193.mp3"
+        },
+        {
+          "id": "L22-V020",
+          "group": "Kleidung im Alltag",
+          "kind": "verb",
+          "title": "tauschen",
+          "plural": "—",
+          "meaning": "แลกเปลี่ยน",
+          "image": "/images/lektion-22-vocabulary/L22-V020-anime.png",
+          "audio": "/audio/a14-vocabulary/de35b528deac9160119d.mp3"
+        },
+        {
+          "id": "L22-V021",
+          "group": "Kleidung im Alltag",
+          "kind": "verb",
+          "title": "nähen",
+          "plural": "—",
+          "meaning": "เย็บ",
+          "image": "/images/lektion-22-vocabulary/L22-V021-anime.png",
+          "audio": "/audio/a14-vocabulary/0cc52d64fcd3a892d370.mp3"
+        },
+        {
+          "id": "L22-V022",
+          "group": "Kleidung im Alltag",
+          "kind": "verb",
+          "title": "zusammenpassen",
+          "plural": "—",
+          "meaning": "เข้ากัน",
+          "image": "/images/lektion-22-vocabulary/L22-V022-anime.png",
+          "audio": "/audio/a14-vocabulary/75f723db2684eb125a0f.mp3"
+        },
+        {
+          "id": "L22-V023",
+          "group": "Kleidung im Alltag",
+          "kind": "noun",
+          "title": "die Secondhandkleidung",
+          "plural": "—",
+          "meaning": "เสื้อผ้ามือสอง",
+          "image": "/images/lektion-22-vocabulary/L22-V023-anime.png",
+          "audio": "/audio/a14-vocabulary/c869e88eef2ea23484d0.mp3"
+        },
+        {
+          "id": "L22-V024",
+          "group": "Kleidung im Alltag",
+          "kind": "noun",
+          "title": "die Qualität",
+          "plural": "die Qualitäten",
+          "meaning": "คุณภาพ",
+          "image": "/images/lektion-22-vocabulary/L22-V024-anime.png",
+          "audio": "/audio/a14-vocabulary/78bbf5940f309a2d5d66.mp3"
+        }
+      ]
+    },
+    {
+      "id": "L23",
+      "number": 23,
+      "level": "A1.4",
+      "title": "Es regnet. Na und?",
+      "thai": "สภาพอากาศ",
+      "topics": "Wetter, Wetterverben",
+      "targets": [
+        {
+          "id": "L23-V001",
+          "group": "Wetter",
+          "kind": "adverb",
+          "title": "draußen",
+          "plural": "—",
+          "meaning": "ข้างนอก",
+          "image": "/images/lektion-23-vocabulary/L23-V001-anime.png",
+          "audio": "/audio/a14-vocabulary/65c115dc48e54f09a080.mp3"
+        },
+        {
+          "id": "L23-V002",
+          "group": "Wetter",
+          "kind": "adjective",
+          "title": "sonnig",
+          "plural": "—",
+          "meaning": "มีแดด",
+          "image": "/images/lektion-23-vocabulary/L23-V002-anime.png",
+          "audio": "/audio/a14-vocabulary/c24039a5b555cb8346c1.mp3"
+        },
+        {
+          "id": "L23-V003",
+          "group": "Wetter",
+          "kind": "adjective",
+          "title": "kühl",
+          "plural": "—",
+          "meaning": "เย็นเล็กน้อย",
+          "image": "/images/lektion-23-vocabulary/L23-V003-anime.png",
+          "audio": "/audio/a14-vocabulary/8e74d4cc41c46add70f6.mp3"
+        },
+        {
+          "id": "L23-V004",
+          "group": "Wetter",
+          "kind": "adjective",
+          "title": "kalt",
+          "plural": "—",
+          "meaning": "หนาวหรือเย็นจัด",
+          "image": "/images/lektion-23-vocabulary/L23-V004-anime.png",
+          "audio": "/audio/a14-vocabulary/190110c965404f8f80f5.mp3"
+        },
+        {
+          "id": "L23-V005",
+          "group": "Wetter",
+          "kind": "adjective",
+          "title": "warm",
+          "plural": "—",
+          "meaning": "อบอุ่น",
+          "image": "/images/lektion-23-vocabulary/L23-V005-anime.png",
+          "audio": "/audio/a14-vocabulary/b8142823b6684f427256.mp3"
+        },
+        {
+          "id": "L23-V006",
+          "group": "Wetter",
+          "kind": "noun",
+          "title": "der Regen",
+          "plural": "—",
+          "meaning": "ฝน",
+          "image": "/images/lektion-23-vocabulary/L23-V006-anime.png",
+          "audio": "/audio/a14-vocabulary/defa43e524f48ee308a2.mp3"
+        },
+        {
+          "id": "L23-V007",
+          "group": "Wetter",
+          "kind": "noun",
+          "title": "der Schnee",
+          "plural": "—",
+          "meaning": "หิมะ",
+          "image": "/images/lektion-23-vocabulary/L23-V007-anime.png",
+          "audio": "/audio/a14-vocabulary/b74080429e93b83b5e4f.mp3"
+        },
+        {
+          "id": "L23-V008",
+          "group": "Wetter",
+          "kind": "noun",
+          "title": "das Gewitter",
+          "plural": "die Gewitter",
+          "meaning": "พายุฝนฟ้าคะนอง",
+          "image": "/images/lektion-23-vocabulary/L23-V008-anime.png",
+          "audio": "/audio/a14-vocabulary/6e5f586d58f533da8aed.mp3"
+        },
+        {
+          "id": "L23-V009",
+          "group": "Wetter",
+          "kind": "noun",
+          "title": "der Hagel",
+          "plural": "—",
+          "meaning": "ลูกเห็บ",
+          "image": "/images/lektion-23-vocabulary/L23-V009-anime.png",
+          "audio": "/audio/a14-vocabulary/8bdd6d85b97a4fa1c914.mp3"
+        },
+        {
+          "id": "L23-V010",
+          "group": "Wetter",
+          "kind": "noun",
+          "title": "die Wolke",
+          "plural": "die Wolken",
+          "meaning": "เมฆ",
+          "image": "/images/lektion-23-vocabulary/L23-V010-anime.png",
+          "audio": "/audio/a14-vocabulary/8a77fef71bb67df6394e.mp3"
+        },
+        {
+          "id": "L23-V011",
+          "group": "Wetter",
+          "kind": "noun",
+          "title": "der Wind",
+          "plural": "die Winde",
+          "meaning": "ลม",
+          "image": "/images/lektion-23-vocabulary/L23-V011-anime.png",
+          "audio": "/audio/a14-vocabulary/477b5211cd66f85c63a8.mp3"
+        },
+        {
+          "id": "L23-V012",
+          "group": "Wetter",
+          "kind": "noun",
+          "title": "der Nebel",
+          "plural": "—",
+          "meaning": "หมอก",
+          "image": "/images/lektion-23-vocabulary/L23-V012-anime.png",
+          "audio": "/audio/a14-vocabulary/6a02fed3e34572e84886.mp3"
+        },
+        {
+          "id": "L23-V013",
+          "group": "Wetter",
+          "kind": "noun",
+          "title": "der Himmel",
+          "plural": "—",
+          "meaning": "ท้องฟ้า",
+          "image": "/images/lektion-23-vocabulary/L23-V013-anime.png",
+          "audio": "/audio/a14-vocabulary/d4c563b5991af33bddc1.mp3"
+        },
+        {
+          "id": "L23-V014",
+          "group": "Wetter",
+          "kind": "noun",
+          "title": "das Grad",
+          "plural": "die Grad",
+          "meaning": "องศา",
+          "image": "/images/lektion-23-vocabulary/L23-V014-anime.png",
+          "audio": "/audio/a14-vocabulary/565666acd7c2d42e2894.mp3"
+        },
+        {
+          "id": "L23-V015",
+          "group": "Wetter",
+          "kind": "adjective",
+          "title": "bewölkt",
+          "plural": "—",
+          "meaning": "มีเมฆมาก",
+          "image": "/images/lektion-23-vocabulary/L23-V015-anime.png",
+          "audio": "/audio/a14-vocabulary/4ba4f4d4c4f6d3240db1.mp3"
+        },
+        {
+          "id": "L23-V016",
+          "group": "Wetter",
+          "kind": "adjective",
+          "title": "windig",
+          "plural": "—",
+          "meaning": "มีลมแรง",
+          "image": "/images/lektion-23-vocabulary/L23-V016-anime.png",
+          "audio": "/audio/a14-vocabulary/793cf660c90588572c57.mp3"
+        },
+        {
+          "id": "L23-V017",
+          "group": "Wetter",
+          "kind": "adjective",
+          "title": "neblig",
+          "plural": "—",
+          "meaning": "มีหมอก",
+          "image": "/images/lektion-23-vocabulary/L23-V017-anime.png",
+          "audio": "/audio/a14-vocabulary/87979825c0b2f5a4c08d.mp3"
+        },
+        {
+          "id": "L23-V018",
+          "group": "Wetterverben",
+          "kind": "verb",
+          "title": "regnen",
+          "plural": "—",
+          "meaning": "ฝนตก",
+          "image": "/images/lektion-23-vocabulary/L23-V018-anime.png",
+          "audio": "/audio/a14-vocabulary/3e9c096294b844214b64.mp3"
+        },
+        {
+          "id": "L23-V019",
+          "group": "Wetterverben",
+          "kind": "verb",
+          "title": "schneien",
+          "plural": "—",
+          "meaning": "หิมะตก",
+          "image": "/images/lektion-23-vocabulary/L23-V019-anime.png",
+          "audio": "/audio/a14-vocabulary/8b4f237af566a986e8b7.mp3"
+        },
+        {
+          "id": "L23-V020",
+          "group": "Wetterverben",
+          "kind": "verb",
+          "title": "donnern",
+          "plural": "—",
+          "meaning": "ฟ้าร้อง",
+          "image": "/images/lektion-23-vocabulary/L23-V020-anime.png",
+          "audio": "/audio/a14-vocabulary/ecde43d11741e03cabb8.mp3"
+        },
+        {
+          "id": "L23-V021",
+          "group": "Wetterverben",
+          "kind": "verb",
+          "title": "blitzen",
+          "plural": "—",
+          "meaning": "ฟ้าแลบ",
+          "image": "/images/lektion-23-vocabulary/L23-V021-anime.png",
+          "audio": "/audio/a14-vocabulary/b55ee902d25932f29e96.mp3"
+        },
+        {
+          "id": "L23-V022",
+          "group": "Wetterverben",
+          "kind": "verb",
+          "title": "hageln",
+          "plural": "—",
+          "meaning": "ลูกเห็บตก",
+          "image": "/images/lektion-23-vocabulary/L23-V022-anime.png",
+          "audio": "/audio/a14-vocabulary/b0dcc362afdc6913c2ed.mp3"
+        },
+        {
+          "id": "L23-V023",
+          "group": "Wetterverben",
+          "kind": "verb",
+          "title": "scheinen",
+          "plural": "—",
+          "meaning": "ส่องแสง",
+          "image": "/images/lektion-23-vocabulary/L23-V023-anime.png",
+          "audio": "/audio/a14-vocabulary/0f6a015446df742de6e1.mp3"
+        },
+        {
+          "id": "L23-V024",
+          "group": "Wetterverben",
+          "kind": "adjective",
+          "title": "stark",
+          "plural": "—",
+          "meaning": "แรงหรือหนักตามบริบท",
+          "image": "/images/lektion-23-vocabulary/L23-V024-anime.png",
+          "audio": "/audio/a14-vocabulary/1bf23134291baa45f3ac.mp3"
+        }
+      ]
+    },
+    {
+      "id": "L24",
+      "number": 24,
+      "level": "A1.4",
+      "title": "Der erste Oktober war mein Glückstag!",
+      "thai": "วันสำคัญและคำอวยพร",
+      "topics": "Feste und Termine, Glückwünsche, Gemeinsam und allein",
+      "targets": [
+        {
+          "id": "L24-V001",
+          "group": "Feste und Termine",
+          "kind": "noun",
+          "title": "das Ostern",
+          "plural": "—",
+          "meaning": "เทศกาลอีสเตอร์",
+          "image": "/images/lektion-24-vocabulary/L24-V001-anime.png",
+          "audio": "/audio/a14-vocabulary/fc1408515b7bfc83abab.mp3"
+        },
+        {
+          "id": "L24-V002",
+          "group": "Feste und Termine",
+          "kind": "noun",
+          "title": "das Neujahr",
+          "plural": "—",
+          "meaning": "วันปีใหม่",
+          "image": "/images/lektion-24-vocabulary/L24-V002-anime.png",
+          "audio": "/audio/a14-vocabulary/2dc881ac2dce2917a294.mp3"
+        },
+        {
+          "id": "L24-V003",
+          "group": "Feste und Termine",
+          "kind": "noun",
+          "title": "der Karneval",
+          "plural": "—",
+          "meaning": "เทศกาลคาร์นิวัล",
+          "image": "/images/lektion-24-vocabulary/L24-V003-anime.png",
+          "audio": "/audio/a14-vocabulary/a08fcd76edcfccccd261.mp3"
+        },
+        {
+          "id": "L24-V004",
+          "group": "Feste und Termine",
+          "kind": "noun",
+          "title": "der Feiertag",
+          "plural": "die Feiertage",
+          "meaning": "วันหยุดเทศกาล",
+          "image": "/images/lektion-24-vocabulary/L24-V004-anime.png",
+          "audio": "/audio/a14-vocabulary/14b1c2fba3c7e37e7f36.mp3"
+        },
+        {
+          "id": "L24-V005",
+          "group": "Feste und Termine",
+          "kind": "noun",
+          "title": "die Hochzeit",
+          "plural": "die Hochzeiten",
+          "meaning": "งานแต่งงาน",
+          "image": "/images/lektion-24-vocabulary/L24-V005-anime.png",
+          "audio": "/audio/a14-vocabulary/5fe5a559f27a67db2d26.mp3"
+        },
+        {
+          "id": "L24-V006",
+          "group": "Feste und Termine",
+          "kind": "noun",
+          "title": "das Datum",
+          "plural": "die Daten",
+          "meaning": "วันที่",
+          "image": "/images/lektion-24-vocabulary/L24-V006-anime.png",
+          "audio": "/audio/a14-vocabulary/23d37db639b287cdd3d0.mp3"
+        },
+        {
+          "id": "L24-V007",
+          "group": "Feste und Termine",
+          "kind": "noun",
+          "title": "das Ereignis",
+          "plural": "die Ereignisse",
+          "meaning": "เหตุการณ์",
+          "image": "/images/lektion-24-vocabulary/L24-V007-anime.png",
+          "audio": "/audio/a14-vocabulary/fc44217e7a122e4ca5ef.mp3"
+        },
+        {
+          "id": "L24-V008",
+          "group": "Feste und Termine",
+          "kind": "noun",
+          "title": "die Prüfung",
+          "plural": "die Prüfungen",
+          "meaning": "การสอบ",
+          "image": "/images/lektion-24-vocabulary/L24-V008-anime.png",
+          "audio": "/audio/a14-vocabulary/485476835c30d8df9289.mp3"
+        },
+        {
+          "id": "L24-V009",
+          "group": "Feste und Termine",
+          "kind": "noun",
+          "title": "die Veranstaltung",
+          "plural": "die Veranstaltungen",
+          "meaning": "กิจกรรมหรืองานที่จัดขึ้น",
+          "image": "/images/lektion-24-vocabulary/L24-V009-anime.png",
+          "audio": "/audio/a14-vocabulary/37165d7fe53c698b1aa5.mp3"
+        },
+        {
+          "id": "L24-V010",
+          "group": "Feste und Termine",
+          "kind": "verb",
+          "title": "stattfinden",
+          "plural": "—",
+          "meaning": "จัดขึ้นหรือเกิดขึ้น",
+          "image": "/images/lektion-24-vocabulary/L24-V010-anime.png",
+          "audio": "/audio/a14-vocabulary/c2532e3189236e4ad05a.mp3"
+        },
+        {
+          "id": "L24-V011",
+          "group": "Glückwünsche",
+          "kind": "noun",
+          "title": "der Glückwunsch",
+          "plural": "die Glückwünsche",
+          "meaning": "คำแสดงความยินดี",
+          "image": "/images/lektion-24-vocabulary/L24-V011-anime.png",
+          "audio": "/audio/a14-vocabulary/639d040912ba257c1769.mp3"
+        },
+        {
+          "id": "L24-V012",
+          "group": "Glückwünsche",
+          "kind": "noun",
+          "title": "die Karte",
+          "plural": "die Karten",
+          "meaning": "บัตรหรือการ์ด",
+          "image": "/images/lektion-24-vocabulary/L24-V012-anime.png",
+          "audio": "/audio/a14-vocabulary/519a59a8f8d33eefc040.mp3"
+        },
+        {
+          "id": "L24-V013",
+          "group": "Glückwünsche",
+          "kind": "noun",
+          "title": "die Freude",
+          "plural": "die Freuden",
+          "meaning": "ความยินดี",
+          "image": "/images/lektion-24-vocabulary/L24-V013-anime.png",
+          "audio": "/audio/a14-vocabulary/7af04bee83c03a121459.mp3"
+        },
+        {
+          "id": "L24-V014",
+          "group": "Glückwünsche",
+          "kind": "verb",
+          "title": "gratulieren",
+          "plural": "—",
+          "meaning": "แสดงความยินดี",
+          "image": "/images/lektion-24-vocabulary/L24-V014-anime.png",
+          "audio": "/audio/a14-vocabulary/7f8ded8a56ff5cb41fb7.mp3"
+        },
+        {
+          "id": "L24-V015",
+          "group": "Glückwünsche",
+          "kind": "verb",
+          "title": "wünschen",
+          "plural": "—",
+          "meaning": "อวยพรหรือปรารถนา",
+          "image": "/images/lektion-24-vocabulary/L24-V015-anime.png",
+          "audio": "/audio/a14-vocabulary/52bae7039f7025b400ae.mp3"
+        },
+        {
+          "id": "L24-V016",
+          "group": "Glückwünsche",
+          "kind": "chunk",
+          "title": "alles Gute zum Geburtstag",
+          "plural": "—",
+          "meaning": "สุขสันต์วันเกิด",
+          "image": "/images/lektion-24-vocabulary/L24-V016-anime.png",
+          "audio": "/audio/a14-vocabulary/6b435e1aaaaec9a07511.mp3"
+        },
+        {
+          "id": "L24-V017",
+          "group": "Glückwünsche",
+          "kind": "adjective",
+          "title": "wunderbar",
+          "plural": "—",
+          "meaning": "ยอดเยี่ยม",
+          "image": "/images/lektion-24-vocabulary/L24-V017-anime.png",
+          "audio": "/audio/a14-vocabulary/ff757c07e31475d125a0.mp3"
+        },
+        {
+          "id": "L24-V018",
+          "group": "Gemeinsam und allein",
+          "kind": "noun",
+          "title": "die Liebe",
+          "plural": "—",
+          "meaning": "ความรัก",
+          "image": "/images/lektion-24-vocabulary/L24-V018-anime.png",
+          "audio": "/audio/a14-vocabulary/cbc4b996583188606966.mp3"
+        },
+        {
+          "id": "L24-V019",
+          "group": "Gemeinsam und allein",
+          "kind": "noun",
+          "title": "das Haustier",
+          "plural": "die Haustiere",
+          "meaning": "สัตว์เลี้ยง",
+          "image": "/images/lektion-24-vocabulary/L24-V019-anime.png",
+          "audio": "/audio/a14-vocabulary/8e1767a1bb40a6f640a5.mp3"
+        },
+        {
+          "id": "L24-V020",
+          "group": "Gemeinsam und allein",
+          "kind": "noun",
+          "title": "das Kompliment",
+          "plural": "die Komplimente",
+          "meaning": "คำชม",
+          "image": "/images/lektion-24-vocabulary/L24-V020-anime.png",
+          "audio": "/audio/a14-vocabulary/da795c0ba8d3431b727c.mp3"
+        },
+        {
+          "id": "L24-V021",
+          "group": "Gemeinsam und allein",
+          "kind": "verb",
+          "title": "umarmen",
+          "plural": "—",
+          "meaning": "กอด",
+          "image": "/images/lektion-24-vocabulary/L24-V021-anime.png",
+          "audio": "/audio/a14-vocabulary/d4335e3d6c9ccbafc325.mp3"
+        },
+        {
+          "id": "L24-V022",
+          "group": "Gemeinsam und allein",
+          "kind": "verb",
+          "title": "mitmachen",
+          "plural": "—",
+          "meaning": "เข้าร่วม",
+          "image": "/images/lektion-24-vocabulary/L24-V022-anime.png",
+          "audio": "/audio/a14-vocabulary/284818eff216589f9560.mp3"
+        },
+        {
+          "id": "L24-V023",
+          "group": "Gemeinsam und allein",
+          "kind": "verb",
+          "title": "faulenzen",
+          "plural": "—",
+          "meaning": "พักผ่อนสบาย ๆ โดยไม่ทำงาน",
+          "image": "/images/lektion-24-vocabulary/L24-V023-anime.png",
+          "audio": "/audio/a14-vocabulary/d470af1e275a37d53450.mp3"
+        },
+        {
+          "id": "L24-V024",
+          "group": "Gemeinsam und allein",
+          "kind": "chunk",
+          "title": "im Freien",
+          "plural": "—",
+          "meaning": "กลางแจ้ง",
+          "image": "/images/lektion-24-vocabulary/L24-V024-anime.png",
+          "audio": "/audio/a14-vocabulary/c13124c08c6fe6805c4c.mp3"
+        }
+      ]
+    }
+  ],
+  "labels": {
+    "Haushalt": "งานบ้าน",
+    "Geräte und Bedienung": "เครื่องใช้และกิจกรรม",
+    "Reaktionen": "การตอบสนอง",
+    "Im Team": "ทีมงาน",
+    "Aussehen": "รูปลักษณ์",
+    "Charakter": "บุคลิก",
+    "Regeln und Sicherheit": "กฎและความปลอดภัย",
+    "Gemeinsame Bereiche": "พื้นที่ส่วนรวม",
+    "Im Verkehr": "การใช้ถนน",
+    "Kleidung": "เสื้อผ้า",
+    "Kleidung im Alltag": "การใช้เสื้อผ้า",
+    "Wetter": "สภาพอากาศ",
+    "Wetterverben": "กริยาเกี่ยวกับอากาศ",
+    "Feste und Termine": "วันสำคัญ",
+    "Glückwünsche": "คำอวยพร",
+    "Gemeinsam und allein": "กิจกรรมและความสัมพันธ์"
+  }
+}

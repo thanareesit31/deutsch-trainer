@@ -30,6 +30,8 @@ try {
     "20261112000000_exercise_issue_reports.sql",
     "20261125000000_l15_grammar_learning_catalog.sql",
     "20261125001000_l15_grammar_learning_state.sql",
+    "20261217000000_a14_vocabulary.sql",
+    "20261217001000_a14_catalog.sql",
   ])
     await client.query(
       await readFile(

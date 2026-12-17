@@ -1,11 +1,11 @@
-import { a13ReleaseCourses } from '@/data/a13-release';
+import { releaseCourses } from '@/data/release-courses';
 import { parseReleaseState, releaseStateKey, selectReleaseTask, type ReleaseAttempt } from './a13-release';
 import { readL13PracticeHistory } from './practice-planner';
 
 export function recommendReleasePractice(userId: string, storage: Pick<Storage, 'getItem'>, readLesson: (key: string) => string | null) {
   if (process.env.NEXT_PUBLIC_A13_RELEASE_LESSONS === 'false') return null;
-  const histories = readL13PracticeHistory(userId, storage).filter(h => /^\/practice\/L1[5-8]\/(vocabulary|grammar|phrases)/.test(h.href));
-  const candidates = a13ReleaseCourses.flatMap(course => {
+  const histories = readL13PracticeHistory(userId, storage).filter(h => /^\/practice\/L(?:1[5-9]|2[0-4])\/(vocabulary|grammar|phrases)/.test(h.href));
+  const candidates = releaseCourses.flatMap(course => {
     const state = parseReleaseState(readLesson(releaseStateKey(course)), course);
     const eligibleIds = new Set(course.tasks.filter(q => q.requiredCardIds.every(id => state.learned.includes(id))).map(q => q.id));
     const history = histories.filter(h => h.href.startsWith(`/practice/${course.lessonId}/${course.skill}/`));

@@ -1,3 +1,4 @@
+import { releaseCourses } from '../data/release-courses';
 export const l13PracticeTopics = [
   { id: 'L13-es-gibt-akkusativ', title: 'Es gibt + Akkusativ', href: '/practice/L13/grammar/es-gibt', storage: 'es-gibt', frame: 'es-gibt' },
   { id: 'L13-dativ-pronomen', title: 'Personalpronomen im Dativ', href: '/practice/L13/grammar/dativ-pilot', storage: 'dativ', frame: 'dative' },
@@ -32,11 +33,11 @@ export function l13PracticeSkill(href: string): L13PracticeSkill {
 }
 const practiceSkillName = { grammar:'ไวยากรณ์', vocabulary:'คำศัพท์', phrases:'ประโยคและสำนวน' };
 export const l13PracticeStores = [
-  ...['L15', 'L16', 'L17', 'L18'].flatMap(lessonId => ['vocabulary', 'grammar', 'phrases'].map(skill => ({
+  ...releaseCourses.map(({lessonId, skill}) => ({
     href: `/practice/${lessonId}/${skill}/basic`,
     storage: `a13-release-${lessonId.toLowerCase()}-${skill}`,
     frame: `a13-release-${lessonId.toLowerCase()}-${skill}`,
-  }))),
+  })),
   ...Array.from({ length: 12 }, (_, index) => `L${String(index + 1).padStart(2, '0')}`).flatMap(lessonId => ['basic', 'daily'].map(slug => ({
     href: `/practice/${lessonId}/vocabulary/${slug}`,
     storage: `a11-vocab-${lessonId.toLowerCase()}-${slug}`,

@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { releaseCourses } from '../src/data/release-courses';
 import { a13ReleaseCourses } from '../src/data/a13-release';
 import { releasePracticeQuestion } from '../src/lib/a13-release-question';
 import { parsePracticeHistory, l13PracticeStores, practiceStorageKey } from '../src/lib/practice-planner';
@@ -7,10 +8,11 @@ import { gradeReleaseTask } from '../src/lib/a13-release';
 import { parseReleasePracticeSnapshot, resumeReleasePracticeSnapshot } from '../src/components/a13-release-practice';
 
 const submittedAt = '2026-11-09T05:00:00.000Z';
-test('all twelve release banks use canonical questions accepted by shared history', () => {
+test('A1.3 and A1.4 release banks use canonical questions accepted by shared history', () => {
   const banks = l13PracticeStores.filter(s => s.storage.startsWith('a13-release-'));
-  assert.equal(banks.length, 12);
-  for (const course of a13ReleaseCourses) {
+  assert.equal(a13ReleaseCourses.length, 12);
+  assert.equal(banks.length, 12 + 6);
+  for (const course of releaseCourses) {
     const bank = banks.find(b => b.storage === `a13-release-${course.lessonId.toLowerCase()}-${course.skill}`);
     assert.ok(bank);
     assert.ok(!practiceStorageKey(bank.storage, bank.frame, 'account-a').includes('l13-a13'));

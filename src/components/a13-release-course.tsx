@@ -5,7 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { L15DialogueAudio, L15PhraseDialogue } from './l15-phrase-dialogue';
 import { useEffect, useState } from 'react';
-import { a13ReleaseCourses } from '@/data/a13-release';
+import { releaseCourses } from '@/data/release-courses';
 import { gradeReleaseTask, parseReleaseState, releaseOrderIndices, releaseStateKey, selectReleaseTask, type ReleaseCard, type ReleaseCourse, type ReleaseModel, type ReleaseState } from '@/lib/a13-release';
 import { AnnotatedReply } from './phrase-sentence';
 import { DialogueAudio } from './phrase-dialogue-media';
@@ -20,7 +20,7 @@ import { useStore } from './store';
 import { readL13PracticeHistory, type PracticeHistory } from '@/lib/practice-planner';
 
 export function findReleaseCourse(lessonId: string, skill: string): ReleaseCourse | undefined {
-  return process.env.NEXT_PUBLIC_A13_RELEASE_LESSONS === 'false' ? undefined : a13ReleaseCourses.find(course => course.lessonId === lessonId && course.skill === skill);
+  return process.env.NEXT_PUBLIC_A13_RELEASE_LESSONS === 'false' ? undefined : releaseCourses.find(course => course.lessonId === lessonId && course.skill === skill);
 }
 export function nounItem(noun: NonNullable<ReleaseCard['noun']>): Item {
   return { id: '', lessonId: '', skill: 'vocabulary', group: '', title: `${noun.article} ${noun.word}`, answer: `${noun.article} ${noun.word}`, meaning: '', word: noun.word, article: noun.article, pluralOnly: noun.plural };
@@ -58,11 +58,11 @@ export function ReleaseEvidenceSummary({ lesson = 'all', skill = 'all' }: { less
   const { user } = useStore();
   const [practice, setPractice] = useState<PracticeHistory[]>([]);
   useEffect(() => {
-    function refresh() { if (user) setPractice(readL13PracticeHistory(user.id, localStorage).filter(h => /^\/practice\/L1[5-8]\//.test(h.href))); }
+    function refresh() { if (user) setPractice(readL13PracticeHistory(user.id, localStorage).filter(h => /^\/practice\/L(?:1[5-9]|2[0-4])\//.test(h.href))); }
     refresh(); window.addEventListener('practice-progress-updated', refresh); window.addEventListener('release-practice-history-refreshed', refresh); window.addEventListener('storage', refresh);
     return () => { window.removeEventListener('practice-progress-updated', refresh); window.removeEventListener('release-practice-history-refreshed', refresh); window.removeEventListener('storage', refresh); };
   }, [user]);
-  const rows = a13ReleaseCourses.filter(c => (lesson === 'all' || c.lessonId === lesson) && (skill === 'all' || c.skill === skill)).map(course => {
+  const rows = releaseCourses.filter(c => (lesson === 'all' || c.lessonId === lesson) && (skill === 'all' || c.skill === skill)).map(course => {
     const state = parseReleaseState(storage.read(releaseStateKey(course)), course);
     const observations = practice.filter(h => h.href.startsWith(`/practice/${course.lessonId}/${course.skill}/`)).flatMap(h => h.items.flatMap(item => item.result && typeof item.result.correct === 'boolean' ? [{ id: `${h.id}:${item.question.id}`, taskId: item.question.id, response: '', correct: item.result.correct, helpUsed: item.result.assisted !== false, submittedAt: new Date(item.result.submittedAt).toISOString(), selectionReason: 'ประวัติรอบฝึก' }] : []));
     return { course, state: { ...state, attempts: [...state.attempts, ...observations].sort((a, b) => Date.parse(a.submittedAt) - Date.parse(b.submittedAt)) } };

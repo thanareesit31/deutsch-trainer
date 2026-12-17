@@ -1,10 +1,11 @@
+import { a14Words } from "@/data/a14-vocabulary";
 import images from '@/data/release-vocabulary-images.json';
 import type { Item } from './content';
 import { parseReleaseState, type ReleaseCourse, type ReleaseState } from './a13-release';
 
 export function releaseVocabularyItems(course: ReleaseCourse): Item[] {
   return course.cards.map(card => {
-    const visual = images.find(entry => entry.id === card.id);
+    const visual = a14Words.get(card.id) ?? images.find(entry => entry.id === card.id);
     if (!visual) throw Error(`Missing vocabulary illustration: ${card.id}`);
     return {
       id: card.id, lessonId: course.lessonId, skill: 'vocabulary', collection: 'core',

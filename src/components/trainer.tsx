@@ -1,5 +1,6 @@
 "use client";
 import { useContent } from "./content-provider";
+import { levels } from '@/data/a14-vocabulary';
 import { A13ReleaseCourse, findReleaseCourse } from './a13-release-course';
 import { A13ReleasePractice } from './a13-release-practice';
 import { L15PhraseLearning } from './l15-phrase-learning';
@@ -274,7 +275,7 @@ function App() {
     const course=findReleaseCourse('L15','grammar');
     page=course&&user?<L15GrammarLearning course={course}/>:null;
   }
-  else if ((parts[0] === 'learn' || parts[0] === 'practice') && /^L1[5-8]$/.test(parts[1] ?? '') && findReleaseCourse(parts[1], parts[2] ?? '')) {
+  else if ((parts[0] === 'learn' || parts[0] === 'practice') && findReleaseCourse(parts[1], parts[2] ?? '')) {
     const course = findReleaseCourse(parts[1], parts[2]);
     page = course && user ? parts[0] === 'practice'
       ? <A13ReleasePractice key={`${user.id}:${course.lessonId}:${course.skill}`} course={course} userId={user.id} guidedCardId={searchParams.get('guided') ?? undefined} resumeId={searchParams.get('resume') ?? undefined} afterLearning={course.skill === 'vocabulary' && searchParams.get('from') === 'learn'} />
@@ -496,7 +497,7 @@ function App() {
           <div className="sidebar-account-actions">
             <span className="level-pill">
               <span className="german-flag" />
-              A1.1 — A1.3
+              A1.1 — {levels[levels.length - 1]}
             </span>
             <button
               className="topbar-signout sidebar-signout"
@@ -592,14 +593,14 @@ function LessonList({ initialLevel }: { initialLevel: string }) {
         </span>
       </div>
       <div className="segmented level-switch" aria-label="เลือกระดับ">
-        {["A1.1", "A1.2", "A1.3"].map((l) => (
+        {levels.map((l) => (
           <button
             className={level === l ? "selected" : ""}
             onClick={() => setLevel(l)}
             key={l}
           >
             {l}
-            <span>Lektion {l === "A1.1" ? "01–06" : l === "A1.2" ? "07–12" : "13–18"}</span>
+            <span>Lektion {l === "A1.1" ? "01–06" : l === "A1.2" ? "07–12" : l === "A1.3" ? "13–18" : "19–24"}</span>
           </button>
         ))}
       </div>

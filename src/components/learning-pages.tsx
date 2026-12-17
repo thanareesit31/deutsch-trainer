@@ -1,4 +1,6 @@
 "use client";
+import { levels, a14Courses } from "@/data/a14-vocabulary";
+import { parseReleaseState, releaseStateKey } from "@/lib/a13-release";
 import { findReleaseCourse, ReleaseEvidenceSummary } from "./a13-release-course";
 import { ArticleDot, ArticleLegend } from "./profession-matching";
 import { NounText } from "./noun-text";
@@ -64,6 +66,9 @@ export function LearningHome() {
     h.exposures.map((exposure) => exposure.item_id),
     imageStates,
   );
+  for (const course of a14Courses) {
+    for (const id of parseReleaseState(lessonState.read(releaseStateKey(course)),course).learned) seen.add(id);
+  }
   const l02 = lessons.find((entry) => entry.id === "L02");
   const l02Progress = l02VocabularyProgress({
     items,
@@ -235,7 +240,7 @@ export function LearningHome() {
             </Link>
           </SectionTitle>
           <div className="level-cards">
-            {["A1.1", "A1.2", "A1.3"].map((level, i) => {
+            {levels.map((level, i) => {
               const pool = [
                 ...coreVocabulary.filter(
                   (word) => getLevel(word.lessonId) === level && word.lessonId !== "L02",
@@ -257,13 +262,13 @@ export function LearningHome() {
                     <ArrowUpRight size={21} />
                   </div>
                   <h3>
-                    {["เริ่มต้นอย่างมั่นใจ", "ต่อยอดให้คล่องขึ้น", "ก้าวต่อไปในระดับ A1"][i]}
+                    {["เริ่มต้นอย่างมั่นใจ", "ต่อยอดให้คล่องขึ้น", "ก้าวต่อไปในระดับ A1", "ใช้ภาษาในชีวิตประจำวัน"][i]}
                   </h3>
                   <p>
-                    {["ทักทาย แนะนำตัว และเรื่องใกล้ตัว", "งานอดิเรก ชีวิตประจำวัน และการเดินทาง", "บทเรียน 13–18"][i]}
+                    {["ทักทาย แนะนำตัว และเรื่องใกล้ตัว", "งานอดิเรก ชีวิตประจำวัน และการเดินทาง", "บทเรียน 13–18", "งานบ้าน เสื้อผ้า อากาศ และวันสำคัญ"][i]}
                   </p>
                   <div className="level-meta">
-                    <span>Lektion {i === 0 ? "01–06" : i === 1 ? "07–12" : "13–18"}</span>
+                    <span>Lektion {i === 0 ? "01–06" : i === 1 ? "07–12" : i === 2 ? "13–18" : "19–24"}</span>
                     <span>6 บท · {pool.length} คำ</span>
                   </div>
                   <Meter value={pct} label={`คำศัพท์ ${level} ที่เคยเรียน`} />
@@ -351,7 +356,7 @@ export function PracticeEntry({ initialLevel = "A1.3" }: { initialLevel?: string
   const a11PhrasesAvailable = isA11PhrasePracticeAvailable(user);
   const releasedTopicCount = user ? lessons.flatMap(lesson => skills.filter(skill => findReleaseCourse(lesson.id, skill.id))).length : 0;
   const readyTopicCount = (isTester ? 20 : (vocabularyAvailable ? 4 : 0) + (phrasesAvailable ? 4 : 0) + (l14VocabularyAvailable ? 3 : 0) + (l14PhrasesAvailable ? 4 : 0)) + releasedTopicCount;
-  const [level, setLevel] = useState(["A1.1", "A1.2", "A1.3"].includes(initialLevel) ? initialLevel : "A1.3");
+  const [level, setLevel] = useState(levels.includes(initialLevel) ? initialLevel : "A1.3");
   return (
     <>
       <div className="page-heading">
@@ -363,7 +368,7 @@ export function PracticeEntry({ initialLevel = "A1.3" }: { initialLevel?: string
         <span className="quiet-pill">{lessons.length} บทเรียน{readyTopicCount ? ` · ${readyTopicCount} หัวข้อพร้อมฝึก` : ""}</span>
       </div>
       <div className="segmented level-switch" role="group" aria-label="เลือกระดับแบบฝึกหัด">
-        {["A1.1", "A1.2", "A1.3"].map((value) => (
+        {levels.map((value) => (
           <button
             type="button"
             className={level === value ? "selected" : ""}
@@ -372,7 +377,7 @@ export function PracticeEntry({ initialLevel = "A1.3" }: { initialLevel?: string
             key={value}
           >
             {value}
-            <span>Lektion {value === "A1.1" ? "01–06" : value === "A1.2" ? "07–12" : "13–18"}</span>
+            <span>Lektion {value === "A1.1" ? "01–06" : value === "A1.2" ? "07–12" : value === "A1.3" ? "13–18" : "19–24"}</span>
           </button>
         ))}
       </div>
@@ -1392,6 +1397,9 @@ export function HistoryProgress({ query = "" }: { query?: string }) {
     history.exposures.map((exposure) => exposure.item_id),
     imageStates,
   );
+  for (const course of a14Courses) {
+    for (const id of parseReleaseState(lessonState.read(releaseStateKey(course)),course).learned) learned.add(id);
+  }
   const l02 = lessons.find((entry) => entry.id === "L02");
   const l02Vocabulary = l02VocabularyProgress({
     items,
@@ -1581,7 +1589,7 @@ export function HistoryProgress({ query = "" }: { query?: string }) {
               <option value="all">ทุกระดับ</option>
               <option>A1.1</option>
               <option>A1.2</option>
-              <option>A1.3</option>
+              <option>A1.3</option>{levels.includes("A1.4") && <option>A1.4</option>}
             </select>
           </label>
           <label>

@@ -1,0 +1,121 @@
+id	visual_brief	assessment_use
+L20-V001	A diverse small work team discussing ideas around a shared table	context_only
+L20-V002	A work project team planning tasks with a large blank timeline board	context_only
+L20-V003	A computer screen displaying a clean generic website layout with no readable text	image_match
+L20-V004	A friendly employee helping a customer at a service counter	context_only
+L20-V005	A person noticing a visible mistake in a printed diagram and correcting it	context_only
+L20-V006	A male consultant advising a client at an office table	context_only
+L20-V007	A female consultant advising a client at an office table	context_only
+L20-V008	A male technical expert carefully inspecting specialized equipment	context_only
+L20-V009	A female technical expert carefully inspecting specialized equipment	context_only
+L20-V010	A male manager leading a team meeting in an office	context_only
+L20-V011	A female manager leading a team meeting in an office	context_only
+L20-V012	A consultant explaining options to a client across an office table	context_only
+L20-V013	A person organizing a desk full of project materials into neat groups	context_only
+L20-V014	A colleague actively contributing ideas to a group project discussion	context_only
+L20-V015	A close portrait of an adult man's visible beard	image_match
+L20-V016	A close portrait showing one distinct curl of hair	image_match
+L20-V017	A back view of a person with long hair down to their waist	image_match
+L20-V018	A portrait of a person with visibly straight smooth hair	image_match
+L20-V019	A full body portrait of a slender adult standing naturally	context_only
+L20-V020	A welcoming person meeting a newcomer with a warm approachable expression	context_only
+L20-V021	A friendly person greeting a visitor with a warm smile	context_only
+L20-V022	A cheerful person laughing joyfully with friends	context_only
+L20-V023	An artist inventing an unusual handmade design at a worktable	context_only
+L20-V024	A calm quiet person reading peacefully in a library	context_only
+L21-V001	A clear no parking road sign beside a parked car with no readable text	context_only
+L21-V002	A person entering a public park through an open gate with a simple green permitted symbol and no text	context_only
+L21-V003	A person carefully stepping away from a visibly hazardous broken electrical cable	context_only
+L21-V004	A single bicycle safety helmet on a plain table	image_match
+L21-V005	A building lobby notice board showing pictograms of house rules but no readable text	context_only
+L21-V006	A red prohibition symbol over a cigarette in a public space with no text	context_only
+L21-V007	A child asking permission and a parent smiling and nodding	context_only
+L21-V008	A person urgently putting on a bicycle helmet before riding	context_only
+L21-V009	A car being parked neatly in a marked parking space	context_only
+L21-V010	A person throwing a paper cup into a public waste bin	context_only
+L21-V011	A single outdoor barbecue grill fully visible on a patio	image_match
+L21-V012	A sunny outdoor terrace attached to a house with chairs and plants	image_match
+L21-V013	A grassy meadow with no buildings and clear green grass	image_match
+L21-V014	A single dog leash held in a person's hand beside a dog	image_match
+L21-V015	Gray smoke rising clearly from a small outdoor fire	image_match
+L21-V016	A clean natural landscape with trees and river showing the environment	context_only
+L21-V017	A person grilling vegetables on an outdoor barbecue	context_only
+L21-V018	A person disturbed by loud music from a neighboring apartment	context_only
+L21-V019	A person swimming in a public lake on a warm day	context_only
+L21-V020	A small camping tent being set up by a person in a meadow	context_only
+L21-V021	A male car driver seated behind the steering wheel	context_only
+L21-V022	A female car driver seated behind the steering wheel	context_only
+L21-V023	A male pedestrian walking across a marked zebra crossing	context_only
+L21-V024	A car moving slowly through a residential street near pedestrians	context_only
+L22-V001	A neat wardrobe containing a varied collection of clothes	context_only
+L22-V002	One single folded piece of clothing placed on a plain table	context_only
+L22-V003	A single pair of blue denim jeans laid flat against a plain background	image_match
+L22-V004	A single knitted pullover sweater laid flat against a plain background	image_match
+L22-V005	A single buttoned men's shirt laid flat against a plain background	image_match
+L22-V006	A single pair of everyday trousers laid flat against a plain background	image_match
+L22-V007	A single long overcoat hanging on a coat rack	image_match
+L22-V008	A single women's blouse hanging on a hanger	image_match
+L22-V009	A single wide brimmed hat resting on a table	image_match
+L22-V010	A single knitted beanie cap resting on a table	image_match
+L22-V011	A single one piece dress hanging on a hanger	image_match
+L22-V012	A single skirt hanging on a hanger	image_match
+L22-V013	A complete men's business suit jacket and trousers on a mannequin	image_match
+L22-V014	One single sock laid flat on a plain background	image_match
+L22-V015	One single everyday shoe on a plain background	image_match
+L22-V016	One single tall boot on a plain background	image_match
+L22-V017	One single long stocking on a plain background	image_match
+L22-V018	A person putting on a jacket in front of a mirror	context_only
+L22-V019	A person wearing a bright red coat while standing outdoors	context_only
+L22-V020	Two friends exchanging clothes at a clothes swap event	context_only
+L22-V021	A person sewing a piece of clothing with a needle and thread	context_only
+L22-V022	An outfit of coordinated clothes whose colors and styles clearly go well together	context_only
+L22-V023	A rack of clean used clothes in a secondhand clothing shop with no readable signs	context_only
+L22-V024	A person closely examining the sturdy fabric and stitching of a well made jacket	context_only
+L23-V001	A person stepping outside through a door into an open garden	context_only
+L23-V002	A bright sunny blue sky over a landscape	image_match
+L23-V003	A person in a light jacket on a mildly cool cloudy day	context_only
+L23-V004	A person bundled in a thick coat on a freezing winter day	context_only
+L23-V005	A person in light clothing enjoying warm sunshine outdoors	context_only
+L23-V006	Rain falling clearly on a street and pavement	image_match
+L23-V007	Fresh white snow covering the ground and trees	image_match
+L23-V008	A dramatic thunderstorm with dark clouds lightning and heavy rain	image_match
+L23-V009	Small hailstones falling onto a garden table	image_match
+L23-V010	One large fluffy cloud in a blue sky	image_match
+L23-V011	Strong wind moving leaves and tree branches	context_only
+L23-V012	A road disappearing into thick morning fog	image_match
+L23-V013	A wide open blue sky above a simple landscape	image_match
+L23-V014	An outdoor thermometer showing a temperature in degrees without readable numerals	context_only
+L23-V015	A sky covered with many gray clouds but no rain	image_match
+L23-V016	A visibly windy day with trees bending and hair blowing	context_only
+L23-V017	A foggy park where distant trees are barely visible	context_only
+L23-V018	Rain actively falling on a city street	context_only
+L23-V019	Snowflakes actively falling over a city street	context_only
+L23-V020	A thunderstorm sky with dark clouds and a distant lightning flash	context_only
+L23-V021	A bright lightning flash across the night sky	context_only
+L23-V022	Hailstones actively falling and bouncing on a pavement	context_only
+L23-V023	Sunbeams shining through a break in clouds onto a field	context_only
+L23-V024	A very strong wind bending trees and moving leaves across a road	context_only
+L24-V001	An Easter scene with colorful decorated eggs in a basket and spring flowers	context_only
+L24-V002	A New Year celebration at midnight with fireworks above a city	context_only
+L24-V003	A colorful carnival parade with people in costumes and confetti	context_only
+L24-V004	A family enjoying a festive public holiday together in a town square	context_only
+L24-V005	A wedding ceremony with two adults exchanging rings	image_match
+L24-V006	A close view of a paper calendar with one date circled but no readable text	context_only
+L24-V007	A small crowd gathered at a special public event	context_only
+L24-V008	A student sitting an exam at a classroom desk	context_only
+L24-V009	An organized public gathering with a stage and audience	context_only
+L24-V010	People arriving at a scheduled event and taking seats as it begins	context_only
+L24-V011	Two friends congratulating each other on a success with a handshake	context_only
+L24-V012	A single blank greeting card on a table with flowers	image_match
+L24-V013	A person smiling with joy after receiving good news	context_only
+L24-V014	A person warmly congratulating a friend who has achieved something	context_only
+L24-V015	A person making a heartfelt wish while blowing out birthday candles	context_only
+L24-V016	A birthday scene with a cake candles and friends wishing someone well	context_only
+L24-V017	A person admiring a beautiful landscape with a delighted expression	context_only
+L24-V018	Two adults showing affection and care in a warm embrace	context_only
+L24-V019	A family dog and cat sitting together as beloved household pets	image_match
+L24-V020	A person giving a sincere compliment to a friend who smiles	context_only
+L24-V021	Two friends hugging each other warmly	context_only
+L24-V022	A person joining a group activity with others	context_only
+L24-V023	A person relaxing lazily on a sofa on a free afternoon	context_only
+L24-V024	Friends enjoying a picnic outside in a park	context_only

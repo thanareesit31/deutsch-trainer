@@ -1,0 +1,1157 @@
+{
+  "status": "unpublished",
+  "items": [
+    {
+      "id": "L19-V001",
+      "text": "der Müll",
+      "path": "/audio/a14-vocabulary/6e22c9dafc8c675addf8.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L19-V002",
+      "text": "der Abfall",
+      "path": "/audio/a14-vocabulary/b119a2d89e84219f021c.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11664
+    },
+    {
+      "id": "L19-V003",
+      "text": "der Haushalt",
+      "path": "/audio/a14-vocabulary/efbe6a8243b660c2e4be.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 13104
+    },
+    {
+      "id": "L19-V004",
+      "text": "die Spülmaschine",
+      "path": "/audio/a14-vocabulary/06235fcb9823ede0d845.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 14400
+    },
+    {
+      "id": "L19-V005",
+      "text": "das Geschirr",
+      "path": "/audio/a14-vocabulary/92c2dccc72dfe6b6b9e2.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12096
+    },
+    {
+      "id": "L19-V006",
+      "text": "der Boden",
+      "path": "/audio/a14-vocabulary/7a7e3f00eba3fa714bea.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11520
+    },
+    {
+      "id": "L19-V007",
+      "text": "die Tüte",
+      "path": "/audio/a14-vocabulary/8617b1ff5f413abaf47c.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11376
+    },
+    {
+      "id": "L19-V008",
+      "text": "rausbringen",
+      "path": "/audio/a14-vocabulary/552f99c3277896e9a2bf.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12672
+    },
+    {
+      "id": "L19-V009",
+      "text": "ausräumen",
+      "path": "/audio/a14-vocabulary/c069484f8eba8c78a379.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12240
+    },
+    {
+      "id": "L19-V010",
+      "text": "putzen",
+      "path": "/audio/a14-vocabulary/3b5f95dd3c4ed7443d46.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L19-V011",
+      "text": "wischen",
+      "path": "/audio/a14-vocabulary/b2649eedd26b396deab3.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L19-V012",
+      "text": "sauber",
+      "path": "/audio/a14-vocabulary/2a4e73d234fff47bd2ce.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L19-V013",
+      "text": "schmutzig",
+      "path": "/audio/a14-vocabulary/ba156ca515793a87ea7e.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L19-V014",
+      "text": "die Maschine",
+      "path": "/audio/a14-vocabulary/ca8a7e4f062b29a3a5d2.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11952
+    },
+    {
+      "id": "L19-V015",
+      "text": "der Beamer",
+      "path": "/audio/a14-vocabulary/7cd5e6bef015a138dc06.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12384
+    },
+    {
+      "id": "L19-V016",
+      "text": "aufmachen",
+      "path": "/audio/a14-vocabulary/9809018fa097a9e837ad.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11664
+    },
+    {
+      "id": "L19-V017",
+      "text": "zumachen",
+      "path": "/audio/a14-vocabulary/9b0c70f79dbae993a9a6.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11520
+    },
+    {
+      "id": "L19-V018",
+      "text": "anmachen",
+      "path": "/audio/a14-vocabulary/f5ede13e88e7aac8479a.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L19-V019",
+      "text": "ausmachen",
+      "path": "/audio/a14-vocabulary/88ff7180528be580fb28.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11664
+    },
+    {
+      "id": "L19-V020",
+      "text": "die Pause",
+      "path": "/audio/a14-vocabulary/82ca9c13a2211a909883.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12096
+    },
+    {
+      "id": "L19-V021",
+      "text": "der Grund",
+      "path": "/audio/a14-vocabulary/fddb1c0a1911320cd6c0.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11664
+    },
+    {
+      "id": "L19-V022",
+      "text": "sauer",
+      "path": "/audio/a14-vocabulary/cb2bd8d1079e38b5046e.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L19-V023",
+      "text": "böse",
+      "path": "/audio/a14-vocabulary/f91973e403004b33ed3e.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L19-V024",
+      "text": "in Ordnung",
+      "path": "/audio/a14-vocabulary/7b669866b9624d0f620b.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12096
+    },
+    {
+      "id": "L20-V001",
+      "text": "das Team",
+      "path": "/audio/a14-vocabulary/db9e39f417883eacb6fa.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11376
+    },
+    {
+      "id": "L20-V002",
+      "text": "das Projekt",
+      "path": "/audio/a14-vocabulary/71f50d7144736b5cd10c.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12528
+    },
+    {
+      "id": "L20-V003",
+      "text": "die Website",
+      "path": "/audio/a14-vocabulary/73b3947c893fb044eb3d.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12672
+    },
+    {
+      "id": "L20-V004",
+      "text": "der Service",
+      "path": "/audio/a14-vocabulary/ef28021b1fa19cb8f97a.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12672
+    },
+    {
+      "id": "L20-V005",
+      "text": "der Fehler",
+      "path": "/audio/a14-vocabulary/23e2abfdf3c66d2b3e3b.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12096
+    },
+    {
+      "id": "L20-V006",
+      "text": "der Berater",
+      "path": "/audio/a14-vocabulary/0ba6fa57e72e6c7ad777.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12240
+    },
+    {
+      "id": "L20-V007",
+      "text": "die Beraterin",
+      "path": "/audio/a14-vocabulary/c381789f96b5ebf6de37.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 13248
+    },
+    {
+      "id": "L20-V008",
+      "text": "der Experte",
+      "path": "/audio/a14-vocabulary/c4db9287fca521dd66ae.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 13104
+    },
+    {
+      "id": "L20-V009",
+      "text": "die Expertin",
+      "path": "/audio/a14-vocabulary/78e846f2a10c52554e46.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 13248
+    },
+    {
+      "id": "L20-V010",
+      "text": "der Manager",
+      "path": "/audio/a14-vocabulary/43550a2edab5585ee89d.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12240
+    },
+    {
+      "id": "L20-V011",
+      "text": "die Managerin",
+      "path": "/audio/a14-vocabulary/6885c1ce62bdb513d477.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 13392
+    },
+    {
+      "id": "L20-V012",
+      "text": "beraten",
+      "path": "/audio/a14-vocabulary/d341b78eb3cd2b2b8b4d.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L20-V013",
+      "text": "organisieren",
+      "path": "/audio/a14-vocabulary/45e27909476c3256aea2.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 13536
+    },
+    {
+      "id": "L20-V014",
+      "text": "mitarbeiten",
+      "path": "/audio/a14-vocabulary/87a167ddb78aec386113.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12672
+    },
+    {
+      "id": "L20-V015",
+      "text": "der Bart",
+      "path": "/audio/a14-vocabulary/27201234e1831e923caa.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L20-V016",
+      "text": "die Locke",
+      "path": "/audio/a14-vocabulary/f720953e7d04feb86bcf.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L20-V017",
+      "text": "lange Haare",
+      "path": "/audio/a14-vocabulary/59d6d0812d09090c0da5.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12672
+    },
+    {
+      "id": "L20-V018",
+      "text": "glatte Haare",
+      "path": "/audio/a14-vocabulary/c8b6bf25714d970ce037.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12960
+    },
+    {
+      "id": "L20-V019",
+      "text": "schlank",
+      "path": "/audio/a14-vocabulary/36ac1f0425fd9b091a55.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L20-V020",
+      "text": "sympathisch",
+      "path": "/audio/a14-vocabulary/ee41e777266f3cca1b1e.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12672
+    },
+    {
+      "id": "L20-V021",
+      "text": "freundlich",
+      "path": "/audio/a14-vocabulary/5ea325b4c7fb2679c74a.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11952
+    },
+    {
+      "id": "L20-V022",
+      "text": "fröhlich",
+      "path": "/audio/a14-vocabulary/03313562011b42e1b5c4.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L20-V023",
+      "text": "kreativ",
+      "path": "/audio/a14-vocabulary/163e7f0a89bc9a0518ac.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12096
+    },
+    {
+      "id": "L20-V024",
+      "text": "ruhig",
+      "path": "/audio/a14-vocabulary/4d42d21e184d5c44845c.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L21-V001",
+      "text": "verboten",
+      "path": "/audio/a14-vocabulary/baa356aa473910b80a78.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11376
+    },
+    {
+      "id": "L21-V002",
+      "text": "erlaubt",
+      "path": "/audio/a14-vocabulary/495cbd2ce14da23e6989.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L21-V003",
+      "text": "gefährlich",
+      "path": "/audio/a14-vocabulary/2a3d54f2410ee2699ed2.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12096
+    },
+    {
+      "id": "L21-V004",
+      "text": "der Helm",
+      "path": "/audio/a14-vocabulary/b3193862044b86f9f6df.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L21-V005",
+      "text": "die Hausordnung",
+      "path": "/audio/a14-vocabulary/6163f69e2050bd99af08.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 14112
+    },
+    {
+      "id": "L21-V006",
+      "text": "das Verbot",
+      "path": "/audio/a14-vocabulary/f3b838f6215392dff285.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12528
+    },
+    {
+      "id": "L21-V007",
+      "text": "dürfen",
+      "path": "/audio/a14-vocabulary/3ae49ab2cae7de0f1b0a.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L21-V008",
+      "text": "müssen",
+      "path": "/audio/a14-vocabulary/a633c8944bc8c66d5c8c.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L21-V009",
+      "text": "parken",
+      "path": "/audio/a14-vocabulary/4ffd693e5a5b451f35a1.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L21-V010",
+      "text": "wegwerfen",
+      "path": "/audio/a14-vocabulary/6074675ed655779df35a.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11952
+    },
+    {
+      "id": "L21-V011",
+      "text": "der Grill",
+      "path": "/audio/a14-vocabulary/3e57e521bcc75b14c625.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L21-V012",
+      "text": "die Terrasse",
+      "path": "/audio/a14-vocabulary/1edcdea8172d8f238c2c.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12528
+    },
+    {
+      "id": "L21-V013",
+      "text": "die Wiese",
+      "path": "/audio/a14-vocabulary/0ec2bcf59a84a7f907e0.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11376
+    },
+    {
+      "id": "L21-V014",
+      "text": "die Leine",
+      "path": "/audio/a14-vocabulary/e45d16a709780142b8a3.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L21-V015",
+      "text": "der Rauch",
+      "path": "/audio/a14-vocabulary/150a91b872ba16248b8f.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11520
+    },
+    {
+      "id": "L21-V016",
+      "text": "die Umwelt",
+      "path": "/audio/a14-vocabulary/91b833a16469088b71bb.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12960
+    },
+    {
+      "id": "L21-V017",
+      "text": "grillen",
+      "path": "/audio/a14-vocabulary/174a9f3d82e938619c26.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L21-V018",
+      "text": "stören",
+      "path": "/audio/a14-vocabulary/75eb4f04c985491770fe.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11520
+    },
+    {
+      "id": "L21-V019",
+      "text": "baden",
+      "path": "/audio/a14-vocabulary/6f08b905b8e06dd10200.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L21-V020",
+      "text": "zelten",
+      "path": "/audio/a14-vocabulary/5c826e6bf0f98737ca73.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L21-V021",
+      "text": "der Fahrer",
+      "path": "/audio/a14-vocabulary/f4b09c7980ce9fe5ab9c.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12096
+    },
+    {
+      "id": "L21-V022",
+      "text": "die Fahrerin",
+      "path": "/audio/a14-vocabulary/6779655089f75785c75e.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12816
+    },
+    {
+      "id": "L21-V023",
+      "text": "der Fußgänger",
+      "path": "/audio/a14-vocabulary/db921f9904a76b4f2c97.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 13536
+    },
+    {
+      "id": "L21-V024",
+      "text": "langsam",
+      "path": "/audio/a14-vocabulary/f108df53694eed88c666.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11376
+    },
+    {
+      "id": "L22-V001",
+      "text": "die Kleidung",
+      "path": "/audio/a14-vocabulary/2203bbcd233a7143374b.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12240
+    },
+    {
+      "id": "L22-V002",
+      "text": "das Kleidungsstück",
+      "path": "/audio/a14-vocabulary/f53bfe27786eca91f506.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 14832
+    },
+    {
+      "id": "L22-V003",
+      "text": "die Jeans",
+      "path": "/audio/a14-vocabulary/c859008d6aac56a97d65.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11952
+    },
+    {
+      "id": "L22-V004",
+      "text": "der Pullover",
+      "path": "/audio/a14-vocabulary/ed951ea4930c2493fbc4.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 13392
+    },
+    {
+      "id": "L22-V005",
+      "text": "das Hemd",
+      "path": "/audio/a14-vocabulary/35b1975be680acc84bf2.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11376
+    },
+    {
+      "id": "L22-V006",
+      "text": "die Hose",
+      "path": "/audio/a14-vocabulary/64e5d252c2b8ce437aae.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11664
+    },
+    {
+      "id": "L22-V007",
+      "text": "der Mantel",
+      "path": "/audio/a14-vocabulary/d43cfdfb849e78d1e5ed.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L22-V008",
+      "text": "die Bluse",
+      "path": "/audio/a14-vocabulary/b54ff6ec1e2644ec2faf.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11952
+    },
+    {
+      "id": "L22-V009",
+      "text": "der Hut",
+      "path": "/audio/a14-vocabulary/2604f9be1a3214336069.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11376
+    },
+    {
+      "id": "L22-V010",
+      "text": "die Mütze",
+      "path": "/audio/a14-vocabulary/689f863fe2b01eb66e35.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11376
+    },
+    {
+      "id": "L22-V011",
+      "text": "das Kleid",
+      "path": "/audio/a14-vocabulary/baf0c7523c044de66106.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11664
+    },
+    {
+      "id": "L22-V012",
+      "text": "der Rock",
+      "path": "/audio/a14-vocabulary/620a381d360e1d7f7a72.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L22-V013",
+      "text": "der Anzug",
+      "path": "/audio/a14-vocabulary/d1c5bf5e99cfdf35ec71.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12528
+    },
+    {
+      "id": "L22-V014",
+      "text": "die Socke",
+      "path": "/audio/a14-vocabulary/8b687d31aab912a7b4ad.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11376
+    },
+    {
+      "id": "L22-V015",
+      "text": "der Schuh",
+      "path": "/audio/a14-vocabulary/6f967c6319cbdacf96ca.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L22-V016",
+      "text": "der Stiefel",
+      "path": "/audio/a14-vocabulary/5fe708c5fee3f614ec8e.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12096
+    },
+    {
+      "id": "L22-V017",
+      "text": "der Strumpf",
+      "path": "/audio/a14-vocabulary/26078f12ca218b83830f.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12096
+    },
+    {
+      "id": "L22-V018",
+      "text": "anziehen",
+      "path": "/audio/a14-vocabulary/3630aedf538b9c9b09e1.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L22-V019",
+      "text": "anhaben",
+      "path": "/audio/a14-vocabulary/3605bf25c39696837193.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L22-V020",
+      "text": "tauschen",
+      "path": "/audio/a14-vocabulary/de35b528deac9160119d.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L22-V021",
+      "text": "nähen",
+      "path": "/audio/a14-vocabulary/0cc52d64fcd3a892d370.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L22-V022",
+      "text": "zusammenpassen",
+      "path": "/audio/a14-vocabulary/75f723db2684eb125a0f.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 13968
+    },
+    {
+      "id": "L22-V023",
+      "text": "die Secondhandkleidung",
+      "path": "/audio/a14-vocabulary/c869e88eef2ea23484d0.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 17568
+    },
+    {
+      "id": "L22-V024",
+      "text": "die Qualität",
+      "path": "/audio/a14-vocabulary/78bbf5940f309a2d5d66.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 13392
+    },
+    {
+      "id": "L23-V001",
+      "text": "draußen",
+      "path": "/audio/a14-vocabulary/65c115dc48e54f09a080.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L23-V002",
+      "text": "sonnig",
+      "path": "/audio/a14-vocabulary/c24039a5b555cb8346c1.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L23-V003",
+      "text": "kühl",
+      "path": "/audio/a14-vocabulary/8e74d4cc41c46add70f6.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L23-V004",
+      "text": "kalt",
+      "path": "/audio/a14-vocabulary/190110c965404f8f80f5.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L23-V005",
+      "text": "warm",
+      "path": "/audio/a14-vocabulary/b8142823b6684f427256.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L23-V006",
+      "text": "der Regen",
+      "path": "/audio/a14-vocabulary/defa43e524f48ee308a2.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11664
+    },
+    {
+      "id": "L23-V007",
+      "text": "der Schnee",
+      "path": "/audio/a14-vocabulary/b74080429e93b83b5e4f.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11520
+    },
+    {
+      "id": "L23-V008",
+      "text": "das Gewitter",
+      "path": "/audio/a14-vocabulary/6e5f586d58f533da8aed.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12096
+    },
+    {
+      "id": "L23-V009",
+      "text": "der Hagel",
+      "path": "/audio/a14-vocabulary/8bdd6d85b97a4fa1c914.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11808
+    },
+    {
+      "id": "L23-V010",
+      "text": "die Wolke",
+      "path": "/audio/a14-vocabulary/8a77fef71bb67df6394e.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11952
+    },
+    {
+      "id": "L23-V011",
+      "text": "der Wind",
+      "path": "/audio/a14-vocabulary/477b5211cd66f85c63a8.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L23-V012",
+      "text": "der Nebel",
+      "path": "/audio/a14-vocabulary/6a02fed3e34572e84886.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L23-V013",
+      "text": "der Himmel",
+      "path": "/audio/a14-vocabulary/d4c563b5991af33bddc1.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L23-V014",
+      "text": "das Grad",
+      "path": "/audio/a14-vocabulary/565666acd7c2d42e2894.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11952
+    },
+    {
+      "id": "L23-V015",
+      "text": "bewölkt",
+      "path": "/audio/a14-vocabulary/4ba4f4d4c4f6d3240db1.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L23-V016",
+      "text": "windig",
+      "path": "/audio/a14-vocabulary/793cf660c90588572c57.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L23-V017",
+      "text": "neblig",
+      "path": "/audio/a14-vocabulary/87979825c0b2f5a4c08d.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L23-V018",
+      "text": "regnen",
+      "path": "/audio/a14-vocabulary/3e9c096294b844214b64.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L23-V019",
+      "text": "schneien",
+      "path": "/audio/a14-vocabulary/8b4f237af566a986e8b7.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L23-V020",
+      "text": "donnern",
+      "path": "/audio/a14-vocabulary/ecde43d11741e03cabb8.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L23-V021",
+      "text": "blitzen",
+      "path": "/audio/a14-vocabulary/b55ee902d25932f29e96.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L23-V022",
+      "text": "hageln",
+      "path": "/audio/a14-vocabulary/b0dcc362afdc6913c2ed.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L23-V023",
+      "text": "scheinen",
+      "path": "/audio/a14-vocabulary/0f6a015446df742de6e1.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L23-V024",
+      "text": "stark",
+      "path": "/audio/a14-vocabulary/1bf23134291baa45f3ac.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L24-V001",
+      "text": "das Ostern",
+      "path": "/audio/a14-vocabulary/fc1408515b7bfc83abab.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12528
+    },
+    {
+      "id": "L24-V002",
+      "text": "das Neujahr",
+      "path": "/audio/a14-vocabulary/2dc881ac2dce2917a294.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12240
+    },
+    {
+      "id": "L24-V003",
+      "text": "der Karneval",
+      "path": "/audio/a14-vocabulary/a08fcd76edcfccccd261.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12960
+    },
+    {
+      "id": "L24-V004",
+      "text": "der Feiertag",
+      "path": "/audio/a14-vocabulary/14b1c2fba3c7e37e7f36.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 13248
+    },
+    {
+      "id": "L24-V005",
+      "text": "die Hochzeit",
+      "path": "/audio/a14-vocabulary/5fe5a559f27a67db2d26.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 13248
+    },
+    {
+      "id": "L24-V006",
+      "text": "das Datum",
+      "path": "/audio/a14-vocabulary/23d37db639b287cdd3d0.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12384
+    },
+    {
+      "id": "L24-V007",
+      "text": "das Ereignis",
+      "path": "/audio/a14-vocabulary/fc44217e7a122e4ca5ef.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 14112
+    },
+    {
+      "id": "L24-V008",
+      "text": "die Prüfung",
+      "path": "/audio/a14-vocabulary/485476835c30d8df9289.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12240
+    },
+    {
+      "id": "L24-V009",
+      "text": "die Veranstaltung",
+      "path": "/audio/a14-vocabulary/37165d7fe53c698b1aa5.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 14832
+    },
+    {
+      "id": "L24-V010",
+      "text": "stattfinden",
+      "path": "/audio/a14-vocabulary/c2532e3189236e4ad05a.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12384
+    },
+    {
+      "id": "L24-V011",
+      "text": "der Glückwunsch",
+      "path": "/audio/a14-vocabulary/639d040912ba257c1769.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 13824
+    },
+    {
+      "id": "L24-V012",
+      "text": "die Karte",
+      "path": "/audio/a14-vocabulary/519a59a8f8d33eefc040.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11808
+    },
+    {
+      "id": "L24-V013",
+      "text": "die Freude",
+      "path": "/audio/a14-vocabulary/7af04bee83c03a121459.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12096
+    },
+    {
+      "id": "L24-V014",
+      "text": "gratulieren",
+      "path": "/audio/a14-vocabulary/7f8ded8a56ff5cb41fb7.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12672
+    },
+    {
+      "id": "L24-V015",
+      "text": "wünschen",
+      "path": "/audio/a14-vocabulary/52bae7039f7025b400ae.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L24-V016",
+      "text": "alles Gute zum Geburtstag",
+      "path": "/audio/a14-vocabulary/6b435e1aaaaec9a07511.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 19008
+    },
+    {
+      "id": "L24-V017",
+      "text": "wunderbar",
+      "path": "/audio/a14-vocabulary/ff757c07e31475d125a0.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11376
+    },
+    {
+      "id": "L24-V018",
+      "text": "die Liebe",
+      "path": "/audio/a14-vocabulary/cbc4b996583188606966.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11232
+    },
+    {
+      "id": "L24-V019",
+      "text": "das Haustier",
+      "path": "/audio/a14-vocabulary/8e1767a1bb40a6f640a5.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 13104
+    },
+    {
+      "id": "L24-V020",
+      "text": "das Kompliment",
+      "path": "/audio/a14-vocabulary/da795c0ba8d3431b727c.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 13536
+    },
+    {
+      "id": "L24-V021",
+      "text": "umarmen",
+      "path": "/audio/a14-vocabulary/d4335e3d6c9ccbafc325.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11952
+    },
+    {
+      "id": "L24-V022",
+      "text": "mitmachen",
+      "path": "/audio/a14-vocabulary/284818eff216589f9560.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 11520
+    },
+    {
+      "id": "L24-V023",
+      "text": "faulenzen",
+      "path": "/audio/a14-vocabulary/d470af1e275a37d53450.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12240
+    },
+    {
+      "id": "L24-V024",
+      "text": "im Freien",
+      "path": "/audio/a14-vocabulary/c13124c08c6fe6805c4c.mp3",
+      "voice": "de-DE-KatjaNeural",
+      "rate": "-12%",
+      "bytes": 12096
+    }
+  ]
+}

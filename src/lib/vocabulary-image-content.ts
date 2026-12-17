@@ -1,3 +1,4 @@
+import a14 from "@/data/a14.json";
 import type { Item } from "@/lib/content";
 
 export const vocabularyImageActivity = {
@@ -151,6 +152,7 @@ export function vocabularyImagePages(wordOrder: readonly string[]): string[][] {
 }
 
 const vocabularyImageGroupThai: Record<string, string> = {
+  ...a14.labels,
   Familie: "ครอบครัว",
   Familienstand: "สถานภาพครอบครัว",
   Möbel: "เฟอร์นิเจอร์",

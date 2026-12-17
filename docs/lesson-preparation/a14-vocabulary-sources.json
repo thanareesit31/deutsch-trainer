@@ -1,0 +1,27 @@
+{
+  "reviewedAt": "2026-12-16",
+  "status": "authoring_inventory_not_released",
+  "courseContinuity": "Momente A1.2, the same scanned course book used for L13-L18",
+  "courseBook": {
+    "id": "MOMENTE_A1_2_KB",
+    "title": "Momente A1.2 Kursbuch, Lektion 13–24",
+    "localReference": "Desktop/เรียนเยอรมัน/หนังสือเรียน A1.3/หนังสือเรียน Moment A1 Lektion 13-24.pdf",
+    "reviewNote": "The scanned PDF was checked by OCR at each L19–L24 opening page; PDF page numbers below refer to that file. The glossary was used to verify headwords and plurals."
+  },
+  "primarySource": {
+    "id": "MOMENTE_A1_2_KB_GLOSSAR_DE_EN",
+    "title": "Momente A1.2 Kursbuch, Glossar Deutsch–Englisch",
+    "publisher": "Hueber Verlag",
+    "url": "https://www.hueber.de/media/36/Momente_A1_2_KB_Glossar_Deutsch_Englisch.pdf",
+    "isbn": "978-3-19-201791-9",
+    "note": "The publisher glossary identifies headwords and noun plural forms. Thai meanings and grouping in this project are newly authored. The 24 selected core targets per lesson are a scoped teaching selection, not a claim to reproduce every glossary entry."
+  },
+  "lessons": [
+    { "lessonId": "L19", "courseBookPdfOpeningPage": 45, "glossaryPrintedPages": [9], "theme": "household tasks and requests", "inventory": "a14-vocabulary-inventory.tsv" },
+    { "lessonId": "L20", "courseBookPdfOpeningPage": 48, "glossaryPrintedPages": [9, 10, 11], "theme": "team, appearance and character", "inventory": "a14-vocabulary-inventory.tsv" },
+    { "lessonId": "L21", "courseBookPdfOpeningPage": 52, "glossaryPrintedPages": [11, 12], "theme": "rules, traffic and environment", "inventory": "a14-vocabulary-inventory.tsv" },
+    { "lessonId": "L22", "courseBookPdfOpeningPage": 62, "glossaryPrintedPages": [12, 13], "theme": "clothing and its use", "inventory": "a14-vocabulary-inventory.tsv" },
+    { "lessonId": "L23", "courseBookPdfOpeningPage": 66, "glossaryPrintedPages": [13, 14], "theme": "weather", "inventory": "a14-vocabulary-inventory.tsv" },
+    { "lessonId": "L24", "courseBookPdfOpeningPage": 70, "glossaryPrintedPages": [14, 15], "theme": "festivals, dates and congratulations", "inventory": "a14-vocabulary-inventory.tsv" }
+  ]
+}

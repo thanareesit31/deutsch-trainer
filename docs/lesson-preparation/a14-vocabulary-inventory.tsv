@@ -1,0 +1,145 @@
+id	group	kind	headword	plural	meaning_th
+L19-V001	งานบ้าน	noun	der Müll	—	ขยะ
+L19-V002	งานบ้าน	noun	der Abfall	die Abfälle	ขยะหรือของที่ทิ้ง
+L19-V003	งานบ้าน	noun	der Haushalt	die Haushalte	งานบ้านและการดูแลบ้าน
+L19-V004	งานบ้าน	noun	die Spülmaschine	die Spülmaschinen	เครื่องล้างจาน
+L19-V005	งานบ้าน	noun	das Geschirr	—	จานชามและเครื่องใช้บนโต๊ะอาหาร
+L19-V006	งานบ้าน	noun	der Boden	die Böden	พื้น
+L19-V007	งานบ้าน	noun	die Tüte	die Tüten	ถุง
+L19-V008	งานบ้าน	verb	rausbringen	—	นำออกไปทิ้ง
+L19-V009	งานบ้าน	verb	ausräumen	—	นำของออกจากภาชนะหรือเครื่อง
+L19-V010	งานบ้าน	verb	putzen	—	ทำความสะอาด
+L19-V011	งานบ้าน	verb	wischen	—	เช็ดหรือถู
+L19-V012	งานบ้าน	adjective	sauber	—	สะอาด
+L19-V013	งานบ้าน	adjective	schmutzig	—	สกปรก
+L19-V014	เครื่องใช้และกิจกรรม	noun	die Maschine	die Maschinen	เครื่องจักรหรือเครื่องใช้
+L19-V015	เครื่องใช้และกิจกรรม	noun	der Beamer	die Beamer	เครื่องฉายภาพ
+L19-V016	เครื่องใช้และกิจกรรม	verb	aufmachen	—	เปิด
+L19-V017	เครื่องใช้และกิจกรรม	verb	zumachen	—	ปิด
+L19-V018	เครื่องใช้และกิจกรรม	verb	anmachen	—	เปิดเครื่อง
+L19-V019	เครื่องใช้และกิจกรรม	verb	ausmachen	—	ปิดเครื่อง
+L19-V020	การตอบสนอง	noun	die Pause	die Pausen	ช่วงพัก
+L19-V021	การตอบสนอง	noun	der Grund	die Gründe	เหตุผล
+L19-V022	การตอบสนอง	adjective	sauer	—	โกรธหรือไม่พอใจ
+L19-V023	การตอบสนอง	adjective	böse	—	โกรธ
+L19-V024	การตอบสนอง	chunk	in Ordnung	—	เรียบร้อยหรือไม่เป็นไร
+L20-V001	ทีมงาน	noun	das Team	die Teams	ทีม
+L20-V002	ทีมงาน	noun	das Projekt	die Projekte	โครงการ
+L20-V003	ทีมงาน	noun	die Website	die Websites	เว็บไซต์
+L20-V004	ทีมงาน	noun	der Service	die Services	บริการ
+L20-V005	ทีมงาน	noun	der Fehler	die Fehler	ข้อผิดพลาด
+L20-V006	ทีมงาน	noun	der Berater	die Berater	ที่ปรึกษาชาย
+L20-V007	ทีมงาน	noun	die Beraterin	die Beraterinnen	ที่ปรึกษาหญิง
+L20-V008	ทีมงาน	noun	der Experte	die Experten	ผู้เชี่ยวชาญชาย
+L20-V009	ทีมงาน	noun	die Expertin	die Expertinnen	ผู้เชี่ยวชาญหญิง
+L20-V010	ทีมงาน	noun	der Manager	die Manager	ผู้จัดการชาย
+L20-V011	ทีมงาน	noun	die Managerin	die Managerinnen	ผู้จัดการหญิง
+L20-V012	ทีมงาน	verb	beraten	—	ให้คำปรึกษา
+L20-V013	ทีมงาน	verb	organisieren	—	จัดการหรือวางแผนงาน
+L20-V014	ทีมงาน	verb	mitarbeiten	—	ร่วมทำงาน
+L20-V015	รูปลักษณ์	noun	der Bart	die Bärte	เครา
+L20-V016	รูปลักษณ์	noun	die Locke	die Locken	ผมหยิกหนึ่งลอน
+L20-V017	รูปลักษณ์	chunk	lange Haare	—	ผมยาว
+L20-V018	รูปลักษณ์	chunk	glatte Haare	—	ผมตรง
+L20-V019	รูปลักษณ์	adjective	schlank	—	รูปร่างเพรียว
+L20-V020	บุคลิก	adjective	sympathisch	—	ดูน่าคบหรือเป็นมิตร
+L20-V021	บุคลิก	adjective	freundlich	—	เป็นมิตร
+L20-V022	บุคลิก	adjective	fröhlich	—	ร่าเริง
+L20-V023	บุคลิก	adjective	kreativ	—	มีความคิดสร้างสรรค์
+L20-V024	บุคลิก	adjective	ruhig	—	สงบหรือเงียบ
+L21-V001	กฎและความปลอดภัย	adjective	verboten	—	ต้องห้าม
+L21-V002	กฎและความปลอดภัย	adjective	erlaubt	—	ได้รับอนุญาต
+L21-V003	กฎและความปลอดภัย	adjective	gefährlich	—	เป็นอันตราย
+L21-V004	กฎและความปลอดภัย	noun	der Helm	die Helme	หมวกนิรภัย
+L21-V005	กฎและความปลอดภัย	noun	die Hausordnung	die Hausordnungen	กฎของอาคารหรือที่พัก
+L21-V006	กฎและความปลอดภัย	noun	das Verbot	die Verbote	ข้อห้าม
+L21-V007	กฎและความปลอดภัย	verb	dürfen	—	ได้รับอนุญาตให้ทำ
+L21-V008	กฎและความปลอดภัย	verb	müssen	—	จำเป็นต้องทำ
+L21-V009	กฎและความปลอดภัย	verb	parken	—	จอดรถ
+L21-V010	กฎและความปลอดภัย	verb	wegwerfen	—	ทิ้ง
+L21-V011	พื้นที่ส่วนรวม	noun	der Grill	die Grills	เตาย่าง
+L21-V012	พื้นที่ส่วนรวม	noun	die Terrasse	die Terrassen	ลานนั่งเล่นนอกบ้าน
+L21-V013	พื้นที่ส่วนรวม	noun	die Wiese	die Wiesen	สนามหญ้าหรือทุ่งหญ้า
+L21-V014	พื้นที่ส่วนรวม	noun	die Leine	die Leinen	สายจูง
+L21-V015	พื้นที่ส่วนรวม	noun	der Rauch	—	ควัน
+L21-V016	พื้นที่ส่วนรวม	noun	die Umwelt	—	สิ่งแวดล้อม
+L21-V017	พื้นที่ส่วนรวม	verb	grillen	—	ปิ้งย่าง
+L21-V018	พื้นที่ส่วนรวม	verb	stören	—	รบกวน
+L21-V019	พื้นที่ส่วนรวม	verb	baden	—	อาบน้ำหรือว่ายน้ำตามบริบท
+L21-V020	พื้นที่ส่วนรวม	verb	zelten	—	ตั้งแคมป์
+L21-V021	การใช้ถนน	noun	der Fahrer	die Fahrer	คนขับชาย
+L21-V022	การใช้ถนน	noun	die Fahrerin	die Fahrerinnen	คนขับหญิง
+L21-V023	การใช้ถนน	noun	der Fußgänger	die Fußgänger	คนเดินเท้าชาย
+L21-V024	การใช้ถนน	adverb	langsam	—	ช้า
+L22-V001	เสื้อผ้า	noun	die Kleidung	—	เสื้อผ้าโดยรวม
+L22-V002	เสื้อผ้า	noun	das Kleidungsstück	die Kleidungsstücke	เสื้อผ้าหนึ่งชิ้น
+L22-V003	เสื้อผ้า	noun	die Jeans	die Jeans	กางเกงยีนส์
+L22-V004	เสื้อผ้า	noun	der Pullover	die Pullover	เสื้อกันหนาวแบบสวม
+L22-V005	เสื้อผ้า	noun	das Hemd	die Hemden	เสื้อเชิ้ต
+L22-V006	เสื้อผ้า	noun	die Hose	die Hosen	กางเกง
+L22-V007	เสื้อผ้า	noun	der Mantel	die Mäntel	เสื้อโค้ต
+L22-V008	เสื้อผ้า	noun	die Bluse	die Blusen	เสื้อสตรีแบบเชิ้ต
+L22-V009	เสื้อผ้า	noun	der Hut	die Hüte	หมวกมีปีก
+L22-V010	เสื้อผ้า	noun	die Mütze	die Mützen	หมวกไหมพรมหรือหมวกไม่มีปีก
+L22-V011	เสื้อผ้า	noun	das Kleid	die Kleider	ชุดกระโปรง
+L22-V012	เสื้อผ้า	noun	der Rock	die Röcke	กระโปรง
+L22-V013	เสื้อผ้า	noun	der Anzug	die Anzüge	ชุดสูท
+L22-V014	เสื้อผ้า	noun	die Socke	die Socken	ถุงเท้าหนึ่งข้าง
+L22-V015	เสื้อผ้า	noun	der Schuh	die Schuhe	รองเท้าหนึ่งข้าง
+L22-V016	เสื้อผ้า	noun	der Stiefel	die Stiefel	รองเท้าบูตหนึ่งข้าง
+L22-V017	เสื้อผ้า	noun	der Strumpf	die Strümpfe	ถุงน่องหนึ่งข้าง
+L22-V018	การใช้เสื้อผ้า	verb	anziehen	—	สวมเสื้อผ้า
+L22-V019	การใช้เสื้อผ้า	verb	anhaben	—	กำลังสวมใส่
+L22-V020	การใช้เสื้อผ้า	verb	tauschen	—	แลกเปลี่ยน
+L22-V021	การใช้เสื้อผ้า	verb	nähen	—	เย็บ
+L22-V022	การใช้เสื้อผ้า	verb	zusammenpassen	—	เข้ากัน
+L22-V023	การใช้เสื้อผ้า	noun	die Secondhandkleidung	—	เสื้อผ้ามือสอง
+L22-V024	การใช้เสื้อผ้า	noun	die Qualität	die Qualitäten	คุณภาพ
+L23-V001	สภาพอากาศ	adverb	draußen	—	ข้างนอก
+L23-V002	สภาพอากาศ	adjective	sonnig	—	มีแดด
+L23-V003	สภาพอากาศ	adjective	kühl	—	เย็นเล็กน้อย
+L23-V004	สภาพอากาศ	adjective	kalt	—	หนาวหรือเย็นจัด
+L23-V005	สภาพอากาศ	adjective	warm	—	อบอุ่น
+L23-V006	สภาพอากาศ	noun	der Regen	—	ฝน
+L23-V007	สภาพอากาศ	noun	der Schnee	—	หิมะ
+L23-V008	สภาพอากาศ	noun	das Gewitter	die Gewitter	พายุฝนฟ้าคะนอง
+L23-V009	สภาพอากาศ	noun	der Hagel	—	ลูกเห็บ
+L23-V010	สภาพอากาศ	noun	die Wolke	die Wolken	เมฆ
+L23-V011	สภาพอากาศ	noun	der Wind	die Winde	ลม
+L23-V012	สภาพอากาศ	noun	der Nebel	—	หมอก
+L23-V013	สภาพอากาศ	noun	der Himmel	—	ท้องฟ้า
+L23-V014	สภาพอากาศ	noun	das Grad	die Grad	องศา
+L23-V015	สภาพอากาศ	adjective	bewölkt	—	มีเมฆมาก
+L23-V016	สภาพอากาศ	adjective	windig	—	มีลมแรง
+L23-V017	สภาพอากาศ	adjective	neblig	—	มีหมอก
+L23-V018	กริยาเกี่ยวกับอากาศ	verb	regnen	—	ฝนตก
+L23-V019	กริยาเกี่ยวกับอากาศ	verb	schneien	—	หิมะตก
+L23-V020	กริยาเกี่ยวกับอากาศ	verb	donnern	—	ฟ้าร้อง
+L23-V021	กริยาเกี่ยวกับอากาศ	verb	blitzen	—	ฟ้าแลบ
+L23-V022	กริยาเกี่ยวกับอากาศ	verb	hageln	—	ลูกเห็บตก
+L23-V023	กริยาเกี่ยวกับอากาศ	verb	scheinen	—	ส่องแสง
+L23-V024	กริยาเกี่ยวกับอากาศ	adjective	stark	—	แรงหรือหนักตามบริบท
+L24-V001	วันสำคัญ	noun	das Ostern	—	เทศกาลอีสเตอร์
+L24-V002	วันสำคัญ	noun	das Neujahr	—	วันปีใหม่
+L24-V003	วันสำคัญ	noun	der Karneval	—	เทศกาลคาร์นิวัล
+L24-V004	วันสำคัญ	noun	der Feiertag	die Feiertage	วันหยุดเทศกาล
+L24-V005	วันสำคัญ	noun	die Hochzeit	die Hochzeiten	งานแต่งงาน
+L24-V006	วันสำคัญ	noun	das Datum	die Daten	วันที่
+L24-V007	วันสำคัญ	noun	das Ereignis	die Ereignisse	เหตุการณ์
+L24-V008	วันสำคัญ	noun	die Prüfung	die Prüfungen	การสอบ
+L24-V009	วันสำคัญ	noun	die Veranstaltung	die Veranstaltungen	กิจกรรมหรืองานที่จัดขึ้น
+L24-V010	วันสำคัญ	verb	stattfinden	—	จัดขึ้นหรือเกิดขึ้น
+L24-V011	คำอวยพร	noun	der Glückwunsch	die Glückwünsche	คำแสดงความยินดี
+L24-V012	คำอวยพร	noun	die Karte	die Karten	บัตรหรือการ์ด
+L24-V013	คำอวยพร	noun	die Freude	die Freuden	ความยินดี
+L24-V014	คำอวยพร	verb	gratulieren	—	แสดงความยินดี
+L24-V015	คำอวยพร	verb	wünschen	—	อวยพรหรือปรารถนา
+L24-V016	คำอวยพร	chunk	alles Gute zum Geburtstag	—	สุขสันต์วันเกิด
+L24-V017	คำอวยพร	adjective	wunderbar	—	ยอดเยี่ยม
+L24-V018	กิจกรรมและความสัมพันธ์	noun	die Liebe	—	ความรัก
+L24-V019	กิจกรรมและความสัมพันธ์	noun	das Haustier	die Haustiere	สัตว์เลี้ยง
+L24-V020	กิจกรรมและความสัมพันธ์	noun	das Kompliment	die Komplimente	คำชม
+L24-V021	กิจกรรมและความสัมพันธ์	verb	umarmen	—	กอด
+L24-V022	กิจกรรมและความสัมพันธ์	verb	mitmachen	—	เข้าร่วม
+L24-V023	กิจกรรมและความสัมพันธ์	verb	faulenzen	—	พักผ่อนสบาย ๆ โดยไม่ทำงาน
+L24-V024	กิจกรรมและความสัมพันธ์	chunk	im Freien	—	กลางแจ้ง

@@ -1,5 +1,6 @@
 "use client";
 
+import { vocabularyCue } from "@/data/a14-cues";
 import Image from "next/image";
 import { Volume2 } from "lucide-react";
 import { useVocabularyAudio } from "./vocabulary-audio";
@@ -301,6 +302,7 @@ export function VocabularyImageMatching({ items, groupId, lessonId, releaseCours
                   <button type="button" className="l13-city-image" aria-label={matched ? `ภาพ ${entry.german}` : l12ImageLabel} aria-pressed={selectedId?.type === "image" && selectedId.id === entry.id} onClick={() => chooseMatch(entry.id, "image")}>
                     {isL12 && l12MonthNumberById[entry.id] ? <L12MonthCalendar itemId={entry.id} /> : <Image src={isCatalogLesson ? catalogVocabularyImageSource(lessonId, image) : `/images/lektion-13-city/${image}-places.webp`} alt={matched ? `ภาพ ${entry.german}` : "ภาพประกอบสำหรับจับคู่คำศัพท์"} width={960} height={640} sizes={isCatalogLesson ? "(max-width: 700px) 90vw, (max-width: 1100px) 29vw, (max-width: 1600px) 27vw, 25vw" : "(max-width: 700px) 42vw, (max-width: 1100px) 29vw, (max-width: 1600px) 27vw, 25vw"} loading={lessonId === "L05" ? "eager" : "lazy"} unoptimized={lessonId === "L05"} />}
                   </button>
+                  {!matched && vocabularyCue(entry.id) && <small lang="de">{vocabularyCue(entry.id)}</small>}
                   {matched ? <div className="l13-city-answer">{entry.itemIds.length > 1 ? <div className="vocabulary-synonym-answer">{entry.itemIds.map((id, index) => {
                     const word = items.find((item) => item.id === id);
                     if (!word) return null;

@@ -1,0 +1,13 @@
+{
+  "level": "A1.4",
+  "status": "content_preparation_only_not_published",
+  "vocabularyInventory": "a14-vocabulary-inventory.tsv",
+  "lessons": [
+    { "id": "L19", "module": 7, "titleGerman": "Jetzt sei doch nicht gleich sauer!", "titleThai": "งานบ้านและการขอให้ช่วย", "vocabularyTargets": 24 },
+    { "id": "L20", "module": 7, "titleGerman": "Das Team sieht sehr sympathisch aus!", "titleThai": "ทีมงาน รูปลักษณ์ และบุคลิก", "vocabularyTargets": 24 },
+    { "id": "L21", "module": 7, "titleGerman": "Darf man das?", "titleThai": "กฎและการใช้พื้นที่ร่วมกัน", "vocabularyTargets": 24 },
+    { "id": "L22", "module": 8, "titleGerman": "Mehr, mehr, mehr?", "titleThai": "เสื้อผ้าและการเลือกใช้", "vocabularyTargets": 24 },
+    { "id": "L23", "module": 8, "titleGerman": "Es regnet. Na und?", "titleThai": "สภาพอากาศ", "vocabularyTargets": 24 },
+    { "id": "L24", "module": 8, "titleGerman": "Der erste Oktober war mein Glückstag!", "titleThai": "วันสำคัญและคำอวยพร", "vocabularyTargets": 24 }
+  ]
+}

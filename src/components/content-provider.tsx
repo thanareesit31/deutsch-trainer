@@ -1,4 +1,6 @@
 "use client";
+import { a14Courses, a14Lessons } from "@/data/a14-vocabulary";
+import { releaseVocabularyItems } from "@/lib/release-vocabulary-learning";
 import { Sun } from "lucide-react";
 import { createContext, useContext, useEffect, useState } from "react";
 import type { Catalog, Item, Lesson } from "@/lib/content";
@@ -54,11 +56,11 @@ export function ContentProvider({ children }: { children: React.ReactNode }) {
         const lessonIds = new Set(lessons.map((l) => l.id));
         const items = allItems.filter((i) => lessonIds.has(i.lessonId)).map(prepareProfessionItem).map(prepareL02PhraseItem).map(prepareL13VerbItem);
         setContent({
-          lessons,
+          lessons: [...lessons.filter(l => l.level !== "A1.4"), ...a14Lessons],
           items,
-          coreVocabulary: items.filter(
+          coreVocabulary: a14Courses.flatMap(releaseVocabularyItems).concat(items.filter(
             (i) => i.skill === "vocabulary" && i.collection === "core",
-          ),
+          )),
           extraVocabulary: items.filter(
             (i) => i.skill === "vocabulary" && i.collection === "extra",
           ),
