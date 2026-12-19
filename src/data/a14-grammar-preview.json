@@ -1,0 +1,2109 @@
+[
+  {
+    "id": "L19-G01",
+    "subskill": "imperative-du",
+    "title": "ขอเพื่อนคนเดียว",
+    "symbol": "du",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "verb",
+            "text": "Bring"
+          },
+          {
+            "role": "other",
+            "text": "bitte",
+            "label": "คำขอ"
+          },
+          {
+            "role": "other",
+            "text": "den Müll",
+            "label": "กรรม"
+          },
+          {
+            "role": "end",
+            "text": "raus!",
+            "label": "ส่วนแยก"
+          }
+        ],
+        "thai": "ช่วยเอาขยะออกไปหน่อย",
+        "note": "พูดกับเพื่อนคนเดียว ใช้ Bring ขึ้นต้น ละ du และวาง raus ท้ายประโยค"
+      },
+      {
+        "groups": [
+          {
+            "role": "verb",
+            "text": "Mach"
+          },
+          {
+            "role": "other",
+            "text": "bitte",
+            "label": "คำขอ"
+          },
+          {
+            "role": "other",
+            "text": "die Tür",
+            "label": "กรรม"
+          },
+          {
+            "role": "end",
+            "text": "auf!",
+            "label": "ส่วนแยก"
+          }
+        ],
+        "thai": "ช่วยเปิดประตูหน่อย",
+        "note": "เทียบ du machst → Mach! ส่วน sein ใช้ Sei! และ haben ใช้ Hab!"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "บอก Ben คนเดียว",
+        "prompt": "___ bitte die Tür zu!",
+        "options": [
+          "Mach",
+          "Macht"
+        ],
+        "answers": [
+          "Mach"
+        ],
+        "thai": "ช่วยปิดประตูหน่อย",
+        "reason": "พูดกับ Ben คนเดียวจึงใช้ Mach"
+      },
+      {
+        "hint": "ขอ Mia คนเดียว ใช้ sein",
+        "prompt": "___ bitte ruhig!",
+        "options": [],
+        "answers": [
+          "Sei"
+        ],
+        "thai": "ช่วยเงียบหน่อยนะ",
+        "reason": "เมื่อขอคนเดียว รูปคำสั่งของ sein คือ Sei"
+      }
+    ]
+  },
+  {
+    "id": "L19-G02",
+    "subskill": "imperative-ihr",
+    "title": "ขอหลายคน",
+    "symbol": "ihr",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "verb",
+            "text": "Räum[t]"
+          },
+          {
+            "role": "other",
+            "text": "bitte",
+            "label": "คำขอ"
+          },
+          {
+            "role": "other",
+            "text": "die Spülmaschine",
+            "label": "กรรม"
+          },
+          {
+            "role": "end",
+            "text": "aus!",
+            "label": "ส่วนแยก"
+          }
+        ],
+        "thai": "ช่วยกันเอาของออกจากเครื่องล้างจานหน่อย",
+        "note": "พูดกับหลายคน ใช้กริยารูป ihr แล้วละ ihr ออก"
+      },
+      {
+        "groups": [
+          {
+            "role": "verb",
+            "text": "Mach[t]"
+          },
+          {
+            "role": "other",
+            "text": "bitte",
+            "label": "คำขอ"
+          },
+          {
+            "role": "other",
+            "text": "die Tür",
+            "label": "กรรม"
+          },
+          {
+            "role": "end",
+            "text": "zu!",
+            "label": "ส่วนแยก"
+          }
+        ],
+        "thai": "ช่วยกันปิดประตูหน่อย",
+        "note": "ihr macht → Macht! ส่วน ihr seid → Seid!"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "บอก Mia กับ Ben",
+        "prompt": "___ bitte das Licht aus!",
+        "options": [
+          "Mach",
+          "Macht"
+        ],
+        "answers": [
+          "Macht"
+        ],
+        "thai": "ช่วยกันปิดไฟหน่อย",
+        "reason": "มีผู้ฟังสองคน จึงใช้ Macht ตามรูป ihr macht"
+      },
+      {
+        "hint": "บอกเพื่อนสองคน ใช้ sein",
+        "prompt": "___ bitte leise!",
+        "options": [],
+        "answers": [
+          "Seid"
+        ],
+        "thai": "ช่วยเงียบกันหน่อยนะ",
+        "reason": "เพื่อนสองคนใช้รูป ihr seid แล้วละ ihr"
+      }
+    ]
+  },
+  {
+    "id": "L19-G03",
+    "subskill": "object-person",
+    "title": "ใครเป็นคนที่ถูกเรียก",
+    "symbol": "mich",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Ich"
+          },
+          {
+            "role": "verb",
+            "text": "ruf[e]"
+          },
+          {
+            "role": "other",
+            "text": "dich",
+            "label": "กรรม"
+          },
+          {
+            "role": "end",
+            "text": "an.",
+            "label": "ส่วนแยก"
+          }
+        ],
+        "thai": "ฉันโทรหาเธอ",
+        "note": "คนโทรเป็นประธาน คนที่เราโทรหาเป็นกรรมตรง du จึงเปลี่ยนเป็น dich"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Du"
+          },
+          {
+            "role": "verb",
+            "text": "ruf[st]"
+          },
+          {
+            "role": "other",
+            "text": "mich",
+            "label": "กรรม"
+          },
+          {
+            "role": "end",
+            "text": "an.",
+            "label": "ส่วนแยก"
+          }
+        ],
+        "thai": "เธอโทรหาฉัน",
+        "note": "เมื่อเป็นกรรมตรง ich → mich, wir → uns และ ihr → euch"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "ฉันโทรหาพวกเธอ",
+        "prompt": "Ich rufe ___ an.",
+        "options": [
+          "euch",
+          "ihr"
+        ],
+        "answers": [
+          "euch"
+        ],
+        "thai": "ฉันโทรหาพวกเธอ",
+        "reason": "พวกเธอเป็นฝ่ายรับสายจึงใช้ euch"
+      },
+      {
+        "hint": "เขาเห็นพวกเรา",
+        "prompt": "Er sieht ___.",
+        "options": [],
+        "answers": [
+          "uns"
+        ],
+        "thai": "เขาเห็นพวกเรา",
+        "reason": "พวกเราเป็นคนที่เขาเห็น จึงเปลี่ยน wir เป็น uns"
+      }
+    ]
+  },
+  {
+    "id": "L19-G04",
+    "subskill": "object-reference",
+    "title": "ใช้คำแทนสิ่งเดิม",
+    "symbol": "ihn",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Ich"
+          },
+          {
+            "role": "verb",
+            "text": "wisch[e]"
+          },
+          {
+            "role": "other",
+            "text": "ihn.",
+            "label": "กรรม"
+          }
+        ],
+        "thai": "ฉันถูพื้น",
+        "note": "Der Boden ist schmutzig. พื้นสกปรก เมื่อพูดถึงพื้นอีกครั้งในตำแหน่งกรรม ใช้ ihn แทน den Boden"
+      },
+      {
+        "groups": [
+          {
+            "role": "verb",
+            "text": "Mach"
+          },
+          {
+            "role": "other",
+            "text": "sie",
+            "label": "กรรม"
+          },
+          {
+            "role": "other",
+            "text": "bitte",
+            "label": "คำขอ"
+          },
+          {
+            "role": "end",
+            "text": "zu!",
+            "label": "ส่วนแยก"
+          }
+        ],
+        "thai": "ช่วยปิดประตูหน่อย",
+        "note": "die Tür ใช้ sie ส่วน das Licht ใช้ es พหูพจน์อย่าง die Fenster ใช้ sie เช่นกัน"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "",
+        "prompt": "Die Tür ist offen. Mach ___ zu!",
+        "options": [
+          "ihn",
+          "sie"
+        ],
+        "answers": [
+          "sie"
+        ],
+        "thai": "ประตูเปิดอยู่ ปิดหน่อยนะ",
+        "reason": "sie แทน die Tür ในตำแหน่งกรรม"
+      },
+      {
+        "hint": "",
+        "prompt": "Das Licht ist noch an. Mach ___ aus!",
+        "options": [],
+        "answers": [
+          "es"
+        ],
+        "thai": "ไฟยังเปิดอยู่ ปิดหน่อยนะ",
+        "reason": "es แทน das Licht และ aus เป็นส่วนท้ายของ ausmachen"
+      }
+    ]
+  },
+  {
+    "id": "L20-G01",
+    "subskill": "participle-t",
+    "title": "คำที่ลงท้ายด้วย t",
+    "symbol": "-t",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Mia"
+          },
+          {
+            "role": "auxiliary",
+            "text": "ha[t]"
+          },
+          {
+            "role": "other",
+            "text": "den Fehler",
+            "label": "กรรม"
+          },
+          {
+            "role": "end",
+            "text": "erklär[t].",
+            "label": "Partizip II"
+          }
+        ],
+        "thai": "มีอาอธิบายข้อผิดพลาดแล้ว",
+        "note": "er- ใน erklären แยกไม่ได้ รูปอดีตจึงเป็น erklärt โดยไม่เติม ge- ข้างหน้า"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Ben"
+          },
+          {
+            "role": "auxiliary",
+            "text": "ha[t]"
+          },
+          {
+            "role": "other",
+            "text": "viel",
+            "label": "ปริมาณ"
+          },
+          {
+            "role": "end",
+            "text": "erzähl[t].",
+            "label": "Partizip II"
+          }
+        ],
+        "thai": "เบนเล่าหลายเรื่อง",
+        "note": "erzählen → erzählt และ besuchen → besucht ทั้ง er- และ be- อยู่ติดกับกริยา"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "",
+        "prompt": "Ben hat uns viel ___.",
+        "options": [
+          "geerzählt",
+          "erzählt"
+        ],
+        "answers": [
+          "erzählt"
+        ],
+        "thai": "เบนเล่าหลายเรื่องให้เราฟัง",
+        "reason": "erzählen มี er- อยู่แล้ว ใช้ erzählt"
+      },
+      {
+        "hint": "ใช้ besuchen",
+        "prompt": "Wir haben das Team ___.",
+        "options": [],
+        "answers": [
+          "besucht"
+        ],
+        "thai": "เราไปเยี่ยมทีมมาแล้ว",
+        "reason": "be- ไม่แยกออกจาก besuchen จึงใช้ besucht"
+      }
+    ]
+  },
+  {
+    "id": "L20-G02",
+    "subskill": "participle-en",
+    "title": "คำที่ลงท้ายด้วย en",
+    "symbol": "-en",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Ben"
+          },
+          {
+            "role": "auxiliary",
+            "text": "ha[t]"
+          },
+          {
+            "role": "other",
+            "text": "die Stelle",
+            "label": "กรรม"
+          },
+          {
+            "role": "end",
+            "text": "bekommen.",
+            "label": "Partizip II"
+          }
+        ],
+        "thai": "เบนได้งานตำแหน่งนี้แล้ว",
+        "note": "bekommen มีรูป Partizip II เหมือนรูปเดิม ไม่เติม ge- และยังลงท้าย en"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Ich"
+          },
+          {
+            "role": "auxiliary",
+            "text": "hab[e]"
+          },
+          {
+            "role": "other",
+            "text": "es",
+            "label": "กรรม"
+          },
+          {
+            "role": "end",
+            "text": "vergessen.",
+            "label": "Partizip II"
+          }
+        ],
+        "thai": "ฉันลืมไปแล้ว",
+        "note": "จำรูปที่คงเดิมเป็นคู่ vergessen → vergessen และ gefallen → gefallen"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "",
+        "prompt": "Ich habe den Namen ___.",
+        "options": [
+          "vergessen",
+          "vergesst"
+        ],
+        "answers": [
+          "vergessen"
+        ],
+        "thai": "ฉันลืมชื่อไปแล้ว",
+        "reason": "หลัง habe ต้องการ Partizip II ของ vergessen ซึ่งคงรูป"
+      },
+      {
+        "hint": "ใช้ gefallen",
+        "prompt": "Das Projekt hat mir ___.",
+        "options": [],
+        "answers": [
+          "gefallen"
+        ],
+        "thai": "ฉันชอบโครงการนี้",
+        "reason": "ge- เป็นส่วนหนึ่งของ gefallen อยู่แล้ว รูป Partizip II ยังเป็น gefallen"
+      }
+    ]
+  },
+  {
+    "id": "L20-G03",
+    "subskill": "perfect-frame",
+    "title": "เล่าโดยขึ้นต้นด้วยเวลา",
+    "symbol": "hat",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "time",
+            "text": "Gestern"
+          },
+          {
+            "role": "auxiliary",
+            "text": "ha[t]"
+          },
+          {
+            "role": "subject",
+            "text": "Mia"
+          },
+          {
+            "role": "other",
+            "text": "das Team",
+            "label": "กรรม"
+          },
+          {
+            "role": "end",
+            "text": "besuch[t].",
+            "label": "Partizip II"
+          }
+        ],
+        "thai": "เมื่อวานมีอาไปเยี่ยมทีม",
+        "note": "Gestern อยู่ตำแหน่งแรก hat อยู่ตำแหน่งสอง ส่วน besucht อยู่ท้าย"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Mia"
+          },
+          {
+            "role": "auxiliary",
+            "text": "ha[t]"
+          },
+          {
+            "role": "time",
+            "text": "gestern"
+          },
+          {
+            "role": "other",
+            "text": "das Team",
+            "label": "กรรม"
+          },
+          {
+            "role": "end",
+            "text": "besuch[t].",
+            "label": "Partizip II"
+          }
+        ],
+        "thai": "มีอาไปเยี่ยมทีมเมื่อวาน",
+        "note": "เมื่อย้าย Mia ไปข้างหน้า กริยาผันยังอยู่ตำแหน่งสอง"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "",
+        "prompt": "Heute ___ den Fehler erklärt.",
+        "options": [
+          "Ben hat",
+          "hat Ben"
+        ],
+        "answers": [
+          "hat Ben"
+        ],
+        "thai": "วันนี้เบนอธิบายข้อผิดพลาดแล้ว",
+        "reason": "Heute อยู่หน้าแล้ว วาง hat ก่อน Ben"
+      },
+      {
+        "hint": "ใช้ hat และ Mia",
+        "prompt": "Gestern ___ das Projekt bekommen.",
+        "options": [],
+        "answers": [
+          "hat Mia"
+        ],
+        "thai": "เมื่อวานมีอาได้รับมอบหมายโครงการนี้",
+        "reason": "Gestern ครองตำแหน่งแรก วาง hat ก่อน Mia"
+      }
+    ]
+  },
+  {
+    "id": "L20-G04",
+    "subskill": "prefix-un",
+    "title": "เปลี่ยนคำบอกบุคลิก",
+    "symbol": "un-",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Er"
+          },
+          {
+            "role": "verb",
+            "text": "wirk[t]"
+          },
+          {
+            "role": "other",
+            "text": "freundlich.",
+            "label": "ลักษณะ"
+          }
+        ],
+        "thai": "เขาดูเป็นมิตร",
+        "note": "ใช้คำคุณศัพท์หลัง wirkt เพื่อบอกความรู้สึกที่มีต่อคนในทีม"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Er"
+          },
+          {
+            "role": "verb",
+            "text": "wirk[t]"
+          },
+          {
+            "role": "other",
+            "text": "[un]freundlich.",
+            "label": "ลักษณะ"
+          }
+        ],
+        "thai": "เขาดูไม่เป็นมิตร",
+        "note": "เติม un- ติดหน้าคำที่ใช้คู่กันได้ เช่น sympathisch และ interessant"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "ต้องการบอกว่าดูไม่น่าคบ",
+        "prompt": "Er wirkt ___.",
+        "options": [
+          "sympathisch",
+          "unsympathisch"
+        ],
+        "answers": [
+          "unsympathisch"
+        ],
+        "thai": "เขาดูไม่น่าคบ",
+        "reason": "เติม un- หน้า sympathisch เพื่อเปลี่ยนความหมายเป็นตรงข้าม"
+      },
+      {
+        "hint": "เปลี่ยน interessant ให้มีความหมายตรงข้ามด้วยคำเดียว",
+        "prompt": "Ich finde das Projekt ___.",
+        "options": [],
+        "answers": [
+          "uninteressant"
+        ],
+        "thai": "ฉันคิดว่าโครงการนี้ไม่น่าสนใจ",
+        "reason": "เขียน un- ติดกับ interessant เป็นคำเดียว"
+      }
+    ]
+  },
+  {
+    "id": "L21-G01",
+    "subskill": "modal-meaning",
+    "title": "ทำได้หรือต้องทำ",
+    "symbol": "darf",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Man"
+          },
+          {
+            "role": "auxiliary",
+            "text": "[darf]"
+          },
+          {
+            "role": "other",
+            "text": "hier",
+            "label": "สถานที่"
+          },
+          {
+            "role": "end",
+            "text": "Rad fahren.",
+            "label": "กริยาหลัก"
+          }
+        ],
+        "thai": "ที่นี่ปั่นจักรยานได้",
+        "note": "ป้ายอนุญาตให้ปั่นจักรยาน ใช้ dürfen เพื่อบอกสิ่งที่ทำได้"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Man"
+          },
+          {
+            "role": "auxiliary",
+            "text": "[muss]"
+          },
+          {
+            "role": "other",
+            "text": "einen Helm",
+            "label": "กรรม"
+          },
+          {
+            "role": "end",
+            "text": "tragen.",
+            "label": "กริยาหลัก"
+          }
+        ],
+        "thai": "ต้องสวมหมวกกันน็อก",
+        "note": "เมื่อป้ายกำหนดให้ทุกคนต้องทำ ใช้ müssen"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "อนุญาตให้นั่ง",
+        "prompt": "Man ___ hier sitzen.",
+        "options": [
+          "muss",
+          "darf"
+        ],
+        "answers": [
+          "darf"
+        ],
+        "thai": "ที่นี่นั่งได้",
+        "reason": "darf บอกว่าอนุญาตให้นั่ง"
+      },
+      {
+        "hint": "บังคับให้อ่านกฎ ใช้ müssen หรือ dürfen",
+        "prompt": "Man ___ die Hausordnung lesen.",
+        "options": [],
+        "answers": [
+          "muss"
+        ],
+        "thai": "ต้องอ่านกฎของอาคาร",
+        "reason": "กฎกำหนดให้ต้องอ่าน ใช้ muss กับ man"
+      }
+    ]
+  },
+  {
+    "id": "L21-G02",
+    "subskill": "modal-negation",
+    "title": "ห้ามหรือไม่จำเป็น",
+    "symbol": "nicht",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Du"
+          },
+          {
+            "role": "auxiliary",
+            "text": "[darfst]"
+          },
+          {
+            "role": "other",
+            "text": "hier nicht",
+            "label": "ที่และคำปฏิเสธ"
+          },
+          {
+            "role": "end",
+            "text": "parken.",
+            "label": "กริยาหลัก"
+          }
+        ],
+        "thai": "ห้ามจอดรถที่นี่",
+        "note": "nicht กับ dürfen หมายถึงห้ามทำ"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Du"
+          },
+          {
+            "role": "auxiliary",
+            "text": "[musst]"
+          },
+          {
+            "role": "other",
+            "text": "nicht",
+            "label": "ปฏิเสธ"
+          },
+          {
+            "role": "end",
+            "text": "warten.",
+            "label": "กริยาหลัก"
+          }
+        ],
+        "thai": "เธอไม่จำเป็นต้องรอ",
+        "note": "nicht กับ müssen หมายถึงไม่ต้องทำ แต่จะทำก็ได้"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "ห้ามย่างอาหาร",
+        "prompt": "Du ___ hier nicht grillen.",
+        "options": [
+          "darfst",
+          "musst"
+        ],
+        "answers": [
+          "darfst"
+        ],
+        "thai": "ห้ามย่างอาหารที่นี่",
+        "reason": "darfst nicht บอกข้อห้าม"
+      },
+      {
+        "hint": "จะรอก็ได้ ใช้ müssen หรือ dürfen",
+        "prompt": "Du ___ nicht warten.",
+        "options": [],
+        "answers": [
+          "musst"
+        ],
+        "thai": "เธอไม่จำเป็นต้องรอ",
+        "reason": "musst nicht ให้ทางเลือกว่าจะรอหรือไม่"
+      }
+    ]
+  },
+  {
+    "id": "L21-G03",
+    "subskill": "modal-agreement",
+    "title": "เปลี่ยนคนพูด",
+    "symbol": "ihr",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Ich"
+          },
+          {
+            "role": "auxiliary",
+            "text": "[darf]"
+          },
+          {
+            "role": "other",
+            "text": "hier",
+            "label": "สถานที่"
+          },
+          {
+            "role": "end",
+            "text": "baden.",
+            "label": "กริยาหลัก"
+          }
+        ],
+        "thai": "ฉันลงเล่นน้ำที่นี่ได้",
+        "note": "ich กับ er/sie/es/man ใช้ darf หรือ muss ส่วน du ใช้ darfst หรือ musst"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Wir"
+          },
+          {
+            "role": "auxiliary",
+            "text": "dürf[en]"
+          },
+          {
+            "role": "other",
+            "text": "hier",
+            "label": "สถานที่"
+          },
+          {
+            "role": "end",
+            "text": "baden.",
+            "label": "กริยาหลัก"
+          }
+        ],
+        "thai": "พวกเราลงเล่นน้ำที่นี่ได้",
+        "note": "wir และ sie/Sie ใช้ dürfen หรือ müssen ส่วน ihr ใช้ dürft หรือ müsst"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "",
+        "prompt": "Ihr ___ hier zelten.",
+        "options": [
+          "dürfen",
+          "dürft"
+        ],
+        "answers": [
+          "dürft"
+        ],
+        "thai": "พวกเธอกางเต็นท์ที่นี่ได้",
+        "reason": "ihr ใช้รูป dürft ลงท้าย t"
+      },
+      {
+        "hint": "ใช้ müssen",
+        "prompt": "Wir ___ langsam fahren.",
+        "options": [],
+        "answers": [
+          "müssen"
+        ],
+        "thai": "พวกเราต้องขับช้า ๆ",
+        "reason": "wir ใช้ müssen เช่นเดียวกับ sie พหูพจน์"
+      }
+    ]
+  },
+  {
+    "id": "L21-G04",
+    "subskill": "modal-frame",
+    "title": "ถามให้ถูกตำแหน่ง",
+    "symbol": "Wo?",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "auxiliary",
+            "text": "[Darf]"
+          },
+          {
+            "role": "subject",
+            "text": "ich"
+          },
+          {
+            "role": "other",
+            "text": "hier",
+            "label": "สถานที่"
+          },
+          {
+            "role": "end",
+            "text": "parken?",
+            "label": "กริยาหลัก"
+          }
+        ],
+        "thai": "ฉันจอดรถที่นี่ได้ไหม",
+        "note": "คำถามที่ตอบได้ว่าใช่หรือไม่ เริ่มด้วยกริยาผันแล้วตามด้วยประธาน"
+      },
+      {
+        "groups": [
+          {
+            "role": "other",
+            "text": "Wo",
+            "label": "ถามที่"
+          },
+          {
+            "role": "auxiliary",
+            "text": "[darf]"
+          },
+          {
+            "role": "subject",
+            "text": "ich"
+          },
+          {
+            "role": "end",
+            "text": "parken?",
+            "label": "กริยาหลัก"
+          }
+        ],
+        "thai": "ฉันจอดรถได้ที่ไหน",
+        "note": "มีคำถาม Wo อยู่หน้าแล้ว กริยาผันอยู่ตำแหน่งสอง กริยาหลักอยู่ท้าย"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "",
+        "prompt": "___ hier baden?",
+        "options": [
+          "Ich darf",
+          "Darf ich"
+        ],
+        "answers": [
+          "Darf ich"
+        ],
+        "thai": "ฉันลงเล่นน้ำที่นี่ได้ไหม",
+        "reason": "ถามว่าได้ไหม จึงขึ้นต้นด้วย Darf แล้วตามด้วย ich"
+      },
+      {
+        "hint": "ใช้ wir และ dürfen",
+        "prompt": "Wo ___ zelten?",
+        "options": [],
+        "answers": [
+          "dürfen wir"
+        ],
+        "thai": "เรากางเต็นท์ได้ที่ไหน",
+        "reason": "หลัง Wo ให้เรียง dürfen ก่อน wir"
+      }
+    ]
+  },
+  {
+    "id": "L22-G01",
+    "subskill": "welch-subject",
+    "title": "ถามว่าชอบชิ้นไหน",
+    "symbol": "welch-",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Welch[er] Hut"
+          },
+          {
+            "role": "verb",
+            "text": "gef[ä]ll[t]"
+          },
+          {
+            "role": "other",
+            "text": "dir?",
+            "label": "ผู้รู้สึก"
+          }
+        ],
+        "thai": "เธอชอบหมวกใบไหน",
+        "note": "หมวกเป็นประธานของ gefällt ใช้ welcher ตาม der Hut ส่วน das Hemd ใช้ welches และ die Bluse ใช้ welche"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Welch[e] Schuhe"
+          },
+          {
+            "role": "verb",
+            "text": "gefall[en]"
+          },
+          {
+            "role": "other",
+            "text": "dir?",
+            "label": "ผู้รู้สึก"
+          }
+        ],
+        "thai": "เธอชอบรองเท้าคู่ไหน",
+        "note": "ประธานพหูพจน์ใช้ welche และเปลี่ยนกริยาเป็น gefallen"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "",
+        "prompt": "___ Hemd gefällt dir?",
+        "options": [
+          "Welcher",
+          "Welches"
+        ],
+        "answers": [
+          "Welches"
+        ],
+        "thai": "เธอชอบเสื้อเชิ้ตตัวไหน",
+        "reason": "das Hemd เป็นประธานเพศกลางจึงใช้ Welches"
+      },
+      {
+        "hint": "ใช้ welch-",
+        "prompt": "___ Schuhe gefallen dir?",
+        "options": [],
+        "answers": [
+          "Welche"
+        ],
+        "thai": "เธอชอบรองเท้าคู่ไหน",
+        "reason": "die Schuhe เป็นพหูพจน์จึงใช้ Welche"
+      }
+    ]
+  },
+  {
+    "id": "L22-G02",
+    "subskill": "demonstrative-case",
+    "title": "ชี้ชิ้นที่เลือก",
+    "symbol": "den",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "other",
+            "text": "Welch[en] Hut",
+            "label": "กรรม"
+          },
+          {
+            "role": "verb",
+            "text": "n[immst]"
+          },
+          {
+            "role": "subject",
+            "text": "du?"
+          }
+        ],
+        "thai": "เธอจะเอาหมวกใบไหน",
+        "note": "หมวกเป็นกรรมตรงของ nimmst จึงเปลี่ยน welcher เป็น welchen"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Ich"
+          },
+          {
+            "role": "verb",
+            "text": "nehm[e]"
+          },
+          {
+            "role": "other",
+            "text": "dies[en] hier.",
+            "label": "กรรม"
+          }
+        ],
+        "thai": "ฉันเอาใบนี้",
+        "note": "เมื่อชี้ของเพศชายที่เป็นกรรม ใช้ den หรือ diesen ถ้าเป็นประธานใช้ der หรือ dieser"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "",
+        "prompt": "Welchen Mantel kaufst du? – ___ hier.",
+        "options": [
+          "Der",
+          "Den"
+        ],
+        "answers": [
+          "Den"
+        ],
+        "thai": "เธอซื้อเสื้อโค้ตตัวไหน ตัวนี้",
+        "reason": "der Mantel เป็นกรรมของ kaufst จึงตอบ Den hier."
+      },
+      {
+        "hint": "ตอบด้วย dies-",
+        "prompt": "Welchen Pullover nimmst du? – ___ hier.",
+        "options": [],
+        "answers": [
+          "Diesen"
+        ],
+        "thai": "เธอเอาเสื้อสเวตเตอร์ตัวไหน ตัวนี้",
+        "reason": "der Pullover เป็นกรรมของ nimmst จึงตอบ Diesen hier."
+      }
+    ]
+  },
+  {
+    "id": "L22-G03",
+    "subskill": "comparison-link",
+    "title": "เท่ากันหรือต่างกัน",
+    "symbol": "wie",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Blau"
+          },
+          {
+            "role": "verb",
+            "text": "is[t]"
+          },
+          {
+            "role": "other",
+            "text": "genauso teuer",
+            "label": "ราคา"
+          },
+          {
+            "role": "other",
+            "text": "wie Grün.",
+            "label": "เทียบกับ"
+          }
+        ],
+        "thai": "สีน้ำเงินราคาเท่าสีเขียว",
+        "note": "ทั้งสองสีราคา 20 ยูโร เท่ากันใช้ so หรือ genauso ตามด้วยคำคุณศัพท์และ wie"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Rot"
+          },
+          {
+            "role": "verb",
+            "text": "is[t]"
+          },
+          {
+            "role": "other",
+            "text": "teur[er]",
+            "label": "ราคา"
+          },
+          {
+            "role": "other",
+            "text": "als Blau.",
+            "label": "เทียบกับ"
+          }
+        ],
+        "thai": "สีแดงแพงกว่าสีน้ำเงิน",
+        "note": "สีแดงราคา 30 ยูโร เมื่อเปรียบเทียบสิ่งที่ต่างกันใช้ขั้นกว่าแล้วตามด้วย als"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "",
+        "prompt": "Grün ist so teuer ___ Blau.",
+        "options": [
+          "als",
+          "wie"
+        ],
+        "answers": [
+          "wie"
+        ],
+        "thai": "สีเขียวราคาเท่าสีน้ำเงิน",
+        "reason": "so teuer จับคู่กับ wie เมื่อราคาเท่ากัน"
+      },
+      {
+        "hint": "ใช้ als หรือ wie",
+        "prompt": "Schwarz ist teurer ___ Rot.",
+        "options": [],
+        "answers": [
+          "als"
+        ],
+        "thai": "สีดำแพงกว่าสีแดง",
+        "reason": "teurer เป็นขั้นกว่า จึงตามด้วย als"
+      }
+    ]
+  },
+  {
+    "id": "L22-G04",
+    "subskill": "comparative",
+    "title": "สร้างขั้นกว่า",
+    "symbol": "-er",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Blau"
+          },
+          {
+            "role": "verb",
+            "text": "is[t]"
+          },
+          {
+            "role": "other",
+            "text": "billig[er]",
+            "label": "ราคา"
+          },
+          {
+            "role": "other",
+            "text": "als Rot.",
+            "label": "เทียบกับ"
+          }
+        ],
+        "thai": "สีน้ำเงินถูกกว่าสีแดง",
+        "note": "ขั้นกว่าเติม -er เช่น billig → billiger บางคำเปลี่ยนรูป เช่น teuer → teurer และ groß → größer"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Die Hose"
+          },
+          {
+            "role": "verb",
+            "text": "pass[t]"
+          },
+          {
+            "role": "other",
+            "text": "mir",
+            "label": "ผู้สวม"
+          },
+          {
+            "role": "other",
+            "text": "[besser].",
+            "label": "ขั้นกว่า"
+          }
+        ],
+        "thai": "กางเกงตัวนี้พอดีกับฉันมากกว่า",
+        "note": "จำรูปพิเศษ gut → besser, gern → lieber และ viel → mehr"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "",
+        "prompt": "Rot ist ___ als Grün.",
+        "options": [
+          "teuer",
+          "teurer"
+        ],
+        "answers": [
+          "teurer"
+        ],
+        "thai": "สีแดงแพงกว่าสีเขียว",
+        "reason": "ก่อน als ต้องการขั้นกว่า ใช้ teurer"
+      },
+      {
+        "hint": "ใช้ gut ขั้นกว่า",
+        "prompt": "Das Hemd passt mir ___ als die Bluse.",
+        "options": [],
+        "answers": [
+          "besser"
+        ],
+        "thai": "เสื้อเชิ้ตพอดีกับฉันมากกว่าเสื้อเบลาส์",
+        "reason": "gut เปลี่ยนเป็น besser เมื่อเปรียบเทียบสองตัว"
+      }
+    ]
+  },
+  {
+    "id": "L22-G05",
+    "subskill": "superlative",
+    "title": "เลือกที่สุด",
+    "symbol": "am",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Schwarz"
+          },
+          {
+            "role": "verb",
+            "text": "is[t]"
+          },
+          {
+            "role": "other",
+            "text": "am teuer[sten].",
+            "label": "ขั้นสูงสุด"
+          }
+        ],
+        "thai": "สีดำแพงที่สุด",
+        "note": "เสื้อสีดำราคา 40 ยูโร สูงสุดในกลุ่ม ใช้ am ตามด้วยรูปลงท้าย -(e)sten"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Ich"
+          },
+          {
+            "role": "verb",
+            "text": "trag[e]"
+          },
+          {
+            "role": "other",
+            "text": "am lieb[sten]",
+            "label": "ความชอบ"
+          },
+          {
+            "role": "other",
+            "text": "das Kleid.",
+            "label": "กรรม"
+          }
+        ],
+        "thai": "ฉันชอบใส่ชุดเดรสที่สุด",
+        "note": "จำรูปพิเศษ gern → am liebsten, gut → am besten และ viel → am meisten"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "เลือกตัวที่ชอบที่สุด",
+        "prompt": "Das Kleid gefällt mir ___.",
+        "options": [
+          "besser",
+          "am besten"
+        ],
+        "answers": [
+          "am besten"
+        ],
+        "thai": "ฉันชอบชุดเดรสตัวนี้ที่สุด",
+        "reason": "เมื่อชอบที่สุดใช้ am besten ส่วน besser หมายถึงดีกว่า"
+      },
+      {
+        "hint": "ใช้ gern ขั้นสูงสุด",
+        "prompt": "Ich trage ___ die blaue Jeans.",
+        "options": [],
+        "answers": [
+          "am liebsten"
+        ],
+        "thai": "ฉันชอบใส่กางเกงยีนส์สีน้ำเงินที่สุด",
+        "reason": "ขั้นสูงสุดของ gern ต้องมีทั้ง am และ liebsten"
+      }
+    ]
+  },
+  {
+    "id": "L23-G01",
+    "subskill": "goal-place",
+    "title": "ไปถึงหรืออยู่ที่",
+    "symbol": "Wohin?",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Wir"
+          },
+          {
+            "role": "verb",
+            "text": "geh[en]"
+          },
+          {
+            "role": "other",
+            "text": "an den Strand.",
+            "label": "จุดหมาย"
+          }
+        ],
+        "thai": "เราเดินไปชายหาด",
+        "note": "ชายหาดเป็นจุดหมาย ใช้ an กับ Akkusativ จึงเป็น an den Strand"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Wir"
+          },
+          {
+            "role": "verb",
+            "text": "geh[en]"
+          },
+          {
+            "role": "other",
+            "text": "am Strand",
+            "label": "สถานที่"
+          },
+          {
+            "role": "end",
+            "text": "spazieren.",
+            "label": "กริยาหลัก"
+          }
+        ],
+        "thai": "เราเดินเล่นอยู่ที่ชายหาด",
+        "note": "แม้จะเดินอยู่ แต่บอกสถานที่ที่ทำกิจกรรม ใช้ Dativ โดย am ย่อจาก an dem"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "กำลังไปชายหาด",
+        "prompt": "Wir fahren ___ Strand.",
+        "options": [
+          "am",
+          "an den"
+        ],
+        "answers": [
+          "an den"
+        ],
+        "thai": "เรานั่งรถไปชายหาด",
+        "reason": "กำลังไปยังจุดหมาย ใช้ an den Strand"
+      },
+      {
+        "hint": "อยู่ที่ชายหาดแล้ว ใช้ an รูปย่อ",
+        "prompt": "Wir spielen ___ Strand.",
+        "options": [],
+        "answers": [
+          "am"
+        ],
+        "thai": "เราเล่นอยู่ที่ชายหาด",
+        "reason": "เล่นอยู่ที่นั่นแล้ว ใช้ am Strand"
+      }
+    ]
+  },
+  {
+    "id": "L23-G02",
+    "subskill": "in-contraction",
+    "title": "เข้าไปหรืออยู่ข้างใน",
+    "symbol": "ins",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Wir"
+          },
+          {
+            "role": "verb",
+            "text": "geh[en]"
+          },
+          {
+            "role": "other",
+            "text": "ins Kino.",
+            "label": "จุดหมาย"
+          }
+        ],
+        "thai": "เราไปโรงหนัง",
+        "note": "ถามว่าไปไหน ใช้ in das ย่อเป็น ins"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Wir"
+          },
+          {
+            "role": "verb",
+            "text": "s[ind]"
+          },
+          {
+            "role": "other",
+            "text": "im Kino.",
+            "label": "สถานที่"
+          }
+        ],
+        "thai": "เราอยู่ในโรงหนัง",
+        "note": "ถามว่าอยู่ไหน ใช้ in dem ย่อเป็น im เทียบ ans Meer กับ am Meer"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "",
+        "prompt": "Wohin geht ihr? – ___ Kino.",
+        "options": [
+          "Im",
+          "Ins"
+        ],
+        "answers": [
+          "Ins"
+        ],
+        "thai": "พวกเธอไปไหน ไปโรงหนัง",
+        "reason": "Wohin ถามจุดหมายจึงใช้ Ins"
+      },
+      {
+        "hint": "ใช้ in รูปย่อ",
+        "prompt": "Wo wartet ihr? – ___ Kino.",
+        "options": [],
+        "answers": [
+          "Im"
+        ],
+        "thai": "พวกเธอรออยู่ไหน ในโรงหนัง",
+        "reason": "Wo ถามตำแหน่งที่รอจึงใช้ Im"
+      }
+    ]
+  },
+  {
+    "id": "L23-G03",
+    "subskill": "place-pair",
+    "title": "เลือกคำตามสถานที่",
+    "symbol": "nach",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Wir"
+          },
+          {
+            "role": "verb",
+            "text": "fahr[en]"
+          },
+          {
+            "role": "other",
+            "text": "auf die Insel.",
+            "label": "จุดหมาย"
+          }
+        ],
+        "thai": "เราไปเกาะ",
+        "note": "จำเป็นคู่ auf die Insel กับ auf der Insel และ in die Berge กับ in den Bergen"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Wir"
+          },
+          {
+            "role": "verb",
+            "text": "s[ind]"
+          },
+          {
+            "role": "other",
+            "text": "in Berlin.",
+            "label": "สถานที่"
+          }
+        ],
+        "thai": "เราอยู่ในเบอร์ลิน",
+        "note": "ชื่อเมืองอย่าง Berlin ใช้ nach Berlin เมื่อเป็นจุดหมาย และ in Berlin เมื่ออยู่ที่นั่น"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "เบอร์ลินเป็นจุดหมาย",
+        "prompt": "Wir fahren ___ Berlin.",
+        "options": [
+          "nach",
+          "auf"
+        ],
+        "answers": [
+          "nach"
+        ],
+        "thai": "เราเดินทางไปเบอร์ลิน",
+        "reason": "เดินทางไปเมืองใช้ nach ตามด้วยชื่อเมือง"
+      },
+      {
+        "hint": "อยู่ในเบอร์ลิน ใช้คำบอกสถานที่",
+        "prompt": "Wir sind ___ Berlin.",
+        "options": [],
+        "answers": [
+          "in"
+        ],
+        "thai": "เราอยู่ในเบอร์ลิน",
+        "reason": "อยู่ในเมืองใช้ in ตามด้วยชื่อเมือง"
+      }
+    ]
+  },
+  {
+    "id": "L23-G04",
+    "subskill": "denn-order",
+    "title": "บอกเหตุผล",
+    "symbol": "denn",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Wir"
+          },
+          {
+            "role": "verb",
+            "text": "bleib[en]"
+          },
+          {
+            "role": "other",
+            "text": "hier,",
+            "label": "สถานที่"
+          },
+          {
+            "role": "connector",
+            "text": "denn"
+          },
+          {
+            "role": "subject",
+            "text": "es"
+          },
+          {
+            "role": "verb",
+            "text": "regne[t]."
+          }
+        ],
+        "thai": "เราอยู่ที่นี่ต่อเพราะฝนตก",
+        "note": "denn เชื่อมเหตุผลและไม่นับเป็นตำแหน่งแรกของประโยคหลัง"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Es"
+          },
+          {
+            "role": "verb",
+            "text": "regne[t]."
+          }
+        ],
+        "thai": "ฝนตก",
+        "note": "ลองอ่านเฉพาะข้อความหลัง denn ประธาน es ยังอยู่หน้ากริยาเหมือนประโยคเดี่ยว"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "",
+        "prompt": "Wir gehen rein, denn ___.",
+        "options": [
+          "es hagelt",
+          "hagelt es"
+        ],
+        "answers": [
+          "es hagelt"
+        ],
+        "thai": "เราเข้าไปข้างในเพราะลูกเห็บตก",
+        "reason": "หลัง denn เรียงประธาน es ก่อนกริยา hagelt"
+      },
+      {
+        "hint": "ใช้ es และ schneit",
+        "prompt": "Wir bleiben zu Hause, denn ___.",
+        "options": [],
+        "answers": [
+          "es schneit"
+        ],
+        "thai": "เราอยู่บ้านเพราะหิมะตก",
+        "reason": "หลัง denn เรียง es ก่อน schneit เหมือนประโยคบอกเล่า"
+      }
+    ]
+  },
+  {
+    "id": "L23-G05",
+    "subskill": "suffix-los",
+    "title": "บอกว่าไม่มี",
+    "symbol": "-los",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Der Himmel"
+          },
+          {
+            "role": "verb",
+            "text": "is[t]"
+          },
+          {
+            "role": "other",
+            "text": "wolken[los].",
+            "label": "ลักษณะ"
+          }
+        ],
+        "thai": "ท้องฟ้าไม่มีเมฆ",
+        "note": "ohne Wolken หมายถึงไม่มีเมฆ เขียนเป็นคำคุณศัพท์ได้ว่า wolkenlos"
+      },
+      {
+        "groups": [
+          {
+            "role": "time",
+            "text": "Heute"
+          },
+          {
+            "role": "verb",
+            "text": "is[t]"
+          },
+          {
+            "role": "subject",
+            "text": "es"
+          },
+          {
+            "role": "other",
+            "text": "wind[los].",
+            "label": "ลักษณะ"
+          }
+        ],
+        "thai": "วันนี้ไม่มีลม",
+        "note": "ohne Wind ใช้ windlos สังเกตคำข้างหน้าก่อนเติม -los"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "ไม่มีลม",
+        "prompt": "Heute ist es ___.",
+        "options": [
+          "windig",
+          "windlos"
+        ],
+        "answers": [
+          "windlos"
+        ],
+        "thai": "วันนี้ไม่มีลม",
+        "reason": "windig คือมีลม ส่วน windlos คือไม่มีลม"
+      },
+      {
+        "hint": "เขียน ohne Wolken เป็นคำเดียวลงท้าย -los",
+        "prompt": "Heute ist der Himmel ___.",
+        "options": [],
+        "answers": [
+          "wolkenlos"
+        ],
+        "thai": "วันนี้ท้องฟ้าไม่มีเมฆ",
+        "reason": "ใช้ wolken แล้วต่อท้ายด้วย los เป็นคำเดียว"
+      }
+    ]
+  },
+  {
+    "id": "L24-G01",
+    "subskill": "ordinal",
+    "title": "เรียกวันที่",
+    "symbol": "-te",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Der drit[te] Mai"
+          },
+          {
+            "role": "verb",
+            "text": "is[t]"
+          },
+          {
+            "role": "other",
+            "text": "unser Festtag.",
+            "label": "วันสำคัญ"
+          }
+        ],
+        "thai": "วันที่สามพฤษภาคมเป็นวันฉลองของเรา",
+        "note": "หลัง der เลข 1 ถึง 19 มักลงท้าย -te สังเกต erste, dritte, siebte และ achte"
+      },
+      {
+        "groups": [
+          {
+            "role": "time",
+            "text": "Heute"
+          },
+          {
+            "role": "verb",
+            "text": "is[t]"
+          },
+          {
+            "role": "other",
+            "text": "der zwanzig[ste] Mai.",
+            "label": "วันที่"
+          }
+        ],
+        "thai": "วันนี้วันที่ยี่สิบพฤษภาคม",
+        "note": "ตั้งแต่ 20 ใช้ -ste เช่น zwanzigste"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "วันที่ 20",
+        "prompt": "Heute ist der ___ Mai.",
+        "options": [
+          "zwanzigte",
+          "zwanzigste"
+        ],
+        "answers": [
+          "zwanzigste"
+        ],
+        "thai": "วันนี้วันที่ยี่สิบพฤษภาคม",
+        "reason": "ตั้งแต่ 20 ใช้ -ste จึงได้ zwanzigste"
+      },
+      {
+        "hint": "เขียนวันที่ 7 เป็นคำ",
+        "prompt": "Heute ist der ___ Mai.",
+        "options": [],
+        "answers": [
+          "siebte",
+          "siebente"
+        ],
+        "thai": "วันนี้วันที่เจ็ดพฤษภาคม",
+        "reason": "วันที่ 7 ใช้ siebte หรือ siebente ได้"
+      }
+    ]
+  },
+  {
+    "id": "L24-G02",
+    "subskill": "date-am",
+    "title": "ตอบว่าเมื่อไร",
+    "symbol": "am",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Der dritte Mai"
+          },
+          {
+            "role": "verb",
+            "text": "is[t]"
+          },
+          {
+            "role": "other",
+            "text": "wichtig.",
+            "label": "ลักษณะ"
+          }
+        ],
+        "thai": "วันที่สามพฤษภาคมสำคัญ",
+        "note": "เมื่อวันที่เป็นประธานใช้ der dritte Mai"
+      },
+      {
+        "groups": [
+          {
+            "role": "time",
+            "text": "Am dritte[n] Mai"
+          },
+          {
+            "role": "verb",
+            "text": "beginn[t]"
+          },
+          {
+            "role": "subject",
+            "text": "das Fest."
+          }
+        ],
+        "thai": "งานเริ่มวันที่สามพฤษภาคม",
+        "note": "ตอบว่าเมื่อไรด้วย am เติม n ท้ายรูปเดิม เช่น am ersten และ am zwanzigsten"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "วันที่ 1",
+        "prompt": "Die Prüfung ist am ___ Juni.",
+        "options": [
+          "erste",
+          "ersten"
+        ],
+        "answers": [
+          "ersten"
+        ],
+        "thai": "สอบวันที่หนึ่งมิถุนายน",
+        "reason": "หลัง am ใช้ ersten แทน erste"
+      },
+      {
+        "hint": "เขียนวันที่ 20 เป็นคำ",
+        "prompt": "Wir feiern am ___ Juni.",
+        "options": [],
+        "answers": [
+          "zwanzigsten"
+        ],
+        "thai": "เราฉลองวันที่ยี่สิบมิถุนายน",
+        "reason": "หลัง am เติม n ท้าย zwanzigste"
+      }
+    ]
+  },
+  {
+    "id": "L24-G03",
+    "subskill": "date-range",
+    "title": "บอกวันเริ่มและวันจบ",
+    "symbol": "vom",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Das Fest"
+          },
+          {
+            "role": "verb",
+            "text": "dauer[t]"
+          },
+          {
+            "role": "time",
+            "text": "vom dritten"
+          },
+          {
+            "role": "time",
+            "text": "bis zum achten Mai."
+          }
+        ],
+        "thai": "งานจัดตั้งแต่วันที่สามถึงวันที่แปดพฤษภาคม",
+        "note": "vom บอกวันเริ่ม ส่วน bis zum บอกวันสิ้นสุด"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Wir"
+          },
+          {
+            "role": "verb",
+            "text": "feier[n]"
+          },
+          {
+            "role": "time",
+            "text": "vom ersten"
+          },
+          {
+            "role": "time",
+            "text": "bis zum elften Juni."
+          }
+        ],
+        "thai": "เราฉลองตั้งแต่วันที่หนึ่งถึงวันที่สิบเอ็ดมิถุนายน",
+        "note": "หลัง vom และ zum รูปวันที่ลงท้าย -en เหมือนกัน"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "",
+        "prompt": "___ ersten bis zum dritten Juni",
+        "options": [
+          "Vom",
+          "Am"
+        ],
+        "answers": [
+          "Vom"
+        ],
+        "thai": "ตั้งแต่วันที่หนึ่งถึงวันที่สามมิถุนายน",
+        "reason": "บอกจุดเริ่มของช่วงวันด้วย Vom"
+      },
+      {
+        "hint": "เติมเฉพาะวันสิ้นสุด 11 เป็นคำ",
+        "prompt": "Vom achten bis zum ___ Juni",
+        "options": [],
+        "answers": [
+          "elften"
+        ],
+        "thai": "ตั้งแต่วันที่แปดถึงวันที่สิบเอ็ดมิถุนายน",
+        "reason": "วันที่สิบเอ็ดหลัง zum จึงใช้ elften"
+      }
+    ]
+  },
+  {
+    "id": "L24-G04",
+    "subskill": "wuerde-form",
+    "title": "ใครอยากทำอะไร",
+    "symbol": "würde",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Ich"
+          },
+          {
+            "role": "auxiliary",
+            "text": "würde"
+          },
+          {
+            "role": "other",
+            "text": "gern",
+            "label": "ความชอบ"
+          },
+          {
+            "role": "end",
+            "text": "mitmachen.",
+            "label": "กริยาหลัก"
+          }
+        ],
+        "thai": "ฉันอยากเข้าร่วม",
+        "note": "บอกความปรารถนาด้วย würde gern เมื่อประธานเป็น ich หรือ er/sie/es"
+      },
+      {
+        "groups": [
+          {
+            "role": "auxiliary",
+            "text": "Würde[st]"
+          },
+          {
+            "role": "subject",
+            "text": "du"
+          },
+          {
+            "role": "other",
+            "text": "gern",
+            "label": "ความชอบ"
+          },
+          {
+            "role": "end",
+            "text": "mitmachen?",
+            "label": "กริยาหลัก"
+          }
+        ],
+        "thai": "เธออยากเข้าร่วมไหม",
+        "note": "du ใช้ würdest ส่วน ihr ใช้ würdet และ wir/sie/Sie ใช้ würden"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "",
+        "prompt": "Ihr ___ gern feiern.",
+        "options": [
+          "würdet",
+          "würden"
+        ],
+        "answers": [
+          "würdet"
+        ],
+        "thai": "พวกเธออยากฉลอง",
+        "reason": "ประธาน ihr ใช้ würdet ลงท้าย t"
+      },
+      {
+        "hint": "ใช้รูปของ würde",
+        "prompt": "Wir ___ gern tanzen.",
+        "options": [],
+        "answers": [
+          "würden"
+        ],
+        "thai": "พวกเราอยากเต้นรำ",
+        "reason": "ประธาน wir ใช้ würden ลงท้าย en"
+      }
+    ]
+  },
+  {
+    "id": "L24-G05",
+    "subskill": "wuerde-frame",
+    "title": "ถามถึงความปรารถนา",
+    "symbol": "gern",
+    "models": [
+      {
+        "groups": [
+          {
+            "role": "other",
+            "text": "Was",
+            "label": "คำถาม"
+          },
+          {
+            "role": "auxiliary",
+            "text": "würde[st]"
+          },
+          {
+            "role": "subject",
+            "text": "du"
+          },
+          {
+            "role": "other",
+            "text": "gern",
+            "label": "ความชอบ"
+          },
+          {
+            "role": "end",
+            "text": "machen?",
+            "label": "กริยาหลัก"
+          }
+        ],
+        "thai": "เธออยากทำอะไร",
+        "note": "หลัง Was วาง würdest แล้วตามด้วย du กริยาหลักอยู่ท้าย"
+      },
+      {
+        "groups": [
+          {
+            "role": "subject",
+            "text": "Ich"
+          },
+          {
+            "role": "auxiliary",
+            "text": "würde"
+          },
+          {
+            "role": "other",
+            "text": "gern draußen",
+            "label": "ความชอบและสถานที่"
+          },
+          {
+            "role": "end",
+            "text": "feiern.",
+            "label": "กริยาหลัก"
+          }
+        ],
+        "thai": "ฉันอยากฉลองข้างนอก",
+        "note": "กริยาหลักอยู่ท้ายในรูปเดิม แม้แต่ mitmachen ก็เขียนติดกัน"
+      }
+    ],
+    "checks": [
+      {
+        "hint": "",
+        "prompt": "Ich würde gern ___.",
+        "options": [
+          "mitmachen",
+          "mache mit"
+        ],
+        "answers": [
+          "mitmachen"
+        ],
+        "thai": "ฉันอยากเข้าร่วม",
+        "reason": "หลัง würde ใช้ mitmachen รูปเดิมทั้งคำ"
+      },
+      {
+        "hint": "เติมสองคำโดยใช้ morgen และ mitmachen",
+        "prompt": "Ich würde gern ___.",
+        "options": [],
+        "answers": [
+          "morgen mitmachen"
+        ],
+        "thai": "ฉันอยากเข้าร่วมพรุ่งนี้",
+        "reason": "วาง morgen ก่อนกริยาหลัก mitmachen ที่ปิดท้ายประโยค"
+      }
+    ]
+  }
+]

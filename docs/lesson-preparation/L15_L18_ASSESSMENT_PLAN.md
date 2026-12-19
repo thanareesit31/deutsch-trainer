@@ -85,3 +85,11 @@
 The prepared candidate bank is compiled into typed ReleaseCourse tasks and canonical server definitions. Learn trial responses remain account checkpoints; scored Practice uses the shared account session store and phrase registry validation. New Practice does not create a lesson-state practice bucket. Existing published lesson IDs/history remain unchanged. See RELEASE_EXECUTION.md for actual evidence and deployment status.
 
 Learn card → learned card IDs → eligible canonical task → immutable account response and assistance → target/subskill observations → selectReleaseTask → stable shared round. Home and overview reuse the same recommendation helper, including pending shared rounds. Learn and Practice evidence stay attributable to their origin. Spelling now preserves German capitalization; optional-first-letter from preparation is mapped to the actual optional model assistance in runtime. Distinct subskills are not combined into global mastery. One-variant targets remain provisional under the stated evidence policy.
+
+### หน้าสอนไวยากรณ์ L17–L18 · 19 ธันวาคม 2026
+
+ห้าการ์ดใช้สถานการณ์ ตัวอย่างแรก ตัวอย่างเปรียบเทียบ และตารางสรุป ก่อนเริ่มโจทย์ที่ลงทะเบียนไว้เดิม ตัวอย่างใหม่เขียนเพื่ออธิบายและไม่เป็นหน่วยให้คะแนน คง target, subskill, ตัวตรวจ การบันทึกคำตอบแรก และตัวเลือกโจทย์เดิม การย้อนดูบทสอนจากโจทย์ที่ยังไม่ตรวจใช้หลักฐาน helpUsed เดิม คงโจทย์และร่างคำตอบเมื่อกลับจากบทสอน
+
+แท็บหลักการ L17–L18 ขยายคำอธิบายหน้าที่ รูปคำ และลำดับคำของเป้าหมายเดิม ส่วนนี้เป็นเนื้อหาสอนก่อนทดสอบ ใช้ข้อทดสอบและการบันทึกหลักฐานเดิม
+
+แผนภาพสถานการณ์ในแท็บหลักการเป็นตัวอย่างก่อนทดสอบสำหรับเป้าหมายและทักษะย่อยเดิม ไม่มีคำตอบที่ให้คะแนนเพิ่ม ใช้การตรวจและหลักฐานบัญชีเดิม

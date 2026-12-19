@@ -1,5 +1,6 @@
 "use client";
 import { useContent } from "./content-provider";
+import dynamic from 'next/dynamic';
 import { levels } from '@/data/a14-vocabulary';
 import { A13ReleaseCourse, findReleaseCourse } from './a13-release-course';
 import { A13ReleasePractice } from './a13-release-practice';
@@ -141,6 +142,10 @@ function AuthenticatedApp() {
   if (!user) return <AuthScreen />;
   return isTestWorkspaceUser(user) || isL13GrammarPracticeAvailable(user) || isL14GrammarPracticeAvailable(user) || isVocabularyPracticeAvailable(user) || isA11VocabularyPracticeAvailable(user) || isA11GrammarPracticeAvailable(user) || isA11PhrasePracticeAvailable(user) || isPhrasePracticeAvailable(user) ? <PracticeAccountSync key={user.id} userId={user.id}><App /></PracticeAccountSync> : <App />;
 }
+const GrammarPreview = process.env.NODE_ENV === 'development' && process.env.NEXT_PUBLIC_TEST_WORKSPACE_ID
+  ? dynamic(() => import('./a14-grammar-preview'), { ssr: false })
+  : null;
+
 function App() {
   const { items, lessons, coreVocabulary } = useContent();
   const path = usePathname();
@@ -232,6 +237,7 @@ function App() {
       : path.startsWith(p) || (p === "/learn" && path.startsWith("/lesson"));
   let page: React.ReactNode;
   const parts = path.split("/").filter(Boolean);
+  const a14GrammarRoute = levels.includes("A1.4") && /^\/learn\/L(19|2[0-4])\/grammar(\/[a-z-]+)?$/.test(path);
   const additionalGrammarPilot = additionalGrammarPilotRoutes.find(route => route.path === path);
   const catalogVocabularyImageGroups = ["L03", "L04", "L05", "L06", "L07", "L08", "L09", "L10", "L11", "L12", "L14", "L15"]
     .flatMap((lessonId) => lessonVocabularyImageGroups(items, lessonId));
@@ -271,6 +277,9 @@ function App() {
     page = (allowUnlearnedPractice || isL13GrammarPracticeAvailable(user)) && user
       ? <GrammarPilot userId={user.id} topic={path.endsWith("/daily") ? "daily" : path.endsWith("/dativ-pilot") ? "dative" : path.endsWith("/es-gibt") ? "esGibt" : path.endsWith("/verbs") ? "verbs" : "basic"} learnedItemIds={history.exposures.map(entry => entry.item_id)} />
       : <div className="page-heading"><h1>ชุดนี้เปิดเฉพาะบัญชีทดลอง</h1><Link href="/practice">กลับไปแบบฝึกหัด</Link></div>;
+  else if (GrammarPreview && user && allowUnlearnedPractice && a14GrammarRoute) {
+    page = <GrammarPreview key={user.id + path} userId={user.id} lessonId={parts[1]} slug={parts[3]} />;
+  }
   else if (path === '/learn/L15/grammar/preview-ownership') {
     const course=findReleaseCourse('L15','grammar');
     page=course&&user?<L15GrammarLearning course={course}/>:null;
@@ -512,7 +521,7 @@ function App() {
         </div>
       </aside>
       <div className="app-content">
-        <TestWorkspaceNotice />
+        {!a14GrammarRoute && <TestWorkspaceNotice />}
         <header className="topbar">
           <div className="topbar-left">
             <button
@@ -697,7 +706,8 @@ function LessonDetail({ id }: { id: string }) {
           const Icon = skillIcons[s.id];
           const releaseCourse = findReleaseCourse(id, s.id);
           const releaseState = releaseCourse ? parseReleaseState(lessonState.read(releaseStateKey(releaseCourse)), releaseCourse) : null;
-          const hasDedicatedContent = !!releaseCourse || s.id === "phrases" && (id === "L14" || (isA11PhrasePracticeAvailable(user) && /^L(?:0[3-9]|1[0-2])$/.test(id)));
+          const grammarPreview = GrammarPreview && isTestWorkspaceUser(user) && lesson.level === "A1.4" && s.id === "grammar";
+          const hasDedicatedContent = grammarPreview || !!releaseCourse || s.id === "phrases" && (id === "L14" || (isA11PhrasePracticeAvailable(user) && /^L(?:0[3-9]|1[0-2])$/.test(id)));
           const l02Progress = id === "L02" && s.id === "vocabulary" ? l02VocabularyProgress({
             items, flow: lesson.learningFlows?.vocabulary,
             exposureIds: history.exposures.map(exposure => exposure.item_id),

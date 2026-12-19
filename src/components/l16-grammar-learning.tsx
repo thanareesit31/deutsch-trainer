@@ -17,12 +17,39 @@ const summaryRows = [
   ['หลังเหตุการณ์', 'nach + เหตุการณ์', 'nach dem Unterricht', 'หลังเลิกเรียน'],
 ];
 
+const exampleTimelines = [
+  { order: [0, 1], reference: 0, phrase: 'in einer Stunde' },
+  { order: [1, 0], reference: 0, phrase: 'vor einem Tag' },
+  { order: [1, 0], reference: 0, phrase: 'vor dem Termin' },
+  { order: [0, 1], reference: 0, phrase: 'nach dem Unterricht' },
+];
+
+const timelines = [
+  {
+    title: 'นับจากตอนนี้',
+    anchor: 'ตอนนี้',
+    points: [
+      { form: 'vor + ระยะเวลา', example: 'vor einem Tag', meaning: 'หนึ่งวันที่แล้ว' },
+      { form: 'in + ระยะเวลา', example: 'in einer Stunde', meaning: 'อีกหนึ่งชั่วโมง' },
+    ],
+  },
+  {
+    title: 'เทียบกับเหตุการณ์',
+    anchor: 'เหตุการณ์ที่พูดถึง',
+    points: [
+      { form: 'vor + เหตุการณ์', example: 'vor dem Termin', meaning: 'ก่อนนัด' },
+      { form: 'nach + เหตุการณ์', example: 'nach dem Unterricht', meaning: 'หลังเลิกเรียน' },
+    ],
+  },
+];
+
 export function L16GrammarLearning({ course, index }: { course: ReleaseCourse; index: number }) {
   const router = useRouter();
   const storage = useLessonState();
   const cards = l16GrammarCards(course);
   const card = cards[index];
   if (!card) return null;
+  const timeline = exampleTimelines[index];
 
   function next() {
     const latest = parseReleaseState(storage.read(releaseStateKey(course)), course);
@@ -44,11 +71,45 @@ export function L16GrammarLearning({ course, index }: { course: ReleaseCourse; i
     <div className="vocabulary-image-progress"><span>{index + 1} / {cards.length}</span><div className="vocabulary-image-progress-track" aria-hidden="true"><span style={{ width: `${(index + 1) / cards.length * 100}%` }}/></div></div>
     <section className="guided-card ownership-teaching-card">
       <header className="ownership-heading"><h1>{card.title}</h1><p>{card.purpose}</p></header>
-      {index < 4 ? <div className="l16-grammar-layout">
-        <aside className="l16-grammar-context"><h2>ดูจุดอ้างอิงเวลา</h2><Context rows={card.context}/><p>{card.explanation}</p></aside>
-        <div className="l16-grammar-example"><h2>ดูประโยคตัวอย่าง</h2><Models models={card.models}/></div>
-      </div> : <div className="l16-grammar-summary">
+      {timeline ? <>
+        <figure className="l16-timeline">
+          <figcaption>เส้นเวลาของตัวอย่าง</figcaption>
+          <div className="l16-timeline-axis l16-timeline-example-axis">
+            {timeline.order.map(position => {
+              const [label, time] = card.context[position];
+              const reference = position === timeline.reference;
+              return <div className={reference ? 'l16-timeline-anchor' : 'l16-timeline-point'} key={label}>
+                <strong>{time}</strong>
+                <span>{label}</span>
+                {reference ? <span>จุดอ้างอิง</span> : <span lang="de">{timeline.phrase}</span>}
+              </div>;
+            })}
+          </div>
+        </figure>
+        <div className="l16-grammar-layout">
+          <aside className="l16-grammar-context"><h2>ดูจุดอ้างอิงเวลา</h2><Context rows={card.context}/><p>{card.explanation}</p></aside>
+          <div className="l16-grammar-example"><h2>ดูประโยคตัวอย่าง</h2><Models models={card.models} glossary={course.glossary}/></div>
+        </div>
+      </> : <div className="l16-grammar-summary">
         <p>{card.explanation}</p>
+        {timelines.map(({ title, anchor, points }) => (
+          <figure className="l16-timeline" key={title}>
+            <figcaption>{title}</figcaption>
+            <div className="l16-timeline-axis">
+              <div className="l16-timeline-point">
+                <strong>{points[0].form}</strong>
+                <span lang="de">{points[0].example}</span>
+                <span>{points[0].meaning}</span>
+              </div>
+              <div className="l16-timeline-anchor">{anchor}</div>
+              <div className="l16-timeline-point">
+                <strong>{points[1].form}</strong>
+                <span lang="de">{points[1].example}</span>
+                <span>{points[1].meaning}</span>
+              </div>
+            </div>
+          </figure>
+        ))}
         <div className="l16-summary-grid">
           {summaryRows.map(row => <article className="l16-summary-item" key={row[1]}>
             <h2>{row[0]}</h2><strong>{row[1]}</strong>
