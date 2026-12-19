@@ -22,7 +22,8 @@ export type ReleaseTask = {
 export type ReleaseCourse = { lessonId: string; skill: ReleaseSkill; title: string; purpose: string; cards: ReleaseCard[]; tasks: ReleaseTask[]; glossary: { text: string; meaning: string; noun: ReleaseNoun | null; audio: string }[] };
 export type ReleaseAttempt = { id: string; taskId: string; response: string; correct: boolean; helpUsed: boolean; helpKnown?: boolean; submittedAt: string; selectionReason: string; sessionId?: string };
 export type ReleaseActive = { taskId: string; draft: string; helpUsed: boolean; startedAt: string; selectionReason: string; origin: 'learn' | 'practice' | null; learningCardId: string | null };
-export type ReleaseState = { version: 1; learned: string[]; cursor: number; active: ReleaseActive | null; attempts: ReleaseAttempt[]; round: { id: string; startedAt: string; limit: number } | null; guidedL15?: L15GuidedState; guidedL16?: L16GrammarState };
+export type A14GrammarCheckpoint = { page: number; seen: string[]; drafts: string[]; updatedAt: number };
+export type ReleaseState = { version: 1; learned: string[]; cursor: number; active: ReleaseActive | null; attempts: ReleaseAttempt[]; round: { id: string; startedAt: string; limit: number } | null; guidedL15?: L15GuidedState; guidedL16?: L16GrammarState; a14Grammar?: Record<string, A14GrammarCheckpoint> };
 export const releaseStateKey = (course: Pick<ReleaseCourse, 'lessonId' | 'skill'>) => `deutsch-trainer-release-course-v1-${course.lessonId}-${course.skill}`;
 export const emptyReleaseState = (): ReleaseState => ({ version: 1, learned: [], cursor: 0, active: null, attempts: [], round: null });
 const record = (value: unknown): value is Record<string, unknown> => typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -61,7 +62,16 @@ export function parseReleaseState(raw: string | null, course: ReleaseCourse): Re
   }
   const guidedL15=value.guidedL15===undefined?undefined:parseL15GuidedState(value.guidedL15,attempts);
   const guidedL16=value.guidedL16===undefined?undefined:parseL16GrammarState(value.guidedL16);
-  return { version: 1, learned, cursor: value.cursor, active, attempts, round,...(guidedL15?{guidedL15}:{}),...(guidedL16?{guidedL16}:{}) };
+  const a14Grammar: Record<string, A14GrammarCheckpoint> = {};
+  if (record(value.a14Grammar)) for (const [id, checkpoint] of Object.entries(value.a14Grammar)) {
+    if (!cardIds.has(id) || !record(checkpoint) || typeof checkpoint.page !== 'number' ||
+        !Number.isInteger(checkpoint.page) || checkpoint.page < 0 || checkpoint.page > 5 ||
+        !Array.isArray(checkpoint.seen) || !checkpoint.seen.every(text) ||
+        !Array.isArray(checkpoint.drafts) || checkpoint.drafts.length !== 2 || !checkpoint.drafts.every(text) ||
+        typeof checkpoint.updatedAt !== 'number' || !Number.isFinite(checkpoint.updatedAt)) continue;
+    a14Grammar[id] = { page: checkpoint.page, seen: checkpoint.seen, drafts: checkpoint.drafts, updatedAt: checkpoint.updatedAt };
+  }
+  return { version: 1, learned, cursor: value.cursor, active, attempts, round,...(guidedL15?{guidedL15}:{}),...(guidedL16?{guidedL16}:{}), ...(Object.keys(a14Grammar).length ? {a14Grammar} : {}) };
 }
 
 export { selectReleaseTask, selectReleaseRound, isReleaseTaskUnlocked } from './a13-practice-selection';
@@ -86,5 +96,13 @@ export function mergeReleaseStates(remote: ReleaseState, pending: ReleaseState):
   const incoming = pending.attempts.filter(a => !ids.has(a.id)).map(attempt => remote.active?.helpUsed && attempt.taskId === remote.active.taskId && Date.parse(attempt.submittedAt) >= Date.parse(remote.active.startedAt) ? { ...attempt, helpUsed: true } : attempt);
   const guidedL15=mergeL15GuidedState(remote.guidedL15,pending.guidedL15);
   const guidedL16=mergeL16GrammarState(remote.guidedL16,pending.guidedL16);
-  return { ...pending,...(guidedL15?{guidedL15}:{}),...(guidedL16?{guidedL16}:{}), active, learned: [...new Set([...remote.learned, ...pending.learned])], cursor: Math.max(remote.cursor, pending.cursor), attempts: [...remote.attempts, ...incoming] };
+  const a14Grammar = { ...remote.a14Grammar };
+  for (const [id, local] of Object.entries(pending.a14Grammar ?? {})) {
+    const saved = a14Grammar[id];
+    a14Grammar[id] = saved ? {
+      ...(local.updatedAt >= saved.updatedAt ? local : saved),
+      seen: [...new Set([...saved.seen, ...local.seen])],
+    } : local;
+  }
+  return { ...pending,...(Object.keys(a14Grammar).length ? {a14Grammar} : {}),...(guidedL15?{guidedL15}:{}),...(guidedL16?{guidedL16}:{}), active, learned: [...new Set([...remote.learned, ...pending.learned])], cursor: Math.max(remote.cursor, pending.cursor), attempts: [...remote.attempts, ...incoming] };
 }

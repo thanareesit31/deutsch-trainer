@@ -10,6 +10,7 @@ import {
 } from "react";
 import { supabase } from "@/lib/supabase";
 import { useStore } from "./store";
+import { a14GrammarCourses } from '@/data/a14-grammar-courses';
 import { releaseCourses } from '@/data/release-courses';
 import { mergeReleaseStates, parseReleaseState, releaseStateKey } from '@/lib/a13-release';
 
@@ -112,7 +113,7 @@ function AccountLessonState({
         attempted.set(key, value);
         try {
           let nextValue = value;
-          const course = releaseCourses.find(course => releaseStateKey(course) === key);
+          const course = [...releaseCourses, ...a14GrammarCourses].find(course => releaseStateKey(course) === key);
           if (course) {
             const latest = await supabase.from('learner_lesson_states').select('state').eq('user_id', userId).eq('lesson_key', key);
             if (latest.error) throw latest.error;

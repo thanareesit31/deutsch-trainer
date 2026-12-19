@@ -120,7 +120,7 @@ export async function createDatabase() {
   );
   await db.exec(await readFile(new URL("../supabase/migrations/20261111000000_phrase_practice_progression.sql", import.meta.url), "utf8"));
   if (process.env.NEXT_PUBLIC_A14_VOCABULARY === "true") {
-    for (const file of ["20261217000000_a14_vocabulary.sql", "20261217001000_a14_catalog.sql"]) {
+    for (const file of ["20261217000000_a14_vocabulary.sql", "20261217001000_a14_catalog.sql", "20261219001000_a14_grammar_learn.sql"]) {
       await db.exec(await readFile(new URL("../supabase/migrations/" + file, import.meta.url), "utf8"));
     }
   }

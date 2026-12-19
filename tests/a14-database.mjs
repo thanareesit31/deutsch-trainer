@@ -10,7 +10,7 @@ try {
     await db.exec(sql);
   }
   await db.exec('set role authenticated');
-  const rows=(await db.query("select * from public.release_course_tasks where lesson_id between 'L19' and 'L24'")).rows;
+  const rows=(await db.query("select * from public.release_course_tasks where skill='vocabulary' and lesson_id between 'L19' and 'L24'")).rows;
   assert.equal(new Set(rows.map(q=>q.definition.targetId)).size,144);
   for (const q of new Map(rows.map(q=>[q.lesson_id,q])).values()) {
     const key='deutsch-trainer-release-course-v1-'+q.lesson_id+'-vocabulary';

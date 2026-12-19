@@ -4,11 +4,15 @@ import Link from "next/link";
 import { useState } from "react";
 import { ArrowRight, Check, Volume2 } from "lucide-react";
 import { a14Principles } from "@/data/a14-grammar-principles";
+import { a14GrammarCourses, a14GrammarTaskId } from "@/data/a14-grammar-courses";
+import { gradeReleaseTask, parseReleaseState, releaseStateKey, type ReleaseAttempt } from "@/lib/a13-release";
+import { useLessonState } from "./lesson-state-provider";
 import cards from "@/data/a14-grammar-preview.json";
 import { useVocabularyAudio } from "./vocabulary-audio";
 
 type Card = typeof cards[number];
 type Result = {
+  id?: string;
   responseId: string;
   targetId: string;
   subskill: string;
@@ -50,11 +54,31 @@ function read(key: string): Progress {
   return empty();
 }
 
-export default function GrammarPreview({userId, lessonId, slug}: {userId: string; lessonId: string; slug?: string}) {
+export default function GrammarPreview({userId, lessonId, slug, account}: {
+  userId: string; lessonId: string; slug?: string; account: boolean;
+}) {
+  const storage = useLessonState();
+  const course = a14GrammarCourses.find(entry => entry.lessonId === lessonId)!;
+  const accountKey = releaseStateKey(course);
   const lesson = cards.filter(card => card.id.startsWith(lessonId + "-"));
   const base = "/learn/" + lessonId + "/grammar";
   const key = (card: Card) => "a14-grammar-preview:v1:" + userId + ":" + card.id;
-  const [records, setRecords] = useState(() => lesson.map(card => read(key(card))));
+  const [records, setRecords] = useState(() => {
+    if (!account) return lesson.map(card => read(key(card)));
+    const saved = parseReleaseState(storage.read(accountKey), course);
+    return lesson.map(card => {
+      const checkpoint = saved.a14Grammar?.[card.id];
+      const attempts = card.checks.map((_, question) => saved.attempts
+        .filter(attempt => attempt.taskId === a14GrammarTaskId(card.id, question))
+        .map((attempt): Result => ({
+          id: attempt.id, responseId: attempt.taskId, targetId: card.id, subskill: card.subskill,
+          mode: question === 0 ? "recognition" : "constrained-production",
+          difficulty: question + 1, assistance: attempt.helpUsed ? ["prior-feedback"] : [],
+          response: attempt.response, correct: attempt.correct, submittedAt: attempt.submittedAt,
+        })));
+      return { ...empty(), ...checkpoint, attempts };
+    });
+  });
   const [failed, setFailed] = useState(false);
   const [retry, setRetry] = useState(false);
   const {play, error} = useVocabularyAudio();
@@ -93,11 +117,21 @@ export default function GrammarPreview({userId, lessonId, slug}: {userId: string
   const last = index === lesson.length - 1;
   const next = last ? base : base + "/" + lesson[index+1].subskill;
 
-  function save(patch: Partial<Progress>) {
+  function save(patch: Partial<Progress>, attempt?: ReleaseAttempt) {
     const updated = {...state, ...patch};
     setRecords(records.map((record,i) => i === index ? updated : record));
     try {
-      localStorage.setItem(key(card), JSON.stringify(updated));
+      if (account) {
+        const saved = parseReleaseState(storage.read(accountKey), course);
+        const {page, seen, drafts} = updated;
+        storage.write(accountKey, JSON.stringify({
+          ...saved,
+          learned: seen.includes(card.id + "-model-v1") && seen.includes(card.id + "-context-v1")
+            ? [...new Set([...saved.learned, card.id])] : saved.learned,
+          attempts: attempt ? [...saved.attempts, attempt] : saved.attempts,
+          a14Grammar: { ...saved.a14Grammar, [card.id]: {page, seen, drafts, updatedAt: Date.now()} },
+        }));
+      } else localStorage.setItem(key(card), JSON.stringify(updated));
       setFailed(false);
     } catch { setFailed(true); }
   }
@@ -113,17 +147,24 @@ export default function GrammarPreview({userId, lessonId, slug}: {userId: string
   }
   function submit() {
     if (result || !normalize(draft) || state.seen.length < 2) return;
+    const taskId = a14GrammarTaskId(card.id, q);
+    const canonical = course.tasks.find(entry => entry.id === taskId);
+    if (!canonical) return;
     const choice = task.options.length > 0;
     const attempt: Result = {
-      responseId: card.id + (choice ? "-A" : "-B") + "-v1-check-r1",
+      id: account ? crypto.randomUUID() : undefined,
+      responseId: taskId,
       targetId: card.id, subskill: card.subskill,
       mode: choice ? "recognition" : "constrained-production",
       difficulty: choice ? 1 : 2,
       assistance: [choice ? "options" : "sentence-frame", ...(task.hint ? ["cue"] : []), ...(retry ? ["prior-feedback"] : [])],
-      response: draft, correct: task.answers.some(value => normalize(value) === normalize(draft)),
+      response: draft, correct: account ? gradeReleaseTask(canonical, draft) : task.answers.some(value => normalize(value) === normalize(draft)),
       submittedAt: new Date().toISOString(),
     };
-    save({ attempts: state.attempts.map((list,i) => i === q ? [...list,attempt] : list) });
+    save({ attempts: state.attempts.map((list,i) => i === q ? [...list,attempt] : list) }, attempt.id ? {
+      id: attempt.id, taskId, response: draft, correct: attempt.correct, submittedAt: attempt.submittedAt,
+      helpUsed: retry, selectionReason: "ทดสอบท้ายการ์ด",
+    } : undefined);
     setRetry(false);
   }
   function listen(text: string) {
